@@ -1,0 +1,4 @@
+Trechos do "CONDEGE BALANÇO - VS03-1 (2).mp4" (1920x1080, 29,97 qps, 5:51, 420 MB; o original fica em Downloads na máquina do trabalho,
+grande demais para o GitHub). Cada arquivo tem 1 s de folga antes e depois do trecho do roteiro (ver roteiro_v5_proposta.md,
+"Vídeo do Condege: trechos escolhidos"). O nome começa pelo instante de início no vídeo original (0m32s = 0:32).
+condege_balanco_inteiro_leve_360p.mp4: o vídeo inteiro em 640x360, só para consulta (não usar no filme).
