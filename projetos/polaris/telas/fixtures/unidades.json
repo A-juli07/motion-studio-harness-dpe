@@ -1,0 +1,447 @@
+{
+ "GET /estrutura/unidades": {
+  "count": 13,
+  "limit": 10,
+  "offset": 0,
+  "result": [
+   {
+    "id": "aaaaaaa1-0000-4000-8000-000000000013",
+    "nome": "Coordenação dos Núcleos",
+    "sigla": "CNU",
+    "ativo": true,
+    "tipo_unidade": {
+     "id": "7a7a7a7a-0000-4000-8000-000000000005",
+     "nome": "Coordenação"
+    },
+    "comarca": {
+     "id": "7b7b7b7b-0000-4000-8000-000000000001",
+     "nome": "Boa Vista"
+    },
+    "unidade_pai": {
+     "id": "aaaaaaa1-0000-4000-8000-000000000001",
+     "nome": "Defensoria Pública-Geral",
+     "sigla": "DPG"
+    }
+   },
+   {
+    "id": "aaaaaaa1-0000-4000-8000-000000000001",
+    "nome": "Defensoria Pública-Geral",
+    "sigla": "DPG",
+    "ativo": true,
+    "tipo_unidade": {
+     "id": "7a7a7a7a-0000-4000-8000-000000000001",
+     "nome": "Órgão"
+    },
+    "comarca": {
+     "id": "7b7b7b7b-0000-4000-8000-000000000001",
+     "nome": "Boa Vista"
+    },
+    "unidade_pai": null
+   },
+   {
+    "id": "aaaaaaa1-0000-4000-8000-000000000007",
+    "nome": "Diretoria Administrativo-Financeira",
+    "sigla": "DAF",
+    "ativo": true,
+    "tipo_unidade": {
+     "id": "7a7a7a7a-0000-4000-8000-000000000002",
+     "nome": "Diretoria"
+    },
+    "comarca": {
+     "id": "7b7b7b7b-0000-4000-8000-000000000001",
+     "nome": "Boa Vista"
+    },
+    "unidade_pai": {
+     "id": "aaaaaaa1-0000-4000-8000-000000000001",
+     "nome": "Defensoria Pública-Geral",
+     "sigla": "DPG"
+    }
+   },
+   {
+    "id": "aaaaaaa1-0000-4000-8000-000000000002",
+    "nome": "Diretoria de Gestão de Pessoas",
+    "sigla": "DGP",
+    "ativo": true,
+    "tipo_unidade": {
+     "id": "7a7a7a7a-0000-4000-8000-000000000002",
+     "nome": "Diretoria"
+    },
+    "comarca": {
+     "id": "7b7b7b7b-0000-4000-8000-000000000001",
+     "nome": "Boa Vista"
+    },
+    "unidade_pai": {
+     "id": "aaaaaaa1-0000-4000-8000-000000000001",
+     "nome": "Defensoria Pública-Geral",
+     "sigla": "DPG"
+    }
+   },
+   {
+    "id": "aaaaaaa1-0000-4000-8000-000000000005",
+    "nome": "Diretoria de Tecnologia da Informação",
+    "sigla": "DTI",
+    "ativo": true,
+    "tipo_unidade": {
+     "id": "7a7a7a7a-0000-4000-8000-000000000002",
+     "nome": "Diretoria"
+    },
+    "comarca": {
+     "id": "7b7b7b7b-0000-4000-8000-000000000001",
+     "nome": "Boa Vista"
+    },
+    "unidade_pai": {
+     "id": "aaaaaaa1-0000-4000-8000-000000000001",
+     "nome": "Defensoria Pública-Geral",
+     "sigla": "DPG"
+    }
+   },
+   {
+    "id": "aaaaaaa1-0000-4000-8000-000000000009",
+    "nome": "Divisão de Cadastro e Pagamento",
+    "sigla": "DCP",
+    "ativo": true,
+    "tipo_unidade": {
+     "id": "7a7a7a7a-0000-4000-8000-000000000004",
+     "nome": "Divisão"
+    },
+    "comarca": {
+     "id": "7b7b7b7b-0000-4000-8000-000000000001",
+     "nome": "Boa Vista"
+    },
+    "unidade_pai": {
+     "id": "aaaaaaa1-0000-4000-8000-000000000002",
+     "nome": "Diretoria de Gestão de Pessoas",
+     "sigla": "DGP"
+    }
+   },
+   {
+    "id": "aaaaaaa1-0000-4000-8000-000000000010",
+    "nome": "Divisão de Desenvolvimento de Pessoas",
+    "sigla": "DDP",
+    "ativo": true,
+    "tipo_unidade": {
+     "id": "7a7a7a7a-0000-4000-8000-000000000004",
+     "nome": "Divisão"
+    },
+    "comarca": {
+     "id": "7b7b7b7b-0000-4000-8000-000000000001",
+     "nome": "Boa Vista"
+    },
+    "unidade_pai": {
+     "id": "aaaaaaa1-0000-4000-8000-000000000002",
+     "nome": "Diretoria de Gestão de Pessoas",
+     "sigla": "DGP"
+    }
+   },
+   {
+    "id": "aaaaaaa1-0000-4000-8000-000000000006",
+    "nome": "Núcleo Criminal",
+    "sigla": "NCR",
+    "ativo": true,
+    "tipo_unidade": {
+     "id": "7a7a7a7a-0000-4000-8000-000000000003",
+     "nome": "Núcleo"
+    },
+    "comarca": {
+     "id": "7b7b7b7b-0000-4000-8000-000000000001",
+     "nome": "Boa Vista"
+    },
+    "unidade_pai": {
+     "id": "aaaaaaa1-0000-4000-8000-000000000013",
+     "nome": "Coordenação dos Núcleos",
+     "sigla": "CNU"
+    }
+   },
+   {
+    "id": "aaaaaaa1-0000-4000-8000-000000000011",
+    "nome": "Núcleo de Caracaraí",
+    "sigla": "NCA",
+    "ativo": true,
+    "tipo_unidade": {
+     "id": "7a7a7a7a-0000-4000-8000-000000000003",
+     "nome": "Núcleo"
+    },
+    "comarca": {
+     "id": "7b7b7b7b-0000-4000-8000-000000000002",
+     "nome": "Caracaraí"
+    },
+    "unidade_pai": {
+     "id": "aaaaaaa1-0000-4000-8000-000000000008",
+     "nome": "Núcleo do Interior",
+     "sigla": "NIN"
+    }
+   },
+   {
+    "id": "aaaaaaa1-0000-4000-8000-000000000004",
+    "nome": "Núcleo de Defesa da Família",
+    "sigla": "NDF",
+    "ativo": true,
+    "tipo_unidade": {
+     "id": "7a7a7a7a-0000-4000-8000-000000000003",
+     "nome": "Núcleo"
+    },
+    "comarca": {
+     "id": "7b7b7b7b-0000-4000-8000-000000000001",
+     "nome": "Boa Vista"
+    },
+    "unidade_pai": {
+     "id": "aaaaaaa1-0000-4000-8000-000000000013",
+     "nome": "Coordenação dos Núcleos",
+     "sigla": "CNU"
+    }
+   },
+   {
+    "id": "aaaaaaa1-0000-4000-8000-000000000003",
+    "nome": "Núcleo de Defesa do Consumidor",
+    "sigla": "NDC",
+    "ativo": true,
+    "tipo_unidade": {
+     "id": "7a7a7a7a-0000-4000-8000-000000000003",
+     "nome": "Núcleo"
+    },
+    "comarca": {
+     "id": "7b7b7b7b-0000-4000-8000-000000000001",
+     "nome": "Boa Vista"
+    },
+    "unidade_pai": {
+     "id": "aaaaaaa1-0000-4000-8000-000000000013",
+     "nome": "Coordenação dos Núcleos",
+     "sigla": "CNU"
+    }
+   },
+   {
+    "id": "aaaaaaa1-0000-4000-8000-000000000012",
+    "nome": "Núcleo de Rorainópolis",
+    "sigla": "NRO",
+    "ativo": true,
+    "tipo_unidade": {
+     "id": "7a7a7a7a-0000-4000-8000-000000000003",
+     "nome": "Núcleo"
+    },
+    "comarca": {
+     "id": "7b7b7b7b-0000-4000-8000-000000000003",
+     "nome": "Rorainópolis"
+    },
+    "unidade_pai": {
+     "id": "aaaaaaa1-0000-4000-8000-000000000008",
+     "nome": "Núcleo do Interior",
+     "sigla": "NIN"
+    }
+   },
+   {
+    "id": "aaaaaaa1-0000-4000-8000-000000000008",
+    "nome": "Núcleo do Interior",
+    "sigla": "NIN",
+    "ativo": true,
+    "tipo_unidade": {
+     "id": "7a7a7a7a-0000-4000-8000-000000000003",
+     "nome": "Núcleo"
+    },
+    "comarca": {
+     "id": "7b7b7b7b-0000-4000-8000-000000000001",
+     "nome": "Boa Vista"
+    },
+    "unidade_pai": {
+     "id": "aaaaaaa1-0000-4000-8000-000000000013",
+     "nome": "Coordenação dos Núcleos",
+     "sigla": "CNU"
+    }
+   }
+  ]
+ },
+ "GET /estrutura/unidades?q=Núcleo": {
+  "count": 6,
+  "limit": 10,
+  "offset": 0,
+  "result": [
+   {
+    "id": "aaaaaaa1-0000-4000-8000-000000000006",
+    "nome": "Núcleo Criminal",
+    "sigla": "NCR",
+    "ativo": true,
+    "tipo_unidade": {
+     "id": "7a7a7a7a-0000-4000-8000-000000000003",
+     "nome": "Núcleo"
+    },
+    "comarca": {
+     "id": "7b7b7b7b-0000-4000-8000-000000000001",
+     "nome": "Boa Vista"
+    },
+    "unidade_pai": {
+     "id": "aaaaaaa1-0000-4000-8000-000000000013",
+     "nome": "Coordenação dos Núcleos",
+     "sigla": "CNU"
+    }
+   },
+   {
+    "id": "aaaaaaa1-0000-4000-8000-000000000011",
+    "nome": "Núcleo de Caracaraí",
+    "sigla": "NCA",
+    "ativo": true,
+    "tipo_unidade": {
+     "id": "7a7a7a7a-0000-4000-8000-000000000003",
+     "nome": "Núcleo"
+    },
+    "comarca": {
+     "id": "7b7b7b7b-0000-4000-8000-000000000002",
+     "nome": "Caracaraí"
+    },
+    "unidade_pai": {
+     "id": "aaaaaaa1-0000-4000-8000-000000000008",
+     "nome": "Núcleo do Interior",
+     "sigla": "NIN"
+    }
+   },
+   {
+    "id": "aaaaaaa1-0000-4000-8000-000000000004",
+    "nome": "Núcleo de Defesa da Família",
+    "sigla": "NDF",
+    "ativo": true,
+    "tipo_unidade": {
+     "id": "7a7a7a7a-0000-4000-8000-000000000003",
+     "nome": "Núcleo"
+    },
+    "comarca": {
+     "id": "7b7b7b7b-0000-4000-8000-000000000001",
+     "nome": "Boa Vista"
+    },
+    "unidade_pai": {
+     "id": "aaaaaaa1-0000-4000-8000-000000000013",
+     "nome": "Coordenação dos Núcleos",
+     "sigla": "CNU"
+    }
+   },
+   {
+    "id": "aaaaaaa1-0000-4000-8000-000000000003",
+    "nome": "Núcleo de Defesa do Consumidor",
+    "sigla": "NDC",
+    "ativo": true,
+    "tipo_unidade": {
+     "id": "7a7a7a7a-0000-4000-8000-000000000003",
+     "nome": "Núcleo"
+    },
+    "comarca": {
+     "id": "7b7b7b7b-0000-4000-8000-000000000001",
+     "nome": "Boa Vista"
+    },
+    "unidade_pai": {
+     "id": "aaaaaaa1-0000-4000-8000-000000000013",
+     "nome": "Coordenação dos Núcleos",
+     "sigla": "CNU"
+    }
+   },
+   {
+    "id": "aaaaaaa1-0000-4000-8000-000000000012",
+    "nome": "Núcleo de Rorainópolis",
+    "sigla": "NRO",
+    "ativo": true,
+    "tipo_unidade": {
+     "id": "7a7a7a7a-0000-4000-8000-000000000003",
+     "nome": "Núcleo"
+    },
+    "comarca": {
+     "id": "7b7b7b7b-0000-4000-8000-000000000003",
+     "nome": "Rorainópolis"
+    },
+    "unidade_pai": {
+     "id": "aaaaaaa1-0000-4000-8000-000000000008",
+     "nome": "Núcleo do Interior",
+     "sigla": "NIN"
+    }
+   },
+   {
+    "id": "aaaaaaa1-0000-4000-8000-000000000008",
+    "nome": "Núcleo do Interior",
+    "sigla": "NIN",
+    "ativo": true,
+    "tipo_unidade": {
+     "id": "7a7a7a7a-0000-4000-8000-000000000003",
+     "nome": "Núcleo"
+    },
+    "comarca": {
+     "id": "7b7b7b7b-0000-4000-8000-000000000001",
+     "nome": "Boa Vista"
+    },
+    "unidade_pai": {
+     "id": "aaaaaaa1-0000-4000-8000-000000000013",
+     "nome": "Coordenação dos Núcleos",
+     "sigla": "CNU"
+    }
+   }
+  ]
+ },
+ "GET /estrutura/tipos-unidade": {
+  "count": 5,
+  "limit": 10,
+  "offset": 0,
+  "result": [
+   {
+    "id": "7a7a7a7a-0000-4000-8000-000000000001",
+    "nome": "Órgão",
+    "ativo": true,
+    "descricao": "Órgão"
+   },
+   {
+    "id": "7a7a7a7a-0000-4000-8000-000000000002",
+    "nome": "Diretoria",
+    "ativo": true,
+    "descricao": "Diretoria"
+   },
+   {
+    "id": "7a7a7a7a-0000-4000-8000-000000000003",
+    "nome": "Núcleo",
+    "ativo": true,
+    "descricao": "Núcleo"
+   },
+   {
+    "id": "7a7a7a7a-0000-4000-8000-000000000004",
+    "nome": "Divisão",
+    "ativo": true,
+    "descricao": "Divisão"
+   },
+   {
+    "id": "7a7a7a7a-0000-4000-8000-000000000005",
+    "nome": "Coordenação",
+    "ativo": true,
+    "descricao": "Coordenação"
+   }
+  ]
+ },
+ "GET /estrutura/comarcas": {
+  "count": 3,
+  "limit": 10,
+  "offset": 0,
+  "result": [
+   {
+    "id": "7b7b7b7b-0000-4000-8000-000000000001",
+    "nome": "Boa Vista",
+    "municipio_sede": {
+     "codigo": 1400100,
+     "nome": "Boa Vista",
+     "uf_sigla": "RR"
+    },
+    "quantidade_municipios": 4
+   },
+   {
+    "id": "7b7b7b7b-0000-4000-8000-000000000002",
+    "nome": "Caracaraí",
+    "municipio_sede": {
+     "codigo": 1400209,
+     "nome": "Caracaraí",
+     "uf_sigla": "RR"
+    },
+    "quantidade_municipios": 2
+   },
+   {
+    "id": "7b7b7b7b-0000-4000-8000-000000000003",
+    "nome": "Rorainópolis",
+    "municipio_sede": {
+     "codigo": 1400472,
+     "nome": "Rorainópolis",
+     "uf_sigla": "RR"
+    },
+    "quantidade_municipios": 2
+   }
+  ]
+ }
+}

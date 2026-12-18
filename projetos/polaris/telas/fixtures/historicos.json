@@ -1,0 +1,87 @@
+{
+ "GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001/historico-de-lotacoes": {
+  "count": 2,
+  "limit": 10,
+  "offset": 0,
+  "result": [
+   {
+    "id": "fffffff1-0000-4000-8000-000000000001",
+    "data_inicio": "2026-08-03",
+    "data_fim": null,
+    "vigente": true,
+    "lotacao": {
+     "id": "aaaaaaa1-0000-4000-8000-000000000002",
+     "sigla": "DGP",
+     "nome": "Diretoria de Gestão de Pessoas"
+    },
+    "publicacao": {
+     "id": "99999994-0000-4000-8000-000000000402",
+     "numero": "402",
+     "ano": 2026,
+     "tipo": "PORTARIA"
+    }
+   },
+   {
+    "id": "fffffff2-0000-4000-8000-000000000001",
+    "data_inicio": "2026-03-16",
+    "data_fim": "2026-08-02",
+    "vigente": false,
+    "lotacao": {
+     "id": "aaaaaaa1-0000-4000-8000-000000000003",
+     "sigla": "NDC",
+     "nome": "Núcleo de Defesa do Consumidor"
+    },
+    "publicacao": {
+     "id": "99999995-0000-4000-8000-000000000132",
+     "numero": "132",
+     "ano": 2026,
+     "tipo": "PORTARIA"
+    }
+   }
+  ]
+ },
+ "GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001/provimentos": {
+  "count": 1,
+  "limit": 10,
+  "offset": 0,
+  "result": [
+   {
+    "id": "eeeeeee1-0000-4000-8000-000000000001",
+    "cargo": {
+     "id": "bbbbbbb1-0000-4000-8000-000000000002",
+     "nome": "Analista Jurídico",
+     "codigo": "AJ-01",
+     "tipo": "EFETIVO"
+    },
+    "forma": "NOMEACAO",
+    "natureza": "BASE",
+    "vigente": true,
+    "data_inicio": "2026-03-09",
+    "data_fim": null,
+    "data_exercicio": "2026-03-16",
+    "exoneracao": null,
+    "posse": {
+     "data_posse": "2026-03-09",
+     "publicacao": {
+      "id": "99999991-0000-4000-8000-000000000118",
+      "numero": "118",
+      "ano": 2026,
+      "tipo": "PORTARIA"
+     }
+    },
+    "publicacao": {
+     "id": "99999992-0000-4000-8000-000000000097",
+     "numero": "097",
+     "ano": 2026,
+     "tipo": "PORTARIA"
+    },
+    "publicacao_exercicio": {
+     "id": "99999993-0000-4000-8000-000000000131",
+     "numero": "131",
+     "ano": 2026,
+     "tipo": "PORTARIA"
+    }
+   }
+  ]
+ }
+}

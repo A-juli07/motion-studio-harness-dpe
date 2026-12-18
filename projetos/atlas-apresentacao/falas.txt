@@ -1,0 +1,12 @@
+# Uma fala por linha, na ordem: <arquivo> | <texto>. É daqui que sai cada wav de audio/linhas/.
+01_abertura | ATLAS: Sistema Integrado de Gestão Administrativa.
+02_conheca | Conheça os módulos que organizam a administração da Defensoria, todos no menu lateral, sempre à mão.
+03_acesso | Para entrar, use o acesso único da Defensoria, o mesmo dos outros sistemas. A tela inicial traz atalhos para o que você mais usa.
+05_contratos | Em Contratos, as atas, os contratos e a fiscalização, com aditivos, empenhos e pagamentos. O painel acompanha cada contrato, e os termos de cooperação têm cadastro próprio.
+06_convenios | Convênios reúne os descontos para servidores, estagiários e dependentes: o cadastro de cada parceiro e a consulta dos convênios vigentes.
+07_almoxarifado | O Almoxarifado controla o estoque do material de consumo: entradas, saídas e o saldo de cada item, com relatório.
+08_solicitacoes | Em Solicitações, você pede um bem, uma transferência, um reparo, uma baixa ou material de consumo, e acompanha o pedido até a conclusão.
+09_transparencia | Transparência é o portal público, aberto a qualquer cidadão, sem login: licitações, contratos e empenhos, com busca.
+10_sirius | O Sírius acompanha a avaliação de transparência da ATRICON. Ele verifica o site critério por critério, mostra o índice da Defensoria e gera o relatório em PDF.
+11_radar | O Radar de Contratações organiza o Plano de Contratações Anual: itens, unidades, calendário, prorrogações e alertas. E acompanha cada processo no SEI, etapa por etapa.
+13_fecho | ATLAS. A gestão da Defensoria em um só lugar.

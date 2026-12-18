@@ -1,0 +1,30 @@
+{
+ "dur": 106.2,
+ "bpm": 100,
+ "cenas": {
+  "01_abertura": 0,
+  "02_agenda": 7.8,
+  "03_busca": 20.4,
+  "04_copiar": 31.8,
+  "05_whatsapp": 41.4,
+  "06_documentos": 50.4,
+  "07_historico": 61.2,
+  "08_suporte": 70.2,
+  "09_celular": 79.8,
+  "10_tocantins": 91.2,
+  "11_fecho": 100.8
+ },
+ "falas": {
+  "01_abertura": 0.25,
+  "02_agenda": 8.05,
+  "03_busca": 20.65,
+  "04_copiar": 32.05,
+  "05_whatsapp": 41.65,
+  "06_documentos": 50.65,
+  "07_historico": 61.45,
+  "08_suporte": 70.45,
+  "09_celular": 80.05,
+  "10_tocantins": 91.45,
+  "11_fecho": 101.05
+ }
+}

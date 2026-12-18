@@ -1,0 +1,97 @@
+{
+ "GET /publicacoes": {
+  "count": 214,
+  "limit": 10,
+  "offset": 0,
+  "result": [
+   {
+    "id": "99999992-0000-4000-8000-000000000001",
+    "tipo": "PORTARIA",
+    "numero": "702",
+    "ano": 2026,
+    "data_expedicao": "2026-11-27",
+    "data_publicacao": "2026-11-27",
+    "ementa": "Nomeia João Pedro Sampaio para o cargo de Analista Jurídico.",
+    "veiculo_publicacao": "DOE-RR",
+    "vinculada": true
+   },
+   {
+    "id": "99999992-0000-4000-8000-000000000002",
+    "tipo": "PORTARIA",
+    "numero": "698",
+    "ano": 2026,
+    "data_expedicao": "2026-11-26",
+    "data_publicacao": "2026-11-26",
+    "ementa": "Lota Daniel Prado Siqueira na Diretoria de Tecnologia da Informação.",
+    "veiculo_publicacao": "DOE-RR",
+    "vinculada": true
+   },
+   {
+    "id": "99999992-0000-4000-8000-000000000003",
+    "tipo": "PORTARIA",
+    "numero": "688",
+    "ano": 2026,
+    "data_expedicao": "2026-11-24",
+    "data_publicacao": "2026-11-24",
+    "ementa": "Exonera, a pedido, Lucas Andrade Peixoto do cargo de Técnico Administrativo.",
+    "veiculo_publicacao": "DOE-RR",
+    "vinculada": true
+   },
+   {
+    "id": "99999992-0000-4000-8000-000000000004",
+    "tipo": "PORTARIA",
+    "numero": "681",
+    "ano": 2026,
+    "data_expedicao": "2026-11-20",
+    "data_publicacao": "2026-11-20",
+    "ementa": "Designa Isadora Vieira Campos para a função de Coordenador de Núcleo.",
+    "veiculo_publicacao": "DOE-RR",
+    "vinculada": true
+   },
+   {
+    "id": "99999992-0000-4000-8000-000000000005",
+    "tipo": "RESOLUCAO",
+    "numero": "044",
+    "ano": 2026,
+    "data_expedicao": "2026-11-19",
+    "data_publicacao": "2026-11-19",
+    "ementa": "Aprova o calendário de recesso forense de 2026.",
+    "veiculo_publicacao": "DOE-RR",
+    "vinculada": false
+   },
+   {
+    "id": "99999992-0000-4000-8000-000000000006",
+    "tipo": "PORTARIA",
+    "numero": "671",
+    "ano": 2026,
+    "data_expedicao": "2026-11-18",
+    "data_publicacao": "2026-11-18",
+    "ementa": "Desliga a estagiária Mariana Teles Fontes por conclusão do estágio.",
+    "veiculo_publicacao": "DOE-RR",
+    "vinculada": true
+   },
+   {
+    "id": "99999992-0000-4000-8000-000000000007",
+    "tipo": "PORTARIA",
+    "numero": "665",
+    "ano": 2026,
+    "data_expedicao": "2026-11-13",
+    "data_publicacao": "2026-11-13",
+    "ementa": "Renova a cessão de Heitor Mendes Carvalho por mais doze meses.",
+    "veiculo_publicacao": "DOE-RR",
+    "vinculada": true
+   },
+   {
+    "id": "99999992-0000-4000-8000-000000000008",
+    "tipo": "EDITAL",
+    "numero": "009",
+    "ano": 2026,
+    "data_expedicao": "2026-11-10",
+    "data_publicacao": "2026-11-10",
+    "ementa": "Abre seleção pública de estagiários de Direito.",
+    "veiculo_publicacao": "DOE-RR",
+    "vinculada": false
+   }
+  ]
+ }
+}

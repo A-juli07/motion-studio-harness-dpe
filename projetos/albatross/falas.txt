@@ -1,0 +1,15 @@
+# Uma fala por linha, na ordem: <arquivo> | <texto>. É daqui que sai cada wav de audio/linhas/.
+01_abertura | Albatross. Os eventos e mutirões da Defensoria, do convite ao relatório.
+02_acesso | Para entrar, use o acesso único da Defensoria.
+03_gestor | Se você organiza eventos, o Albatross acompanha cada etapa.
+04_eventos | Agora você monta um evento em poucos passos: configurações, perguntas do formulário, design e parceiros. O assistente com inteligência artificial escreve as orientações, e o formulário também sai em espanhol.
+05_divulgar | Para divulgar, você tem um link e um QR Code, e o cidadão se inscreve pelo celular, com prazo e limite de vagas.
+06_inscritos | Os inscritos e o resumo das respostas aparecem na hora, com filtros para você consultar.
+07_selecao | Precisa selecionar participantes? No processo seletivo, você confere os documentos de cada candidato com um checklist, registra o resultado e baixa a lista em Excel ou PDF.
+08_equipe | Você também monta a equipe: os perfis de atuação e a aprovação de cada voluntário.
+09_triagem | No dia do mutirão, a triagem confirma a presença de quem chega, entrega a senha e a pulseira e encaminha para o serviço certo.
+10_fila | A fila mostra quem está sendo chamado em cada sala, sem papel.
+11_painel | E o painel reúne os atendimentos, os serviços e a satisfação de quem foi atendido.
+12_servidor | E para você, servidor: os eventos internos ficam num só lugar, e a inscrição é feita direto no sistema.
+13_voluntario | Quer ser voluntário? Você se inscreve, acompanha sua escala e tem a frequência registrada.
+14_fecho | Albatross. Cada mutirão, do começo ao fim.

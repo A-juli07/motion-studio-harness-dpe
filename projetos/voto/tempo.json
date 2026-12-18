@@ -1,0 +1,38 @@
+{
+ "dur": 115.8,
+ "bpm": 100,
+ "cenas": {
+  "01_abertura": 0,
+  "02_acesso": 6.6,
+  "03_painel": 12,
+  "04_criar": 18.6,
+  "05_cadastro": 26.4,
+  "06_zeresima": 34.8,
+  "07_tokens": 45,
+  "08_aovivo": 54.6,
+  "09_apuracao": 63.6,
+  "10_eleitor": 72,
+  "11_identidade": 79.8,
+  "12_cedula": 85.8,
+  "13_revisar": 93.6,
+  "14_comprovante": 99.6,
+  "15_fecho": 108.6
+ },
+ "falas": {
+  "01_abertura": 0.25,
+  "02_acesso": 6.85,
+  "03_painel": 12.25,
+  "04_criar": 18.85,
+  "05_cadastro": 26.65,
+  "06_zeresima": 35.05,
+  "07_tokens": 45.25,
+  "08_aovivo": 54.85,
+  "09_apuracao": 63.85,
+  "10_eleitor": 72.25,
+  "11_identidade": 80.05,
+  "12_cedula": 86.05,
+  "13_revisar": 93.85,
+  "14_comprovante": 99.85,
+  "15_fecho": 108.85
+ }
+}

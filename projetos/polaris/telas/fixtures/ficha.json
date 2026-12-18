@@ -1,0 +1,172 @@
+{
+ "GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001": {
+  "id": "ccccccc1-0000-4000-8000-000000000001",
+  "tipo": "EFETIVO",
+  "ativo": true,
+  "criado_em": "2026-03-02T10:15:00-04:00",
+  "criado_por": {
+   "id": "ababab01-0000-4000-8000-000000000001",
+   "nome": "Clara Menezes"
+  },
+  "designacao_de_funcao_de_confianca_vigente": null,
+  "desligamento": null,
+  "estabilizacao": null,
+  "pessoa": {
+   "id": "ddddddd1-0000-4000-8000-000000000001",
+   "nome": "Ana Lacerda",
+   "cpf": "111.222.333-01",
+   "nome_social": null,
+   "data_nascimento": "1991-06-14",
+   "sexo": "F",
+   "email": "ana.lacerda@exemplo.def.br",
+   "telefone": "(95) 90000-0101",
+   "estado_civil": "CASADO",
+   "escolaridade": "ESPECIALIZACAO",
+   "nome_mae": "Rita Moraes Lacerda",
+   "nome_pai": "Paulo Lacerda",
+   "contato_emergencia_nome": "Paulo Lacerda",
+   "contato_emergencia_telefone": "(95) 90000-0202",
+   "nacionalidade": {
+    "codigo_iso": "BR",
+    "nome": "Brasil"
+   },
+   "pais_nascimento": {
+    "codigo_iso": "BR",
+    "nome": "Brasil"
+   },
+   "naturalidade": {
+    "codigo": 1400100,
+    "nome": "Boa Vista",
+    "uf_sigla": "RR"
+   },
+   "endereco": {
+    "logradouro": "Rua das Acácias",
+    "numero": "100",
+    "complemento": "Casa 2",
+    "bairro": "Centro",
+    "cep": "69300-000",
+    "municipio": {
+     "codigo": 1400100,
+     "nome": "Boa Vista",
+     "uf_sigla": "RR"
+    }
+   }
+  },
+  "provimento_de_base": {
+   "id": "eeeeeee1-0000-4000-8000-000000000001",
+   "cargo": {
+    "id": "bbbbbbb1-0000-4000-8000-000000000002",
+    "nome": "Analista Jurídico"
+   },
+   "data_exercicio": "2026-03-16",
+   "posse": {
+    "data_posse": "2026-03-09",
+    "publicacao": {
+     "id": "99999991-0000-4000-8000-000000000118",
+     "numero": "118",
+     "ano": 2026,
+     "tipo": "PORTARIA"
+    }
+   },
+   "publicacao": {
+    "id": "99999992-0000-4000-8000-000000000097",
+    "numero": "097",
+    "ano": 2026,
+    "tipo": "PORTARIA"
+   },
+   "publicacao_exercicio": {
+    "id": "99999993-0000-4000-8000-000000000131",
+    "numero": "131",
+    "ano": 2026,
+    "tipo": "PORTARIA"
+   }
+  },
+  "provimento_em_comissao": null,
+  "totais": {
+   "provimentos_historicos": 1,
+   "vinculos_lotacao_historicos": 2
+  },
+  "vinculo_lotacao_vigente": {
+   "id": "fffffff1-0000-4000-8000-000000000001",
+   "data_inicio": "2026-08-03",
+   "lotacao": {
+    "id": "aaaaaaa1-0000-4000-8000-000000000002",
+    "sigla": "DGP",
+    "nome": "Diretoria de Gestão de Pessoas"
+   },
+   "publicacao": {
+    "id": "99999994-0000-4000-8000-000000000402",
+    "numero": "402",
+    "ano": 2026,
+    "tipo": "PORTARIA"
+   }
+  }
+ },
+ "GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001/dados-sensiveis": {
+  "doador_de_orgaos": true,
+  "doador_de_sangue": true,
+  "fator_rh": "POSITIVO",
+  "grupo_sanguineo": "O",
+  "orientacao_sexual": null,
+  "raca_cor": "PARDA"
+ },
+ "GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001/deficiencia": null,
+ "GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001/documentos-pessoais": {
+  "rg": {
+   "numero": "0000101",
+   "orgao_emissor": "SSP",
+   "uf": "RR",
+   "data_expedicao": "2009-05-20",
+   "segunda_via": false
+  },
+  "titulo_eleitor": {
+   "numero": "0000 0000 0101",
+   "zona": 1,
+   "secao": 101,
+   "data_emissao": "2009-08-11",
+   "municipio": {
+    "codigo": 1400100,
+    "nome": "Boa Vista",
+    "uf_sigla": "RR"
+   }
+  },
+  "cnh": {
+   "numero": "00000000101",
+   "categoria": "B",
+   "uf": "RR",
+   "validade": "2030-06-14",
+   "data_emissao": "2025-06-14",
+   "primeira_habilitacao": "2010-02-01"
+  },
+  "nis": null,
+  "reservista": null,
+  "conselho_profissional": {
+   "conselho": "OAB",
+   "numero": "0101",
+   "uf": "RR",
+   "data_inscricao": "2015-04-10"
+  }
+ },
+ "GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001/formacoes-academicas": [
+  {
+   "id": "cfcfcf01-0000-4000-8000-000000000001",
+   "grau": "SUPERIOR_COMPLETO",
+   "curso": "Direito",
+   "instituicao": "Universidade Exemplo",
+   "situacao": "CONCLUIDA",
+   "data_inicio": "2009-02-01",
+   "data_conclusao": "2013-12-15",
+   "carga_horaria": 3700
+  },
+  {
+   "id": "cfcfcf01-0000-4000-8000-000000000002",
+   "grau": "ESPECIALIZACAO",
+   "curso": "Gestão Pública",
+   "instituicao": "Instituto Exemplo de Ensino",
+   "situacao": "CONCLUIDA",
+   "data_inicio": "2018-03-01",
+   "data_conclusao": "2019-09-30",
+   "carga_horaria": 420
+  }
+ ]
+}

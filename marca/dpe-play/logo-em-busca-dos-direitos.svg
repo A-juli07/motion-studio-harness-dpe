@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 16 372 262" width="372" height="262" role="img" aria-labelledby="t">
+<title id="t">Em Busca dos Direitos</title>
+<defs>
+  <radialGradient id="lente" cx="40%" cy="35%" r="70%">
+    <stop offset="0" stop-color="#5ec465"/><stop offset=".55" stop-color="#2f8a46"/><stop offset="1" stop-color="#1b581e"/>
+  </radialGradient>
+  <linearGradient id="cabo" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ffdb3d"/><stop offset="1" stop-color="#f2b705"/>
+  </linearGradient>
+  <filter id="sombra" x="-15%" y="-15%" width="130%" height="140%">
+    <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#0c2f20" flood-opacity=".28"/>
+  </filter>
+</defs>
+<g filter="url(#sombra)">
+  <g stroke="#ffcc00" stroke-width="9" stroke-linecap="round"><line x1="64" y1="58" x2="38" y2="40"/><line x1="52" y1="106" x2="22" y2="102"/><line x1="66" y1="158" x2="40" y2="172"/><line x1="308" y1="58" x2="334" y2="40"/><line x1="320" y1="106" x2="350" y2="102"/><line x1="306" y1="158" x2="332" y2="172"/></g>
+  <g fill="#5ec465"><circle cx="30" cy="136" r="7"/><circle cx="346" cy="148" r="7"/></g>
+  <g transform="rotate(45 186 126)">
+    <rect x="169" y="212" width="34" height="86" rx="14" fill="#fff"/>
+    <rect x="175" y="218" width="22" height="74" rx="9" fill="url(#cabo)" stroke="#0f3d21" stroke-width="5"/>
+    <rect x="171" y="206" width="30" height="18" rx="5" fill="#0f3d21"/>
+  </g>
+  <circle cx="186" cy="126" r="96" fill="#fff"/>
+  <circle cx="186" cy="126" r="84" fill="url(#lente)" stroke="#0f3d21" stroke-width="8"/>
+  <path d="M128 100 A62 62 0 0 1 168 64" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".55"/>
+  <g fill="#fff" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="186" y1="82" x2="186" y2="166" stroke-width="8"/>
+    <circle cx="186" cy="80" r="7" stroke="none"/>
+    <line x1="140" y1="98" x2="232" y2="98" stroke-width="7"/>
+    <path d="M160 170 h52 l-6 -8 h-40 z" stroke-width="4"/>
+    <g fill="none" stroke-width="3.5"><path d="M140 98 l-18 34 M140 98 l18 34 M232 98 l-18 34 M232 98 l18 34"/></g>
+    <path d="M118 132 h44 a22 14 0 0 1 -44 0 z" stroke="none"/>
+    <path d="M210 132 h44 a22 14 0 0 1 -44 0 z" stroke="none"/>
+  </g>
+</g>
+</svg>

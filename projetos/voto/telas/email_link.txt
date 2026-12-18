@@ -1,0 +1,14 @@
+Olá, Dra. Marina Duarte Lopes.
+
+A Comissão Eleitoral da Defensoria Pública do Estado de Roraima informa que seu nome consta na lista de eleitores habilitados da eleição "Conselho Superior 2027", cuja votação estará aberta no dia 10 de dezembro, das 08:00 às 18:00.
+
+Para registrar seu voto, acesse o link abaixo, gerado exclusivamente em seu nome:
+https://voto.exemplo.def.br/votar/token/?t=Vt7kQ2mZx9Pa
+
+O link é pessoal e intransferível, válido para um único acesso por até 24 hora(s) a partir deste envio.
+
+Em caso de dúvida, entre em contato com a Comissão Eleitoral.
+
+Atenciosamente,
+Comissão Eleitoral
+Defensoria Pública do Estado de Roraima

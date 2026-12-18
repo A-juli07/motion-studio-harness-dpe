@@ -1,0 +1,32 @@
+{
+  "POST /api/tools/merge-pdf": {
+    "_arquivo": "assets_extra/juntar/saida_juntar.pdf",
+    "_tipo": "application/pdf",
+    "_cabecalhos": {
+      "Content-Disposition": "attachment; filename=\"documentos_unidos.pdf\""
+    }
+  },
+  "POST /api/tools/compress-pdf": {
+    "_arquivo": "assets_extra/juntar/saida_comprimir.pdf",
+    "_tipo": "application/pdf",
+    "_cabecalhos": {
+      "Content-Disposition": "attachment; filename=\"Anexo_Fotografico_Vistoria_031-2026_comprimido.pdf\""
+    }
+  },
+  "GET /api/_video/juntar/Oficio_112-2026_DPE-RR.pdf": {
+    "_arquivo": "assets_extra/juntar/Oficio_112-2026_DPE-RR.pdf",
+    "_tipo": "application/pdf"
+  },
+  "GET /api/_video/juntar/Termo_de_Declaracao_2026-004871.pdf": {
+    "_arquivo": "assets_extra/juntar/Termo_de_Declaracao_2026-004871.pdf",
+    "_tipo": "application/pdf"
+  },
+  "GET /api/_video/juntar/Relatorio_de_Atendimento_nov-2026.pdf": {
+    "_arquivo": "assets_extra/juntar/Relatorio_de_Atendimento_nov-2026.pdf",
+    "_tipo": "application/pdf"
+  },
+  "GET /api/_video/juntar/Anexo_Fotografico_Vistoria_031-2026.pdf": {
+    "_arquivo": "assets_extra/juntar/Anexo_Fotografico_Vistoria_031-2026.pdf",
+    "_tipo": "application/pdf"
+  }
+}

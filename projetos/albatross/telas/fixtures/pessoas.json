@@ -1,0 +1,1955 @@
+{
+ "GET /api/processos-seletivos/": [
+  {
+   "id": "ps-estagio-direito-2027",
+   "evento": "fe-estagio-direito-2027",
+   "titulo": "Seleção de estagiários de Direito 2027",
+   "status": "published",
+   "fase": "analise",
+   "fase_label": "Análise das inscrições",
+   "inscricoes": {
+    "situacao": "encerradas",
+    "inicio": "2026-11-03",
+    "fim": "2026-11-20"
+   },
+   "total_inscricoes": 48,
+   "decididas": 37,
+   "criado_em": "2026-10-06T10:12:00-04:00"
+  },
+  {
+   "id": "ps-residencia-juridica-2027",
+   "evento": "fe-residencia-juridica-2027",
+   "titulo": "Residência Jurídica 2027",
+   "status": "published",
+   "fase": "analise",
+   "fase_label": "Inscrições abertas",
+   "inscricoes": {
+    "situacao": "abertas",
+    "inicio": "2026-11-23",
+    "fim": "2026-12-11"
+   },
+   "total_inscricoes": 17,
+   "decididas": 0,
+   "criado_em": "2026-11-10T09:00:00-04:00"
+  },
+  {
+   "id": "ps-estagio-psicologia-2027",
+   "evento": "fe-estagio-psicologia-2027",
+   "titulo": "Seleção de estagiários de Psicologia 2027",
+   "status": "draft",
+   "fase": "analise",
+   "fase_label": "Em preparação",
+   "inscricoes": {
+    "situacao": "indisponiveis",
+    "inicio": null,
+    "fim": null
+   },
+   "total_inscricoes": 0,
+   "decididas": 0,
+   "criado_em": "2026-11-26T14:30:00-04:00"
+  },
+  {
+   "id": "ps-redacao-2026",
+   "evento": "fe-redacao-2026",
+   "titulo": "Concurso de redação \"Meus direitos, minha voz\" 2026",
+   "status": "closed",
+   "fase": "encerrado",
+   "fase_label": "Encerrado",
+   "inscricoes": {
+    "situacao": "encerradas",
+    "inicio": "2026-08-04",
+    "fim": "2026-09-05"
+   },
+   "total_inscricoes": 63,
+   "decididas": 63,
+   "criado_em": "2026-07-15T11:00:00-04:00"
+  }
+ ],
+ "GET /api/processos-seletivos/ps-estagio-direito-2027/": {
+  "id": "ps-estagio-direito-2027",
+  "evento": "fe-estagio-direito-2027",
+  "titulo": "Seleção de estagiários de Direito 2027",
+  "status": "published",
+  "fase": "analise",
+  "fase_label": "Análise das inscrições",
+  "inscricoes": {
+   "situacao": "encerradas",
+   "inicio": "2026-11-03",
+   "fim": "2026-11-20"
+  },
+  "contagem": {
+   "total": 48,
+   "recebida": 4,
+   "em_analise": 7,
+   "deferida": 29,
+   "indeferida": 8
+  },
+  "deferidas_incompletas": 0,
+  "etapas": [
+   {
+    "id": "et1",
+    "nome": "Inscrições",
+    "inicio": "2026-11-03",
+    "fim": "2026-11-20",
+    "status": "concluida"
+   },
+   {
+    "id": "et2",
+    "nome": "Análise documental",
+    "inicio": "2026-11-23",
+    "fim": "2026-12-04",
+    "status": "em_andamento"
+   },
+   {
+    "id": "et3",
+    "nome": "Resultado preliminar",
+    "inicio": "2026-12-07",
+    "fim": "2026-12-07",
+    "status": "futura"
+   },
+   {
+    "id": "et4",
+    "nome": "Prazo de recursos",
+    "inicio": "2026-12-08",
+    "fim": "2026-12-10",
+    "status": "futura"
+   },
+   {
+    "id": "et5",
+    "nome": "Resultado definitivo",
+    "inicio": "2026-12-15",
+    "fim": "2026-12-15",
+    "status": "futura"
+   }
+  ],
+  "documentos": [
+   {
+    "id": "doc1",
+    "tipo": "edital",
+    "tipo_label": "Edital",
+    "titulo": "Edital nº 01/2026 – Seleção de estagiários de Direito",
+    "nome_original": "edital-estagio-direito-2027.pdf",
+    "tamanho": 412000,
+    "publicado": true,
+    "publicado_em": "2026-10-28T10:00:00-04:00",
+    "enviado_em": "2026-10-27T16:20:00-04:00",
+    "enviado_por": "Paulo Henrique Sena",
+    "gerado": false
+   },
+   {
+    "id": "doc2",
+    "tipo": "anexo",
+    "tipo_label": "Anexo",
+    "titulo": "Anexo I – Modelo de currículo",
+    "nome_original": "anexo-i-modelo-curriculo.pdf",
+    "tamanho": 96000,
+    "publicado": true,
+    "publicado_em": "2026-10-28T10:00:00-04:00",
+    "enviado_em": "2026-10-27T16:22:00-04:00",
+    "enviado_por": "Paulo Henrique Sena",
+    "gerado": false
+   },
+   {
+    "id": "doc3",
+    "tipo": "retificacao",
+    "tipo_label": "Retificação",
+    "titulo": "Retificação nº 01 – Prorrogação das inscrições",
+    "nome_original": "retificacao-01.pdf",
+    "tamanho": 58000,
+    "publicado": true,
+    "publicado_em": "2026-11-12T09:30:00-04:00",
+    "enviado_em": "2026-11-12T09:10:00-04:00",
+    "enviado_por": "Paulo Henrique Sena",
+    "gerado": false
+   }
+  ],
+  "checklist": [
+   {
+    "id": "ck-matr",
+    "descricao": "Declaração de matrícula",
+    "item_edital": "4.1 b",
+    "pergunta": "p-matr",
+    "pergunta_label": "Declaração de matrícula",
+    "pergunta_tipo": "file",
+    "pergunta_obrigatoria": true,
+    "ordem": 1,
+    "conferencias": 41
+   },
+   {
+    "id": "ck-ident",
+    "descricao": "Documento de identidade com foto",
+    "item_edital": "4.1 a",
+    "pergunta": "p-ident",
+    "pergunta_label": "Documento de identidade com foto",
+    "pergunta_tipo": "file",
+    "pergunta_obrigatoria": true,
+    "ordem": 2,
+    "conferencias": 41
+   },
+   {
+    "id": "ck-hist",
+    "descricao": "Histórico acadêmico",
+    "item_edital": "4.1 c",
+    "pergunta": "p-hist",
+    "pergunta_label": "Histórico acadêmico",
+    "pergunta_tipo": "file",
+    "pergunta_obrigatoria": true,
+    "ordem": 3,
+    "conferencias": 39
+   },
+   {
+    "id": "ck-sem",
+    "descricao": "Estar cursando do 5º ao 8º semestre",
+    "item_edital": "3.2",
+    "pergunta": "p-sem",
+    "pergunta_label": "Semestre atual",
+    "pergunta_tipo": "select",
+    "pergunta_obrigatoria": true,
+    "ordem": 4,
+    "conferencias": 40
+   },
+   {
+    "id": "ck-curr",
+    "descricao": "Currículo atualizado",
+    "item_edital": "4.1 d",
+    "pergunta": "p-curr",
+    "pergunta_label": "Currículo",
+    "pergunta_tipo": "file",
+    "pergunta_obrigatoria": true,
+    "ordem": 5,
+    "conferencias": 37
+   }
+  ],
+  "perguntas": [
+   {
+    "id": "p-nome",
+    "label": "Nome completo",
+    "tipo": "text",
+    "tipo_label": "Texto curto",
+    "obrigatoria": true
+   },
+   {
+    "id": "p-email",
+    "label": "E-mail",
+    "tipo": "email",
+    "tipo_label": "E-mail",
+    "obrigatoria": true
+   },
+   {
+    "id": "p-inst",
+    "label": "Instituição de ensino",
+    "tipo": "text",
+    "tipo_label": "Texto curto",
+    "obrigatoria": true
+   },
+   {
+    "id": "p-sem",
+    "label": "Semestre atual",
+    "tipo": "select",
+    "tipo_label": "Lista de opções",
+    "obrigatoria": true
+   },
+   {
+    "id": "p-turno",
+    "label": "Turno disponível para o estágio",
+    "tipo": "select",
+    "tipo_label": "Lista de opções",
+    "obrigatoria": true
+   },
+   {
+    "id": "p-matr",
+    "label": "Declaração de matrícula",
+    "tipo": "file",
+    "tipo_label": "Arquivo",
+    "obrigatoria": true
+   },
+   {
+    "id": "p-ident",
+    "label": "Documento de identidade com foto",
+    "tipo": "file",
+    "tipo_label": "Arquivo",
+    "obrigatoria": true
+   },
+   {
+    "id": "p-hist",
+    "label": "Histórico acadêmico",
+    "tipo": "file",
+    "tipo_label": "Arquivo",
+    "obrigatoria": true
+   },
+   {
+    "id": "p-curr",
+    "label": "Currículo",
+    "tipo": "file",
+    "tipo_label": "Arquivo",
+    "obrigatoria": true
+   }
+  ],
+  "publicacoes": [],
+  "pendencias": {
+   "preliminar": [
+    "Ainda há 11 inscrição(ões) sem decisão."
+   ],
+   "definitivo": [
+    "Publique antes o resultado preliminar."
+   ]
+  }
+ },
+ "GET /api/eventos/fe-estagio-direito-2027/": {
+  "id": "fe-estagio-direito-2027",
+  "tipo": "processo_seletivo",
+  "formulario_publico_id": "fe-estagio-direito-2027",
+  "evento": "ev-estagio-direito-2027",
+  "evento_titulo": "Seleção de estagiários de Direito 2027",
+  "evento_local": "Defensoria Pública do Estado de Roraima",
+  "evento_descricao": "",
+  "evento_data": null,
+  "evento_permite_multiplos_parceiros_publico": false,
+  "titulo_es": "",
+  "descricao_es": "",
+  "publico_alvo": "externo",
+  "endereco_acesso": "",
+  "data_fim": null,
+  "hora_inicio": null,
+  "hora_fim": null,
+  "inscricoes_inicio": "2026-11-03",
+  "inscricoes_fim": "2026-11-20",
+  "inscricoes_encerradas_em": null,
+  "inscricoes_abertas": false,
+  "capacidade_participantes": null,
+  "situacao_inscricoes": "encerradas",
+  "vagas_ocupadas": 48,
+  "vagas_restantes": null,
+  "status": "published",
+  "public_token": "demo-fe-estagio-direito-2027",
+  "banner": null,
+  "logo": null,
+  "background_image": null,
+  "background_color": "#0f5132",
+  "layout_publico": "split",
+  "perguntas": [],
+  "perguntas_resumo": {
+   "total": 9,
+   "obrigatorias": 7,
+   "secoes": 2
+  },
+  "created_at": "2026-10-06T10:12:00-04:00",
+  "updated_at": "2026-11-20T23:59:00-04:00"
+ },
+ "GET /api/processos-seletivos/ps-estagio-direito-2027/inscricoes/": {
+  "inscricoes": [
+   {
+    "id": "i01",
+    "protocolo": "EST27-0012",
+    "nome": "Bruno Teixeira Lacerda",
+    "inscrito_em": "2026-11-03T09:41:00-04:00",
+    "situacao": "deferida",
+    "conferidos": 5,
+    "total_itens": 5,
+    "alertas": 0,
+    "responsavel": "Paulo Henrique Sena"
+   },
+   {
+    "id": "i02",
+    "protocolo": "EST27-0015",
+    "nome": "Camila Rezende Fontes",
+    "inscrito_em": "2026-11-04T14:07:00-04:00",
+    "situacao": "deferida",
+    "conferidos": 5,
+    "total_itens": 5,
+    "alertas": 0,
+    "responsavel": "Paulo Henrique Sena"
+   },
+   {
+    "id": "i03",
+    "protocolo": "EST27-0018",
+    "nome": "Diego Amaral Pinheiro",
+    "inscrito_em": "2026-11-05T20:33:00-04:00",
+    "situacao": "indeferida",
+    "conferidos": 5,
+    "total_itens": 5,
+    "alertas": 1,
+    "responsavel": "Paulo Henrique Sena"
+   },
+   {
+    "id": "i04",
+    "protocolo": "EST27-0021",
+    "nome": "Fernanda Lopes Cardim",
+    "inscrito_em": "2026-11-07T11:18:00-04:00",
+    "situacao": "deferida",
+    "conferidos": 5,
+    "total_itens": 5,
+    "alertas": 0,
+    "responsavel": "Aline Barros Monteiro"
+   },
+   {
+    "id": "i05",
+    "protocolo": "EST27-0024",
+    "nome": "Gustavo Prado Vilela",
+    "inscrito_em": "2026-11-09T08:52:00-04:00",
+    "situacao": "em_analise",
+    "conferidos": 2,
+    "total_itens": 5,
+    "alertas": 0,
+    "responsavel": "Aline Barros Monteiro"
+   },
+   {
+    "id": "i06",
+    "protocolo": "EST27-0027",
+    "nome": "Helena Antunes Barreto",
+    "inscrito_em": "2026-11-11T19:26:00-04:00",
+    "situacao": "deferida",
+    "conferidos": 5,
+    "total_itens": 5,
+    "alertas": 0,
+    "responsavel": "Aline Barros Monteiro"
+   },
+   {
+    "id": "i07",
+    "protocolo": "EST27-0030",
+    "nome": "Igor Matos Quintela",
+    "inscrito_em": "2026-11-13T16:45:00-04:00",
+    "situacao": "recebida",
+    "conferidos": 0,
+    "total_itens": 5,
+    "alertas": 0,
+    "responsavel": ""
+   },
+   {
+    "id": "i08",
+    "protocolo": "EST27-0033",
+    "nome": "Juliana Torres Medeiros",
+    "inscrito_em": "2026-11-16T10:03:00-04:00",
+    "situacao": "deferida",
+    "conferidos": 5,
+    "total_itens": 5,
+    "alertas": 0,
+    "responsavel": "Paulo Henrique Sena"
+   },
+   {
+    "id": "i09",
+    "protocolo": "EST27-0036",
+    "nome": "Kauã Ribeiro Salgado",
+    "inscrito_em": "2026-11-18T22:14:00-04:00",
+    "situacao": "indeferida",
+    "conferidos": 5,
+    "total_itens": 5,
+    "alertas": 2,
+    "responsavel": "Aline Barros Monteiro"
+   },
+   {
+    "id": "i10",
+    "protocolo": "EST27-0041",
+    "nome": "Larissa Duarte Nogueira",
+    "inscrito_em": "2026-11-20T21:14:00-04:00",
+    "situacao": "em_analise",
+    "conferidos": 4,
+    "total_itens": 5,
+    "alertas": 0,
+    "responsavel": "Marina Albuquerque Teles"
+   }
+  ],
+  "total": 48
+ },
+ "GET /api/processos-seletivos/ps-estagio-direito-2027/inscricoes/i10/": {
+  "id": "i10",
+  "protocolo": "EST27-0041",
+  "nome": "Larissa Duarte Nogueira",
+  "documento": {
+   "tipo_label": "CPF",
+   "valor": "12345678900"
+  },
+  "telefone": "(95) 90000-4127",
+  "inscrito_em": "2026-11-20T21:14:00-04:00",
+  "situacao": "em_analise",
+  "justificativa": "",
+  "responsavel": "Marina Albuquerque Teles",
+  "alertas": [],
+  "checklist": [
+   {
+    "id": "ck-matr",
+    "descricao": "Declaração de matrícula",
+    "item_edital": "4.1 b",
+    "pergunta": "p-matr",
+    "pergunta_label": "Declaração de matrícula",
+    "pergunta_tipo": "file",
+    "pergunta_obrigatoria": true,
+    "ordem": 1,
+    "conferencias": 41,
+    "resultado": "adequado",
+    "arquivo": {
+     "id": "a-matr",
+     "nome": "declaracao-matricula-larissa.png",
+     "tamanho": 286000,
+     "content_type": "image/png"
+    },
+    "resposta": null
+   },
+   {
+    "id": "ck-ident",
+    "descricao": "Documento de identidade com foto",
+    "item_edital": "4.1 a",
+    "pergunta": "p-ident",
+    "pergunta_label": "Documento de identidade com foto",
+    "pergunta_tipo": "file",
+    "pergunta_obrigatoria": true,
+    "ordem": 2,
+    "conferencias": 41,
+    "resultado": "adequado",
+    "arquivo": {
+     "id": "a-ident",
+     "nome": "identidade-larissa.png",
+     "tamanho": 734000,
+     "content_type": "image/png"
+    },
+    "resposta": null
+   },
+   {
+    "id": "ck-hist",
+    "descricao": "Histórico acadêmico",
+    "item_edital": "4.1 c",
+    "pergunta": "p-hist",
+    "pergunta_label": "Histórico acadêmico",
+    "pergunta_tipo": "file",
+    "pergunta_obrigatoria": true,
+    "ordem": 3,
+    "conferencias": 39,
+    "resultado": "adequado",
+    "arquivo": {
+     "id": "a-hist",
+     "nome": "historico-academico.png",
+     "tamanho": 1210000,
+     "content_type": "image/png"
+    },
+    "resposta": null
+   },
+   {
+    "id": "ck-sem",
+    "descricao": "Estar cursando do 5º ao 8º semestre",
+    "item_edital": "3.2",
+    "pergunta": "p-sem",
+    "pergunta_label": "Semestre atual",
+    "pergunta_tipo": "select",
+    "pergunta_obrigatoria": true,
+    "ordem": 4,
+    "conferencias": 40,
+    "resultado": "adequado",
+    "arquivo": null,
+    "resposta": "7º semestre"
+   },
+   {
+    "id": "ck-curr",
+    "descricao": "Currículo atualizado",
+    "item_edital": "4.1 d",
+    "pergunta": "p-curr",
+    "pergunta_label": "Currículo",
+    "pergunta_tipo": "file",
+    "pergunta_obrigatoria": true,
+    "ordem": 5,
+    "conferencias": 37,
+    "resultado": null,
+    "arquivo": {
+     "id": "a-curr",
+     "nome": "curriculo-larissa-nogueira.png",
+     "tamanho": 352000,
+     "content_type": "image/png"
+    },
+    "resposta": null
+   }
+  ],
+  "respostas": [
+   {
+    "pergunta": "Nome completo",
+    "tipo": "text",
+    "valor": "Larissa Duarte Nogueira",
+    "arquivo": null
+   },
+   {
+    "pergunta": "E-mail",
+    "tipo": "email",
+    "valor": "larissa.nogueira@exemplo.com",
+    "arquivo": null
+   },
+   {
+    "pergunta": "Instituição de ensino",
+    "tipo": "text",
+    "valor": "Centro Universitário Serra Azul",
+    "arquivo": null
+   },
+   {
+    "pergunta": "Semestre atual",
+    "tipo": "select",
+    "valor": "7º semestre",
+    "arquivo": null
+   },
+   {
+    "pergunta": "Turno disponível para o estágio",
+    "tipo": "select",
+    "valor": "Manhã",
+    "arquivo": null
+   },
+   {
+    "pergunta": "Declaração de matrícula",
+    "tipo": "file",
+    "valor": null,
+    "arquivo": {
+     "id": "a-matr",
+     "nome": "declaracao-matricula-larissa.png",
+     "tamanho": 286000,
+     "content_type": "image/png"
+    }
+   },
+   {
+    "pergunta": "Documento de identidade com foto",
+    "tipo": "file",
+    "valor": null,
+    "arquivo": {
+     "id": "a-ident",
+     "nome": "identidade-larissa.png",
+     "tamanho": 734000,
+     "content_type": "image/png"
+    }
+   },
+   {
+    "pergunta": "Histórico acadêmico",
+    "tipo": "file",
+    "valor": null,
+    "arquivo": {
+     "id": "a-hist",
+     "nome": "historico-academico.png",
+     "tamanho": 1210000,
+     "content_type": "image/png"
+    }
+   },
+   {
+    "pergunta": "Currículo",
+    "tipo": "file",
+    "valor": null,
+    "arquivo": {
+     "id": "a-curr",
+     "nome": "curriculo-larissa-nogueira.png",
+     "tamanho": 352000,
+     "content_type": "image/png"
+    }
+   }
+  ],
+  "historico": [
+   {
+    "em": "2026-11-20T21:14:00-04:00",
+    "por": "Larissa Duarte Nogueira",
+    "tipo": "situacao",
+    "de": "",
+    "para": "Recebida",
+    "texto": "Inscrição enviada pela página pública."
+   },
+   {
+    "em": "2026-11-30T09:12:00-04:00",
+    "por": "Marina Albuquerque Teles",
+    "tipo": "situacao",
+    "de": "Recebida",
+    "para": "Em análise",
+    "texto": ""
+   },
+   {
+    "em": "2026-11-30T09:14:00-04:00",
+    "por": "Marina Albuquerque Teles",
+    "tipo": "conferencia",
+    "de": "",
+    "para": "",
+    "texto": "Declaração de matrícula: adequado"
+   },
+   {
+    "em": "2026-11-30T09:16:00-04:00",
+    "por": "Marina Albuquerque Teles",
+    "tipo": "conferencia",
+    "de": "",
+    "para": "",
+    "texto": "Documento de identidade com foto: adequado"
+   },
+   {
+    "em": "2026-11-30T09:19:00-04:00",
+    "por": "Marina Albuquerque Teles",
+    "tipo": "conferencia",
+    "de": "",
+    "para": "",
+    "texto": "Histórico acadêmico: adequado"
+   },
+   {
+    "em": "2026-11-30T09:20:00-04:00",
+    "por": "Marina Albuquerque Teles",
+    "tipo": "conferencia",
+    "de": "",
+    "para": "",
+    "texto": "Estar cursando do 5º ao 8º semestre: adequado"
+   }
+  ]
+ },
+ "POST /api/processos-seletivos/ps-estagio-direito-2027/inscricoes/i10/conferir/": {
+  "id": "i10",
+  "protocolo": "EST27-0041",
+  "nome": "Larissa Duarte Nogueira",
+  "documento": {
+   "tipo_label": "CPF",
+   "valor": "12345678900"
+  },
+  "telefone": "(95) 90000-4127",
+  "inscrito_em": "2026-11-20T21:14:00-04:00",
+  "situacao": "em_analise",
+  "justificativa": "",
+  "responsavel": "Marina Albuquerque Teles",
+  "alertas": [],
+  "checklist": [
+   {
+    "id": "ck-matr",
+    "descricao": "Declaração de matrícula",
+    "item_edital": "4.1 b",
+    "pergunta": "p-matr",
+    "pergunta_label": "Declaração de matrícula",
+    "pergunta_tipo": "file",
+    "pergunta_obrigatoria": true,
+    "ordem": 1,
+    "conferencias": 41,
+    "resultado": "adequado",
+    "arquivo": {
+     "id": "a-matr",
+     "nome": "declaracao-matricula-larissa.png",
+     "tamanho": 286000,
+     "content_type": "image/png"
+    },
+    "resposta": null
+   },
+   {
+    "id": "ck-ident",
+    "descricao": "Documento de identidade com foto",
+    "item_edital": "4.1 a",
+    "pergunta": "p-ident",
+    "pergunta_label": "Documento de identidade com foto",
+    "pergunta_tipo": "file",
+    "pergunta_obrigatoria": true,
+    "ordem": 2,
+    "conferencias": 41,
+    "resultado": "adequado",
+    "arquivo": {
+     "id": "a-ident",
+     "nome": "identidade-larissa.png",
+     "tamanho": 734000,
+     "content_type": "image/png"
+    },
+    "resposta": null
+   },
+   {
+    "id": "ck-hist",
+    "descricao": "Histórico acadêmico",
+    "item_edital": "4.1 c",
+    "pergunta": "p-hist",
+    "pergunta_label": "Histórico acadêmico",
+    "pergunta_tipo": "file",
+    "pergunta_obrigatoria": true,
+    "ordem": 3,
+    "conferencias": 39,
+    "resultado": "adequado",
+    "arquivo": {
+     "id": "a-hist",
+     "nome": "historico-academico.png",
+     "tamanho": 1210000,
+     "content_type": "image/png"
+    },
+    "resposta": null
+   },
+   {
+    "id": "ck-sem",
+    "descricao": "Estar cursando do 5º ao 8º semestre",
+    "item_edital": "3.2",
+    "pergunta": "p-sem",
+    "pergunta_label": "Semestre atual",
+    "pergunta_tipo": "select",
+    "pergunta_obrigatoria": true,
+    "ordem": 4,
+    "conferencias": 40,
+    "resultado": "adequado",
+    "arquivo": null,
+    "resposta": "7º semestre"
+   },
+   {
+    "id": "ck-curr",
+    "descricao": "Currículo atualizado",
+    "item_edital": "4.1 d",
+    "pergunta": "p-curr",
+    "pergunta_label": "Currículo",
+    "pergunta_tipo": "file",
+    "pergunta_obrigatoria": true,
+    "ordem": 5,
+    "conferencias": 37,
+    "resultado": "adequado",
+    "arquivo": {
+     "id": "a-curr",
+     "nome": "curriculo-larissa-nogueira.png",
+     "tamanho": 352000,
+     "content_type": "image/png"
+    },
+    "resposta": null
+   }
+  ],
+  "respostas": [
+   {
+    "pergunta": "Nome completo",
+    "tipo": "text",
+    "valor": "Larissa Duarte Nogueira",
+    "arquivo": null
+   },
+   {
+    "pergunta": "E-mail",
+    "tipo": "email",
+    "valor": "larissa.nogueira@exemplo.com",
+    "arquivo": null
+   },
+   {
+    "pergunta": "Instituição de ensino",
+    "tipo": "text",
+    "valor": "Centro Universitário Serra Azul",
+    "arquivo": null
+   },
+   {
+    "pergunta": "Semestre atual",
+    "tipo": "select",
+    "valor": "7º semestre",
+    "arquivo": null
+   },
+   {
+    "pergunta": "Turno disponível para o estágio",
+    "tipo": "select",
+    "valor": "Manhã",
+    "arquivo": null
+   },
+   {
+    "pergunta": "Declaração de matrícula",
+    "tipo": "file",
+    "valor": null,
+    "arquivo": {
+     "id": "a-matr",
+     "nome": "declaracao-matricula-larissa.png",
+     "tamanho": 286000,
+     "content_type": "image/png"
+    }
+   },
+   {
+    "pergunta": "Documento de identidade com foto",
+    "tipo": "file",
+    "valor": null,
+    "arquivo": {
+     "id": "a-ident",
+     "nome": "identidade-larissa.png",
+     "tamanho": 734000,
+     "content_type": "image/png"
+    }
+   },
+   {
+    "pergunta": "Histórico acadêmico",
+    "tipo": "file",
+    "valor": null,
+    "arquivo": {
+     "id": "a-hist",
+     "nome": "historico-academico.png",
+     "tamanho": 1210000,
+     "content_type": "image/png"
+    }
+   },
+   {
+    "pergunta": "Currículo",
+    "tipo": "file",
+    "valor": null,
+    "arquivo": {
+     "id": "a-curr",
+     "nome": "curriculo-larissa-nogueira.png",
+     "tamanho": 352000,
+     "content_type": "image/png"
+    }
+   }
+  ],
+  "historico": [
+   {
+    "em": "2026-11-20T21:14:00-04:00",
+    "por": "Larissa Duarte Nogueira",
+    "tipo": "situacao",
+    "de": "",
+    "para": "Recebida",
+    "texto": "Inscrição enviada pela página pública."
+   },
+   {
+    "em": "2026-11-30T09:12:00-04:00",
+    "por": "Marina Albuquerque Teles",
+    "tipo": "situacao",
+    "de": "Recebida",
+    "para": "Em análise",
+    "texto": ""
+   },
+   {
+    "em": "2026-11-30T09:14:00-04:00",
+    "por": "Marina Albuquerque Teles",
+    "tipo": "conferencia",
+    "de": "",
+    "para": "",
+    "texto": "Declaração de matrícula: adequado"
+   },
+   {
+    "em": "2026-11-30T09:16:00-04:00",
+    "por": "Marina Albuquerque Teles",
+    "tipo": "conferencia",
+    "de": "",
+    "para": "",
+    "texto": "Documento de identidade com foto: adequado"
+   },
+   {
+    "em": "2026-11-30T09:19:00-04:00",
+    "por": "Marina Albuquerque Teles",
+    "tipo": "conferencia",
+    "de": "",
+    "para": "",
+    "texto": "Histórico acadêmico: adequado"
+   },
+   {
+    "em": "2026-11-30T09:20:00-04:00",
+    "por": "Marina Albuquerque Teles",
+    "tipo": "conferencia",
+    "de": "",
+    "para": "",
+    "texto": "Estar cursando do 5º ao 8º semestre: adequado"
+   },
+   {
+    "em": "2026-11-30T15:00:00-04:00",
+    "por": "Marina Albuquerque Teles",
+    "tipo": "conferencia",
+    "de": "",
+    "para": "",
+    "texto": "Currículo atualizado: adequado"
+   }
+  ]
+ },
+ "POST /api/processos-seletivos/ps-estagio-direito-2027/inscricoes/i10/decidir/": {
+  "id": "i10",
+  "protocolo": "EST27-0041",
+  "nome": "Larissa Duarte Nogueira",
+  "documento": {
+   "tipo_label": "CPF",
+   "valor": "12345678900"
+  },
+  "telefone": "(95) 90000-4127",
+  "inscrito_em": "2026-11-20T21:14:00-04:00",
+  "situacao": "deferida",
+  "justificativa": "",
+  "responsavel": "Marina Albuquerque Teles",
+  "alertas": [],
+  "checklist": [
+   {
+    "id": "ck-matr",
+    "descricao": "Declaração de matrícula",
+    "item_edital": "4.1 b",
+    "pergunta": "p-matr",
+    "pergunta_label": "Declaração de matrícula",
+    "pergunta_tipo": "file",
+    "pergunta_obrigatoria": true,
+    "ordem": 1,
+    "conferencias": 41,
+    "resultado": "adequado",
+    "arquivo": {
+     "id": "a-matr",
+     "nome": "declaracao-matricula-larissa.png",
+     "tamanho": 286000,
+     "content_type": "image/png"
+    },
+    "resposta": null
+   },
+   {
+    "id": "ck-ident",
+    "descricao": "Documento de identidade com foto",
+    "item_edital": "4.1 a",
+    "pergunta": "p-ident",
+    "pergunta_label": "Documento de identidade com foto",
+    "pergunta_tipo": "file",
+    "pergunta_obrigatoria": true,
+    "ordem": 2,
+    "conferencias": 41,
+    "resultado": "adequado",
+    "arquivo": {
+     "id": "a-ident",
+     "nome": "identidade-larissa.png",
+     "tamanho": 734000,
+     "content_type": "image/png"
+    },
+    "resposta": null
+   },
+   {
+    "id": "ck-hist",
+    "descricao": "Histórico acadêmico",
+    "item_edital": "4.1 c",
+    "pergunta": "p-hist",
+    "pergunta_label": "Histórico acadêmico",
+    "pergunta_tipo": "file",
+    "pergunta_obrigatoria": true,
+    "ordem": 3,
+    "conferencias": 39,
+    "resultado": "adequado",
+    "arquivo": {
+     "id": "a-hist",
+     "nome": "historico-academico.png",
+     "tamanho": 1210000,
+     "content_type": "image/png"
+    },
+    "resposta": null
+   },
+   {
+    "id": "ck-sem",
+    "descricao": "Estar cursando do 5º ao 8º semestre",
+    "item_edital": "3.2",
+    "pergunta": "p-sem",
+    "pergunta_label": "Semestre atual",
+    "pergunta_tipo": "select",
+    "pergunta_obrigatoria": true,
+    "ordem": 4,
+    "conferencias": 40,
+    "resultado": "adequado",
+    "arquivo": null,
+    "resposta": "7º semestre"
+   },
+   {
+    "id": "ck-curr",
+    "descricao": "Currículo atualizado",
+    "item_edital": "4.1 d",
+    "pergunta": "p-curr",
+    "pergunta_label": "Currículo",
+    "pergunta_tipo": "file",
+    "pergunta_obrigatoria": true,
+    "ordem": 5,
+    "conferencias": 37,
+    "resultado": "adequado",
+    "arquivo": {
+     "id": "a-curr",
+     "nome": "curriculo-larissa-nogueira.png",
+     "tamanho": 352000,
+     "content_type": "image/png"
+    },
+    "resposta": null
+   }
+  ],
+  "respostas": [
+   {
+    "pergunta": "Nome completo",
+    "tipo": "text",
+    "valor": "Larissa Duarte Nogueira",
+    "arquivo": null
+   },
+   {
+    "pergunta": "E-mail",
+    "tipo": "email",
+    "valor": "larissa.nogueira@exemplo.com",
+    "arquivo": null
+   },
+   {
+    "pergunta": "Instituição de ensino",
+    "tipo": "text",
+    "valor": "Centro Universitário Serra Azul",
+    "arquivo": null
+   },
+   {
+    "pergunta": "Semestre atual",
+    "tipo": "select",
+    "valor": "7º semestre",
+    "arquivo": null
+   },
+   {
+    "pergunta": "Turno disponível para o estágio",
+    "tipo": "select",
+    "valor": "Manhã",
+    "arquivo": null
+   },
+   {
+    "pergunta": "Declaração de matrícula",
+    "tipo": "file",
+    "valor": null,
+    "arquivo": {
+     "id": "a-matr",
+     "nome": "declaracao-matricula-larissa.png",
+     "tamanho": 286000,
+     "content_type": "image/png"
+    }
+   },
+   {
+    "pergunta": "Documento de identidade com foto",
+    "tipo": "file",
+    "valor": null,
+    "arquivo": {
+     "id": "a-ident",
+     "nome": "identidade-larissa.png",
+     "tamanho": 734000,
+     "content_type": "image/png"
+    }
+   },
+   {
+    "pergunta": "Histórico acadêmico",
+    "tipo": "file",
+    "valor": null,
+    "arquivo": {
+     "id": "a-hist",
+     "nome": "historico-academico.png",
+     "tamanho": 1210000,
+     "content_type": "image/png"
+    }
+   },
+   {
+    "pergunta": "Currículo",
+    "tipo": "file",
+    "valor": null,
+    "arquivo": {
+     "id": "a-curr",
+     "nome": "curriculo-larissa-nogueira.png",
+     "tamanho": 352000,
+     "content_type": "image/png"
+    }
+   }
+  ],
+  "historico": [
+   {
+    "em": "2026-11-20T21:14:00-04:00",
+    "por": "Larissa Duarte Nogueira",
+    "tipo": "situacao",
+    "de": "",
+    "para": "Recebida",
+    "texto": "Inscrição enviada pela página pública."
+   },
+   {
+    "em": "2026-11-30T09:12:00-04:00",
+    "por": "Marina Albuquerque Teles",
+    "tipo": "situacao",
+    "de": "Recebida",
+    "para": "Em análise",
+    "texto": ""
+   },
+   {
+    "em": "2026-11-30T09:14:00-04:00",
+    "por": "Marina Albuquerque Teles",
+    "tipo": "conferencia",
+    "de": "",
+    "para": "",
+    "texto": "Declaração de matrícula: adequado"
+   },
+   {
+    "em": "2026-11-30T09:16:00-04:00",
+    "por": "Marina Albuquerque Teles",
+    "tipo": "conferencia",
+    "de": "",
+    "para": "",
+    "texto": "Documento de identidade com foto: adequado"
+   },
+   {
+    "em": "2026-11-30T09:19:00-04:00",
+    "por": "Marina Albuquerque Teles",
+    "tipo": "conferencia",
+    "de": "",
+    "para": "",
+    "texto": "Histórico acadêmico: adequado"
+   },
+   {
+    "em": "2026-11-30T09:20:00-04:00",
+    "por": "Marina Albuquerque Teles",
+    "tipo": "conferencia",
+    "de": "",
+    "para": "",
+    "texto": "Estar cursando do 5º ao 8º semestre: adequado"
+   },
+   {
+    "em": "2026-11-30T15:00:00-04:00",
+    "por": "Marina Albuquerque Teles",
+    "tipo": "conferencia",
+    "de": "",
+    "para": "",
+    "texto": "Currículo atualizado: adequado"
+   },
+   {
+    "em": "2026-11-30T15:00:00-04:00",
+    "por": "Marina Albuquerque Teles",
+    "tipo": "situacao",
+    "de": "Em análise",
+    "para": "Deferida",
+    "texto": ""
+   }
+  ]
+ },
+ "GET /api/processos-seletivos/ps-estagio-direito-2027/inscricoes/i10/arquivos/a-matr/": {
+  "_arquivo": "assets_extra/pessoas/declaracao-matricula.png",
+  "_tipo": "image/png"
+ },
+ "GET /api/processos-seletivos/ps-estagio-direito-2027/inscricoes/i10/arquivos/a-ident/": {
+  "_arquivo": "assets_extra/pessoas/declaracao-matricula.png",
+  "_tipo": "image/png"
+ },
+ "GET /api/processos-seletivos/ps-estagio-direito-2027/inscricoes/i10/arquivos/a-hist/": {
+  "_arquivo": "assets_extra/pessoas/declaracao-matricula.png",
+  "_tipo": "image/png"
+ },
+ "GET /api/processos-seletivos/ps-estagio-direito-2027/inscricoes/i10/arquivos/a-curr/": {
+  "_arquivo": "assets_extra/pessoas/declaracao-matricula.png",
+  "_tipo": "image/png"
+ },
+ "GET /api/processos-seletivos/ps-estagio-direito-2027/inscricoes/export/xlsx/": {
+  "_arquivo": "assets_extra/pessoas/declaracao-matricula.png",
+  "_tipo": "application/octet-stream"
+ },
+ "GET /api/processos-seletivos/ps-estagio-direito-2027/inscricoes/export/pdf/": {
+  "_arquivo": "assets_extra/pessoas/declaracao-matricula.png",
+  "_tipo": "application/octet-stream"
+ },
+ "GET /api/processos-seletivos/ps-estagio-direito-2027/resultado/export/": {
+  "_arquivo": "assets_extra/pessoas/declaracao-matricula.png",
+  "_tipo": "application/octet-stream"
+ },
+ "GET /api/servidores/perfis-atuacao/": [
+  {
+   "id": "pa-acolh",
+   "nome": "Acolhimento",
+   "ativo": true
+  },
+  {
+   "id": "pa-triagem",
+   "nome": "Triagem",
+   "ativo": true
+  },
+  {
+   "id": "pa-orient",
+   "nome": "Orientação ao público",
+   "ativo": true
+  },
+  {
+   "id": "pa-logist",
+   "nome": "Apoio logístico",
+   "ativo": true
+  },
+  {
+   "id": "pa-recre",
+   "nome": "Recreação infantil",
+   "ativo": true
+  },
+  {
+   "id": "pa-kits",
+   "nome": "Distribuição de kits",
+   "ativo": true
+  },
+  {
+   "id": "pa-libras",
+   "nome": "Intérprete de Libras",
+   "ativo": true
+  },
+  {
+   "id": "pa-foto",
+   "nome": "Registro fotográfico",
+   "ativo": false
+  }
+ ],
+ "GET /api/servidores/eventos/": [
+  {
+   "id": "ev-vol-bairros",
+   "titulo": "Mutirão Defensoria nos Bairros",
+   "local": "Ginásio Poliesportivo Vila Aurora",
+   "data": "2026-11-28T08:00:00-04:00",
+   "status": "published",
+   "perfis_atuacao": [
+    {
+     "id": "pa-acolh",
+     "nome": "Acolhimento"
+    },
+    {
+     "id": "pa-triagem",
+     "nome": "Triagem"
+    },
+    {
+     "id": "pa-orient",
+     "nome": "Orientação ao público"
+    },
+    {
+     "id": "pa-logist",
+     "nome": "Apoio logístico"
+    }
+   ],
+   "inscricao_ativa_status": "aprovado"
+  },
+  {
+   "id": "ev-vol-natal",
+   "titulo": "Natal Solidário da Defensoria",
+   "local": "Praça do Conjunto Nova Aurora",
+   "data": "2026-12-19T15:00:00-04:00",
+   "status": "published",
+   "perfis_atuacao": [
+    {
+     "id": "pa-recre",
+     "nome": "Recreação infantil"
+    },
+    {
+     "id": "pa-kits",
+     "nome": "Distribuição de kits"
+    },
+    {
+     "id": "pa-logist",
+     "nome": "Apoio logístico"
+    }
+   ],
+   "inscricao_ativa_status": "pendente"
+  },
+  {
+   "id": "ev-vol-interior",
+   "titulo": "Defensoria Itinerante no Interior",
+   "local": "Escola Municipal Rio Claro",
+   "data": "2027-01-23T08:00:00-04:00",
+   "status": "published",
+   "perfis_atuacao": [
+    {
+     "id": "pa-acolh",
+     "nome": "Acolhimento"
+    },
+    {
+     "id": "pa-triagem",
+     "nome": "Triagem"
+    },
+    {
+     "id": "pa-orient",
+     "nome": "Orientação ao público"
+    },
+    {
+     "id": "pa-libras",
+     "nome": "Intérprete de Libras"
+    }
+   ],
+   "inscricao_ativa_status": null
+  },
+  {
+   "id": "ev-vol-docs",
+   "titulo": "Mutirão de Documentação Civil",
+   "local": "Centro Comunitário Parque das Palmeiras",
+   "data": "2026-10-24T08:00:00-04:00",
+   "status": "published",
+   "perfis_atuacao": [
+    {
+     "id": "pa-triagem",
+     "nome": "Triagem"
+    },
+    {
+     "id": "pa-orient",
+     "nome": "Orientação ao público"
+    }
+   ],
+   "inscricao_ativa_status": "aprovado"
+  }
+ ],
+ "GET /api/servidores/voluntarios/": [
+  {
+   "id": "vi-natal",
+   "usuario_nome": "Rafael Moura Siqueira",
+   "evento": "ev-vol-natal",
+   "evento_titulo": "Natal Solidário da Defensoria",
+   "perfil": "pa-recre",
+   "perfil_nome": "Recreação infantil",
+   "perfil_atuacao": "Recreação infantil",
+   "setor": "Núcleo de Atendimento",
+   "disponibilidade": "",
+   "observacao": "Posso ficar a tarde toda.",
+   "status": "pendente",
+   "created_at": "2026-11-29T18:40:00-04:00"
+  },
+  {
+   "id": "vi-bairros",
+   "usuario_nome": "Rafael Moura Siqueira",
+   "evento": "ev-vol-bairros",
+   "evento_titulo": "Mutirão Defensoria nos Bairros",
+   "perfil": "pa-acolh",
+   "perfil_nome": "Acolhimento",
+   "perfil_atuacao": "Acolhimento",
+   "setor": "Núcleo de Atendimento",
+   "disponibilidade": "",
+   "observacao": "Disponível nos dois dias, pela manhã.",
+   "status": "aprovado",
+   "created_at": "2026-11-10T10:05:00-04:00"
+  },
+  {
+   "id": "vi-docs",
+   "usuario_nome": "Rafael Moura Siqueira",
+   "evento": "ev-vol-docs",
+   "evento_titulo": "Mutirão de Documentação Civil",
+   "perfil": "pa-triagem",
+   "perfil_nome": "Triagem",
+   "perfil_atuacao": "Triagem",
+   "setor": "Núcleo de Atendimento",
+   "disponibilidade": "",
+   "observacao": "",
+   "status": "aprovado",
+   "created_at": "2026-10-01T16:22:00-04:00"
+  }
+ ],
+ "GET /api/servidores/escalas/": [
+  {
+   "id": "es1",
+   "voluntario": "vi-bairros",
+   "voluntario_nome": "Rafael Moura Siqueira",
+   "evento_titulo": "Mutirão Defensoria nos Bairros",
+   "funcao": "Acolhimento",
+   "local": "Tenda de recepção",
+   "inicio": "2026-11-28T07:30:00-04:00",
+   "fim": "2026-11-28T12:30:00-04:00",
+   "status": "confirmado",
+   "frequencia": {
+    "id": "fq1",
+    "check_in": "2026-11-28T07:24:00-04:00",
+    "check_out": "2026-11-28T12:41:00-04:00",
+    "contrasenha": "",
+    "contrasenha_liberada_em": null,
+    "status_validacao": "validada"
+   }
+  },
+  {
+   "id": "es2",
+   "voluntario": "vi-bairros",
+   "voluntario_nome": "Rafael Moura Siqueira",
+   "evento_titulo": "Mutirão Defensoria nos Bairros",
+   "funcao": "Acolhimento",
+   "local": "Tenda de recepção",
+   "inicio": "2026-11-29T07:30:00-04:00",
+   "fim": "2026-11-29T12:30:00-04:00",
+   "status": "confirmado",
+   "frequencia": {
+    "id": "fq2",
+    "check_in": "2026-11-29T07:31:00-04:00",
+    "check_out": "2026-11-29T12:36:00-04:00",
+    "contrasenha": "",
+    "contrasenha_liberada_em": null,
+    "status_validacao": "a_validar"
+   }
+  },
+  {
+   "id": "es3",
+   "voluntario": "vi-bairros",
+   "voluntario_nome": "Rafael Moura Siqueira",
+   "evento_titulo": "Mutirão Defensoria nos Bairros",
+   "funcao": "Acolhimento",
+   "local": "Tenda de recepção",
+   "inicio": "2026-12-05T13:00:00-04:00",
+   "fim": "2026-12-05T17:30:00-04:00",
+   "status": "confirmado",
+   "frequencia": null
+  },
+  {
+   "id": "es4",
+   "voluntario": "vi-docs",
+   "voluntario_nome": "Rafael Moura Siqueira",
+   "evento_titulo": "Mutirão de Documentação Civil",
+   "funcao": "Triagem",
+   "local": "Sala 2",
+   "inicio": "2026-10-24T08:00:00-04:00",
+   "fim": "2026-10-24T13:00:00-04:00",
+   "status": "confirmado",
+   "frequencia": {
+    "id": "fq4",
+    "check_in": "2026-10-24T07:52:00-04:00",
+    "check_out": "2026-10-24T13:05:00-04:00",
+    "contrasenha": "",
+    "contrasenha_liberada_em": null,
+    "status_validacao": "validada"
+   }
+  }
+ ],
+ "POST /api/servidores/voluntarios/": {
+  "id": "vi-interior",
+  "usuario_nome": "Rafael Moura Siqueira",
+  "evento": "ev-vol-interior",
+  "evento_titulo": "Defensoria Itinerante no Interior",
+  "perfil": "pa-acolh",
+  "perfil_nome": "Acolhimento",
+  "perfil_atuacao": "Acolhimento",
+  "setor": "Núcleo de Atendimento",
+  "disponibilidade": "",
+  "observacao": "",
+  "status": "pendente",
+  "created_at": "2026-11-30T15:00:00-04:00"
+ },
+ "GET /api/eventos/fv-vol-bairros/": {
+  "id": "fv-vol-bairros",
+  "tipo": "evento",
+  "formulario_publico_id": "fv-vol-bairros",
+  "evento": "ev-vol-bairros",
+  "evento_titulo": "Mutirão Defensoria nos Bairros",
+  "evento_local": "Ginásio Poliesportivo Vila Aurora",
+  "evento_descricao": "Atendimento jurídico gratuito, emissão de documentos e orientação em um só lugar.",
+  "evento_data": "2026-11-28",
+  "evento_permite_multiplos_parceiros_publico": false,
+  "titulo_es": "",
+  "descricao_es": "",
+  "publico_alvo": "externo",
+  "endereco_acesso": "",
+  "data_fim": "2026-12-06",
+  "hora_inicio": "07:30:00",
+  "hora_fim": "17:30:00",
+  "inscricoes_inicio": "2026-11-03",
+  "inscricoes_fim": "2026-12-04",
+  "inscricoes_encerradas_em": null,
+  "inscricoes_abertas": true,
+  "capacidade_participantes": 400,
+  "situacao_inscricoes": "abertas",
+  "vagas_ocupadas": 212,
+  "vagas_restantes": null,
+  "status": "published",
+  "public_token": "demo-fv-vol-bairros",
+  "banner": null,
+  "logo": null,
+  "background_image": null,
+  "background_color": "#0f5132",
+  "layout_publico": "split",
+  "perguntas": [],
+  "perguntas_resumo": {
+   "total": 9,
+   "obrigatorias": 7,
+   "secoes": 2
+  },
+  "created_at": "2026-10-06T10:12:00-04:00",
+  "updated_at": "2026-11-20T23:59:00-04:00"
+ },
+ "GET /api/servidores/eventos-perfis/": [
+  {
+   "id": "ep0",
+   "evento": "ev-vol-bairros",
+   "perfil": "pa-acolh",
+   "perfil_nome": "Acolhimento",
+   "perfil_ativo": true
+  },
+  {
+   "id": "ep1",
+   "evento": "ev-vol-bairros",
+   "perfil": "pa-triagem",
+   "perfil_nome": "Triagem",
+   "perfil_ativo": true
+  },
+  {
+   "id": "ep2",
+   "evento": "ev-vol-bairros",
+   "perfil": "pa-orient",
+   "perfil_nome": "Orientação ao público",
+   "perfil_ativo": true
+  },
+  {
+   "id": "ep3",
+   "evento": "ev-vol-bairros",
+   "perfil": "pa-logist",
+   "perfil_nome": "Apoio logístico",
+   "perfil_ativo": true
+  }
+ ],
+ "GET /api/eventos/ev-vol-bairros/voluntarios/": [
+  {
+   "id": "g01",
+   "usuario_nome": "Tatiane Correia Lobato",
+   "status": "pendente",
+   "perfil_atuacao": "Orientação ao público",
+   "observacao": "Tenho experiência com atendimento ao público.",
+   "created_at": "2026-11-27T09:12:00-04:00"
+  },
+  {
+   "id": "g02",
+   "usuario_nome": "Vinícius Araújo Bastos",
+   "status": "pendente",
+   "perfil_atuacao": "Apoio logístico",
+   "observacao": "Posso ajudar na montagem no sábado cedo.",
+   "created_at": "2026-11-28T17:40:00-04:00"
+  },
+  {
+   "id": "g03",
+   "usuario_nome": "Priscila Nunes Valadares",
+   "status": "pendente",
+   "perfil_atuacao": "Triagem",
+   "observacao": "",
+   "created_at": "2026-11-29T20:05:00-04:00"
+  },
+  {
+   "id": "g04",
+   "usuario_nome": "Rafael Moura Siqueira",
+   "status": "aprovado",
+   "perfil_atuacao": "Acolhimento",
+   "observacao": "Disponível nos dois dias, pela manhã.",
+   "created_at": "2026-11-10T10:05:00-04:00"
+  },
+  {
+   "id": "g05",
+   "usuario_nome": "Mônica Freitas Albano",
+   "status": "aprovado",
+   "perfil_atuacao": "Triagem",
+   "observacao": "Manhã e tarde.",
+   "created_at": "2026-11-11T08:31:00-04:00"
+  },
+  {
+   "id": "g06",
+   "usuario_nome": "Eduardo Campos Rezende",
+   "status": "aprovado",
+   "perfil_atuacao": "Orientação ao público",
+   "observacao": "",
+   "created_at": "2026-11-12T14:20:00-04:00"
+  },
+  {
+   "id": "g07",
+   "usuario_nome": "Sabrina Lima Arruda",
+   "status": "aprovado",
+   "perfil_atuacao": "Acolhimento",
+   "observacao": "Somente sábado.",
+   "created_at": "2026-11-14T11:02:00-04:00"
+  },
+  {
+   "id": "g08",
+   "usuario_nome": "Otávio Pereira Damasceno",
+   "status": "aprovado",
+   "perfil_atuacao": "Apoio logístico",
+   "observacao": "",
+   "created_at": "2026-11-17T16:48:00-04:00"
+  },
+  {
+   "id": "g09",
+   "usuario_nome": "Lívia Castro Menezes",
+   "status": "aprovado",
+   "perfil_atuacao": "Triagem",
+   "observacao": "Prefiro o turno da tarde.",
+   "created_at": "2026-11-19T09:55:00-04:00"
+  }
+ ],
+ "GET /api/eventos-internos/": [
+  {
+   "id": "int-atendimento",
+   "titulo": "Capacitação: atendimento humanizado ao assistido",
+   "titulo_es": "",
+   "descricao": "Encontro prático sobre escuta ativa, linguagem acessível e acolhimento de pessoas em situação de vulnerabilidade.\nCom certificado de 4 horas.",
+   "descricao_es": "",
+   "publico_alvo": "interno",
+   "local": "Auditório da Escola Superior da Defensoria",
+   "endereco_acesso": "",
+   "data": "2026-12-09",
+   "data_fim": null,
+   "hora_inicio": "08:30:00",
+   "hora_fim": "12:00:00",
+   "inscricoes_inicio": "2026-11-23",
+   "inscricoes_fim": "2026-12-07",
+   "inscricoes_encerradas_em": null,
+   "inscricoes_abertas": true,
+   "situacao_inscricoes": "abertas",
+   "capacidade_participantes": 60,
+   "vagas_restantes": 23,
+   "minha_inscricao": null
+  },
+  {
+   "id": "int-saude-mental",
+   "titulo": "Palestra: saúde mental no trabalho",
+   "titulo_es": "",
+   "descricao": "",
+   "descricao_es": "",
+   "publico_alvo": "interno",
+   "local": "Sala de reuniões do 2º andar",
+   "endereco_acesso": "",
+   "data": "2026-12-03",
+   "data_fim": null,
+   "hora_inicio": "15:00:00",
+   "hora_fim": "16:30:00",
+   "inscricoes_inicio": "2026-11-16",
+   "inscricoes_fim": "2026-12-02",
+   "inscricoes_encerradas_em": null,
+   "inscricoes_abertas": true,
+   "situacao_inscricoes": "abertas",
+   "capacidade_participantes": 40,
+   "vagas_restantes": 6,
+   "minha_inscricao": {
+    "inscrito_em": "2026-11-18T10:21:00-04:00"
+   }
+  },
+  {
+   "id": "int-confra",
+   "titulo": "Confraternização de fim de ano dos servidores",
+   "titulo_es": "",
+   "descricao": "",
+   "descricao_es": "",
+   "publico_alvo": "interno",
+   "local": "Espaço de eventos Recanto do Lago",
+   "endereco_acesso": "",
+   "data": "2026-12-18",
+   "data_fim": null,
+   "hora_inicio": "19:00:00",
+   "hora_fim": "23:00:00",
+   "inscricoes_inicio": "2026-11-25",
+   "inscricoes_fim": "2026-12-12",
+   "inscricoes_encerradas_em": null,
+   "inscricoes_abertas": true,
+   "situacao_inscricoes": "abertas",
+   "capacidade_participantes": 250,
+   "vagas_restantes": 118,
+   "minha_inscricao": null
+  },
+  {
+   "id": "int-linguagem",
+   "titulo": "Curso: linguagem simples nos documentos da Defensoria",
+   "titulo_es": "",
+   "descricao": "",
+   "descricao_es": "",
+   "publico_alvo": "interno",
+   "local": "On-line",
+   "endereco_acesso": "",
+   "data": "2027-02-10",
+   "data_fim": "2027-02-12",
+   "hora_inicio": "14:00:00",
+   "hora_fim": "17:00:00",
+   "inscricoes_inicio": "2027-01-11",
+   "inscricoes_fim": "2027-02-05",
+   "inscricoes_encerradas_em": null,
+   "inscricoes_abertas": false,
+   "situacao_inscricoes": "nao_iniciadas",
+   "capacidade_participantes": 80,
+   "vagas_restantes": null,
+   "minha_inscricao": null
+  },
+  {
+   "id": "int-planilhas",
+   "titulo": "Oficina de planilhas para rotinas administrativas",
+   "titulo_es": "",
+   "descricao": "",
+   "descricao_es": "",
+   "publico_alvo": "interno",
+   "local": "Laboratório de informática",
+   "endereco_acesso": "",
+   "data": "2026-11-12",
+   "data_fim": null,
+   "hora_inicio": "09:00:00",
+   "hora_fim": "12:00:00",
+   "inscricoes_inicio": "2026-10-26",
+   "inscricoes_fim": "2026-11-10",
+   "inscricoes_encerradas_em": null,
+   "inscricoes_abertas": false,
+   "situacao_inscricoes": "encerradas",
+   "capacidade_participantes": 20,
+   "vagas_restantes": null,
+   "minha_inscricao": {
+    "inscrito_em": "2026-10-27T08:47:00-04:00"
+   }
+  }
+ ],
+ "GET /api/eventos-internos/int-atendimento/": {
+  "id": "int-atendimento",
+  "titulo": "Capacitação: atendimento humanizado ao assistido",
+  "titulo_es": "",
+  "descricao": "Encontro prático sobre escuta ativa, linguagem acessível e acolhimento de pessoas em situação de vulnerabilidade.\nCom certificado de 4 horas.",
+  "descricao_es": "",
+  "publico_alvo": "interno",
+  "local": "Auditório da Escola Superior da Defensoria",
+  "endereco_acesso": "",
+  "data": "2026-12-09",
+  "data_fim": null,
+  "hora_inicio": "08:30:00",
+  "hora_fim": "12:00:00",
+  "inscricoes_inicio": "2026-11-23",
+  "inscricoes_fim": "2026-12-07",
+  "inscricoes_encerradas_em": null,
+  "inscricoes_abertas": true,
+  "situacao_inscricoes": "abertas",
+  "capacidade_participantes": 60,
+  "vagas_restantes": 23,
+  "minha_inscricao": null,
+  "perguntas": [
+   {
+    "id": "qi-lotacao",
+    "label": "Unidade de lotação",
+    "label_es": "",
+    "tipo": "text",
+    "obrigatoria": true,
+    "opcoes": null,
+    "opcoes_es": null,
+    "allow_other": false,
+    "descricao": "",
+    "descricao_es": ""
+   },
+   {
+    "id": "qi-formato",
+    "label": "Como vai participar?",
+    "label_es": "",
+    "tipo": "select",
+    "obrigatoria": true,
+    "opcoes": [
+     "Presencial",
+     "On-line (transmissão)"
+    ],
+    "opcoes_es": null,
+    "allow_other": false,
+    "descricao": "",
+    "descricao_es": ""
+   },
+   {
+    "id": "qi-acess",
+    "label": "Precisa de algum recurso de acessibilidade?",
+    "label_es": "",
+    "tipo": "textarea",
+    "obrigatoria": false,
+    "opcoes": null,
+    "opcoes_es": null,
+    "allow_other": false,
+    "descricao": "Opcional.",
+    "descricao_es": ""
+   }
+  ]
+ },
+ "GET /api/eventos-internos/int-saude-mental/": {
+  "id": "int-saude-mental",
+  "titulo": "Palestra: saúde mental no trabalho",
+  "titulo_es": "",
+  "descricao": "",
+  "descricao_es": "",
+  "publico_alvo": "interno",
+  "local": "Sala de reuniões do 2º andar",
+  "endereco_acesso": "",
+  "data": "2026-12-03",
+  "data_fim": null,
+  "hora_inicio": "15:00:00",
+  "hora_fim": "16:30:00",
+  "inscricoes_inicio": "2026-11-16",
+  "inscricoes_fim": "2026-12-02",
+  "inscricoes_encerradas_em": null,
+  "inscricoes_abertas": true,
+  "situacao_inscricoes": "abertas",
+  "capacidade_participantes": 40,
+  "vagas_restantes": 6,
+  "minha_inscricao": {
+   "inscrito_em": "2026-11-18T10:21:00-04:00"
+  },
+  "perguntas": []
+ },
+ "GET /api/eventos-internos/int-confra/": {
+  "id": "int-confra",
+  "titulo": "Confraternização de fim de ano dos servidores",
+  "titulo_es": "",
+  "descricao": "",
+  "descricao_es": "",
+  "publico_alvo": "interno",
+  "local": "Espaço de eventos Recanto do Lago",
+  "endereco_acesso": "",
+  "data": "2026-12-18",
+  "data_fim": null,
+  "hora_inicio": "19:00:00",
+  "hora_fim": "23:00:00",
+  "inscricoes_inicio": "2026-11-25",
+  "inscricoes_fim": "2026-12-12",
+  "inscricoes_encerradas_em": null,
+  "inscricoes_abertas": true,
+  "situacao_inscricoes": "abertas",
+  "capacidade_participantes": 250,
+  "vagas_restantes": 118,
+  "minha_inscricao": null,
+  "perguntas": []
+ },
+ "GET /api/eventos-internos/int-linguagem/": {
+  "id": "int-linguagem",
+  "titulo": "Curso: linguagem simples nos documentos da Defensoria",
+  "titulo_es": "",
+  "descricao": "",
+  "descricao_es": "",
+  "publico_alvo": "interno",
+  "local": "On-line",
+  "endereco_acesso": "",
+  "data": "2027-02-10",
+  "data_fim": "2027-02-12",
+  "hora_inicio": "14:00:00",
+  "hora_fim": "17:00:00",
+  "inscricoes_inicio": "2027-01-11",
+  "inscricoes_fim": "2027-02-05",
+  "inscricoes_encerradas_em": null,
+  "inscricoes_abertas": false,
+  "situacao_inscricoes": "nao_iniciadas",
+  "capacidade_participantes": 80,
+  "vagas_restantes": null,
+  "minha_inscricao": null,
+  "perguntas": []
+ },
+ "GET /api/eventos-internos/int-planilhas/": {
+  "id": "int-planilhas",
+  "titulo": "Oficina de planilhas para rotinas administrativas",
+  "titulo_es": "",
+  "descricao": "",
+  "descricao_es": "",
+  "publico_alvo": "interno",
+  "local": "Laboratório de informática",
+  "endereco_acesso": "",
+  "data": "2026-11-12",
+  "data_fim": null,
+  "hora_inicio": "09:00:00",
+  "hora_fim": "12:00:00",
+  "inscricoes_inicio": "2026-10-26",
+  "inscricoes_fim": "2026-11-10",
+  "inscricoes_encerradas_em": null,
+  "inscricoes_abertas": false,
+  "situacao_inscricoes": "encerradas",
+  "capacidade_participantes": 20,
+  "vagas_restantes": null,
+  "minha_inscricao": {
+   "inscrito_em": "2026-10-27T08:47:00-04:00"
+  },
+  "perguntas": []
+ },
+ "POST /api/eventos-internos/int-atendimento/inscricao/": {
+  "id": "int-atendimento",
+  "titulo": "Capacitação: atendimento humanizado ao assistido",
+  "titulo_es": "",
+  "descricao": "Encontro prático sobre escuta ativa, linguagem acessível e acolhimento de pessoas em situação de vulnerabilidade.\nCom certificado de 4 horas.",
+  "descricao_es": "",
+  "publico_alvo": "interno",
+  "local": "Auditório da Escola Superior da Defensoria",
+  "endereco_acesso": "",
+  "data": "2026-12-09",
+  "data_fim": null,
+  "hora_inicio": "08:30:00",
+  "hora_fim": "12:00:00",
+  "inscricoes_inicio": "2026-11-23",
+  "inscricoes_fim": "2026-12-07",
+  "inscricoes_encerradas_em": null,
+  "inscricoes_abertas": true,
+  "situacao_inscricoes": "abertas",
+  "capacidade_participantes": 60,
+  "vagas_restantes": 22,
+  "minha_inscricao": {
+   "inscrito_em": "2026-11-30T15:02:00-04:00"
+  },
+  "perguntas": [
+   {
+    "id": "qi-lotacao",
+    "label": "Unidade de lotação",
+    "label_es": "",
+    "tipo": "text",
+    "obrigatoria": true,
+    "opcoes": null,
+    "opcoes_es": null,
+    "allow_other": false,
+    "descricao": "",
+    "descricao_es": ""
+   },
+   {
+    "id": "qi-formato",
+    "label": "Como vai participar?",
+    "label_es": "",
+    "tipo": "select",
+    "obrigatoria": true,
+    "opcoes": [
+     "Presencial",
+     "On-line (transmissão)"
+    ],
+    "opcoes_es": null,
+    "allow_other": false,
+    "descricao": "",
+    "descricao_es": ""
+   },
+   {
+    "id": "qi-acess",
+    "label": "Precisa de algum recurso de acessibilidade?",
+    "label_es": "",
+    "tipo": "textarea",
+    "obrigatoria": false,
+    "opcoes": null,
+    "opcoes_es": null,
+    "allow_other": false,
+    "descricao": "Opcional.",
+    "descricao_es": ""
+   }
+  ]
+ }
+}

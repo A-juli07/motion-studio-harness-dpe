@@ -1,0 +1,26 @@
+{
+ "dur": 59.4,
+ "bpm": 100,
+ "cenas": {
+  "01_abertura": 0,
+  "02_seguro": 7.2,
+  "03_acesso": 13.2,
+  "04_ferramentas": 16.8,
+  "05_juntar": 25.8,
+  "06_anonimizar": 31.2,
+  "07_word": 38.4,
+  "08_celular": 43.8,
+  "09_fecho": 51.6
+ },
+ "falas": {
+  "01_abertura": 0.25,
+  "02_seguro": 7.45,
+  "03_acesso": 13.45,
+  "04_ferramentas": 17.05,
+  "05_juntar": 26.05,
+  "06_anonimizar": 31.45,
+  "07_word": 38.65,
+  "08_celular": 44.05,
+  "09_fecho": 51.85
+ }
+}

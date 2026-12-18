@@ -1,0 +1,25 @@
+// 19 · gancho: a Defensoria foi até onde as pessoas estão (abre o ep. 5)
+(()=>{const f='19_gancho',sc=S[f];selo(sc,1050,-160,1150,.3);
+  const bz=(a,b,c,d,t)=>{const u=1-t;return [u*u*u*a[0]+3*u*u*t*b[0]+3*u*t*t*c[0]+t*t*t*d[0],u*u*u*a[1]+3*u*u*t*b[1]+3*u*t*t*c[1]+t*t*t*d[1]]};
+  const SG=[[[10,170],[260,60],[430,210],[700,130]],[[700,130],[970,50],[1150,40],[1330,120]],[[1330,120],[1510,200],[1560,190],[1640,70]]];
+  const PT=[[10,170],bz(...SG[0],.55),bz(...SG[1],.5),bz(...SG[2],.3),[1640,70]];
+  H(sc,`<div class="abs" style="left:130px;top:140px"><div class="k">${mk('A seguir · Itinerante e projetos sociais')}</div></div>
+   <div class="abs t l0" style="left:130px;top:215px;font-size:66px;color:rgba(242,239,230,.92)">${mk('A Defensoria também foi')}</div>
+   <div class="abs t l1" style="left:124px;top:310px;font-size:170px">${mk('até onde')}</div>
+   <div class="abs t l2" style="left:124px;top:490px;font-size:170px"><em>${mk('as pessoas estão')}</em></div>
+   <svg class="abs rota" viewBox="0 0 1660 220" style="left:130px;top:720px;width:1660px;height:220px">
+     <path d="M10 170 C 260 60, 430 210, 700 130 S 1150 40, 1330 120 S 1560 190, 1640 70" fill="none" stroke="#BFF2D3" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 20"/></svg>
+   <div class="abs pins" style="left:130px;top:720px;width:1660px;height:220px">
+     <i class="anel" style="position:absolute;left:${PT[4][0]-22}px;top:${PT[4][1]-22}px;width:44px;height:44px;border-radius:50%;border:4px solid var(--ouro);display:block"></i>
+     ${PT.map((p,i)=>{const r=i==4?22:13;return `<i class="pin" style="position:absolute;left:${p[0]-r}px;top:${p[1]-r}px;width:${r*2}px;height:${r*2}px;border-radius:50%;background:${i==4?'var(--ouro)':'var(--papel)'};display:block"></i>`}).join('')}</div>`);
+  const kk=$(sc,'.k .mk'),l0=$(sc,'.l0 .mk'),l1=$(sc,'.l1 .mk'),l2=$(sc,'.l2 .mk'),rota=$(sc,'.rota'),pins=$$(sc,'.pin'),anel=$(sc,'.anel');
+  const DR=1.7,tr=()=>qf(f,'foi')-.15;
+  // instante em que o traço chega a cada ponto (mesma curva de aceleração do traço)
+  let TP=null;const chegada=()=>TP||(TP=PT.map(p=>{const alvo=p[0]/1660;let u=0;while(u<1&&E.ioe(u)<alvo)u+=.01;return tr()+u*DR}));
+  const fim=fechoLogo(sc,f,()=>qf(f,'estao')+1.5);
+  F[f]=lt=>{entrada(sc,lt,'esq');rev(kk,P(lt,-.3,.6),130);rev(l0,P(lt,qf(f,'defensoria')-.2,.6),130);
+    rev(l1,P(lt,qf(f,'ate')-.2,.6),130);rev(l2,P(lt,qf(f,'pessoas')-.25,.7),130);
+    rota.style.clipPath=`inset(0 ${(1-E.ioe(P(lt,tr(),DR)))*100}% 0 0)`;
+    const tp=chegada();pins.forEach((e,i)=>pop(e,lt,tp[i]));
+    const ha=P(lt,tp[4]+.05,1.1);V(anel,ha>0);T(anel,`scale(${1+ha*2.2})`);O(anel,ha>0?1-ha:0);fim(lt)};})();
+

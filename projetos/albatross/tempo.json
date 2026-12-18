@@ -1,0 +1,36 @@
+{
+ "dur": 107.4,
+ "bpm": 100,
+ "cenas": {
+  "01_abertura": 0,
+  "02_acesso": 6,
+  "03_gestor": 10.2,
+  "04_eventos": 15.6,
+  "05_divulgar": 31.2,
+  "06_inscritos": 39.6,
+  "07_selecao": 46.2,
+  "08_equipe": 58.2,
+  "09_triagem": 64.8,
+  "10_fila": 74.4,
+  "11_painel": 79.8,
+  "12_servidor": 86.4,
+  "13_voluntario": 94.2,
+  "14_fecho": 100.8
+ },
+ "falas": {
+  "01_abertura": 0.25,
+  "02_acesso": 6.25,
+  "03_gestor": 10.45,
+  "04_eventos": 15.85,
+  "05_divulgar": 31.45,
+  "06_inscritos": 39.85,
+  "07_selecao": 46.45,
+  "08_equipe": 58.45,
+  "09_triagem": 65.05,
+  "10_fila": 74.65,
+  "11_painel": 80.05,
+  "12_servidor": 86.65,
+  "13_voluntario": 94.45,
+  "14_fecho": 101.05
+ }
+}

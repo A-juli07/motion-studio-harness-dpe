@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<title>NOVO VÍDEO — 1:1</title>
+<!--
+  Modelo de filme do harness. Três padrões de cena para copiar e adaptar:
+    abertura  : tipografia cinética, cada palavra sobe NO INSTANTE em que é dita
+    tela      : legenda fixa + janela com a tela real em camadas; câmera vai do plano aberto ao enquadramento
+                calculado (fit) na palavra-chave; anel de destaque e cursor
+    fecho     : logo + assinatura com sublinhado desenhado nas palavras + marca da DPE
+  As cenas têm o MESMO nome das falas (tempo.json gerado por motor/tempo.mjs). Troque CFG abaixo.
+  Proibido (CLAUDE.md): título centralizado em degradê, tudo entrando com fade, bordas e rótulos de canto,
+  glow em UI, explosão de partículas. Algo novo a cada 2–4 s.
+-->
+<link rel="stylesheet" href="../../motor/base.css">
+<style>
+:root{--sol:#ffcc00;--papel:#f7faf8;--ui:"Segoe UI",system-ui,sans-serif;--disp:Georgia,"Times New Roman",serif;--verde:#1B694B}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1080px;overflow:hidden;background:#04261a}
+body{font-family:var(--ui);-webkit-font-smoothing:antialiased}
+#stage{position:absolute;inset:0;overflow:hidden}
+.scene{position:absolute;inset:0;overflow:hidden;display:none}
+.bg-verde{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 70% 15%,#21815a 0%,transparent 70%),linear-gradient(180deg,#0f5a3d,#083a28)}
+.big{font-family:var(--disp);color:#fff;letter-spacing:-.015em;line-height:1.04}
+.big em{color:var(--sol)}
+.cap{position:absolute;left:56px;top:52px;right:40px}
+.cap .k{font-weight:700;font-size:24px;letter-spacing:.2em;text-transform:uppercase;color:#ffd24a;margin-bottom:10px}
+.cap .t{position:absolute;left:0;top:44px;font-family:var(--disp);font-size:78px;color:#fff;line-height:1.05;letter-spacing:-.015em;white-space:nowrap}
+.cap .t em{color:var(--sol)}
+.vazio{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#5c6b63;font-size:30px;background:#eef3f0}
+</style>
+<script src="dados.js"></script>
+<script src="../../motor/seek.js"></script>
+</head>
+<body>
+<div id="stage"></div>
+<script>
+// ===================== configuração do vídeo =====================
+const CFG={
+  abertura:{fala:'01_abertura',linhas:[['Nova','semana.'],['Solar de'],['<em>cara nova.</em>']],palavras:['nova','semana','solar','cara']},
+  tela:{fala:'02_cena',tela:'login_d',kicker:'Novidade',titulo:'Nova tela de <em>login</em>',
+        entrada:['logo','titulo','texto','campo1','campo2','acoes'],   // camadas que entram em sequência
+        foco:['titulo','texto','campo1','campo2','acoes'],               // enquadramento calculado (fit), nunca zoom à mão
+        zoomEm:'limpa',                                                  // palavra em que a câmera fecha no foco
+        destaque:{camada:'acoes',palavra:'cara'}},                       // anel + clique do cursor nesta palavra
+  fecho:{fala:'03_fim',logo:'../../marca/solar/logo-verde.png',assinatura:[['Do','<em class="u1">cadastro</em>'],['à','<em class="u2">petição</em>.']],
+         sublinhar:[['u1','cadastro'],['u2','peticao']],marca:'../../marca/dpe-rr/logo-dpe-rr.png'},
+};
+
+// ===================== montagem =====================
+const S={},ORD=[CFG.abertura.fala,CFG.tela.fala,CFG.fecho.fala];
+ORD.forEach(k=>{const s=document.createElement('section');s.className='scene';s.id='c'+k;document.getElementById('stage').appendChild(s);S[k]=s});
+const WX=20,WY=282,WW=1040,WH=650; // janela na proporção 16:10 da tela: o plano aberto mostra a tela inteira
+
+// ---- abertura ----
+const AB=(()=>{const sc=S[CFG.abertura.fala];
+  sc.innerHTML=`<div style="position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 72% 28%,#0f6a45 0%,#04261a 72%)"></div>
+   <svg viewBox="0 0 1080 1080" style="position:absolute;inset:0;width:1080px;height:1080px"><circle class="anel" cx="790" cy="300" r="186" fill="none" stroke="#ffcc00" stroke-width="20" stroke-dasharray="6 42.7" style="transform-origin:790px 300px"/>
+   <circle class="disco" cx="790" cy="300" r="148" fill="#ffcc00" style="transform-origin:790px 300px"/></svg>
+   <div class="tx" style="position:absolute;left:64px;top:560px">${CFG.abertura.linhas.map((l,i)=>`<div class="big" style="font-size:132px;margin-top:${i?10:0}px">${l.map(mk).join(' ')}</div>`).join('')}</div>`;
+  return {sc,m:$$(sc,'.mk')}})();
+function abertura(t){const c=w=>q(CFG.abertura.fala,w)-B[CFG.abertura.fala];
+  T($(AB.sc,'.disco'),`scale(${spr(t-.02,9,.5)})`);T($(AB.sc,'.anel'),`rotate(${t*30}deg) scale(${spr(t-.12,8,.55)})`);
+  CFG.abertura.palavras.forEach((w,i)=>rev(AB.m[i],P(t,c(w)-.12,.6)))}
+
+// ---- tela real ----
+const TL=(()=>{const k=CFG.tela;const sc=S[k.fala];sc.innerHTML=`<div class="bg-verde"></div>`;
+  const cap=document.createElement('div');cap.className='cap';cap.innerHTML=`<div class="k">${mk(k.kicker)}</div><div class="t">${mk(k.titulo)}</div>`;sc.appendChild(cap);
+  const w=janela(sc,WX,WY,WW,WH);
+  if(!BOX[k.tela]){w.innerHTML=`<div class="vazio">capture a tela "${k.tela}" (telas/capture.mjs)</div>`;return {sc,cap,w}}
+  const t=tela(k.tela);w.appendChild(t.el);t.el.insertAdjacentHTML('beforeend',CURSOR);
+  const r=k.destaque&&t.box[k.destaque.camada]?ringAt(t.el,t.box[k.destaque.camada],6):null;
+  return {sc,cap,w,t,r,W:WW,H:WH}})();
+function telaCena(lt){const k=CFG.tela,c=w=>q(k.fala,w)-B[k.fala];
+  rev($(TL.cap,'.k .mk'),P(lt,-.25,.6));rev($(TL.cap,'.t .mk'),P(lt,-.15,.7));
+  T(TL.w,`translateY(${(1-spr(lt+.32,9,.75))*900}px)`);           // a janela sobe já com a tela montada
+  if(!TL.t)return;const t=TL.t;
+  k.entrada.forEach((id,i)=>entra(t.L[id],lt+.75-i*.07,30,.95));
+  const F0=cheio(TL),F1=fit(TL,k.foco,36,1.7),z=c(k.zoomEm);
+  const [px,py,s]=keys(lt,[[0,...F0],[z-.35,...F0],[z+.4,...F1]]);camT(t,TL.W,TL.H,px,py,s);
+  if(TL.r){const td=c(k.destaque.palavra),b=t.box[k.destaque.camada];ringUpd(TL.r,lt,td,1.4);
+    cursor(t.el,lt,[[td-.8,b.x+b.w+260,b.y-140],[td-.05,b.x+b.w/2,b.y+b.h/2],[td+.6,b.x+b.w/2,b.y+b.h/2]],[td],.7)}}
+
+// ---- fecho ----
+const FE=(()=>{const k=CFG.fecho;const sc=S[k.fala];
+  sc.innerHTML=`<div style="position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 50% 30%,#fffbe8 0%,var(--papel) 70%)"></div>
+   <img class="logo" src="${k.logo}" style="position:absolute;left:190px;top:150px;width:700px">
+   <div class="ass" style="position:absolute;left:0;right:0;top:540px;text-align:center;font-family:var(--disp);font-size:104px;color:#17382a;letter-spacing:-.015em;line-height:1.12">
+    ${k.assinatura.map(l=>mk(l.join(' '))).join('<br>')}</div>
+   <svg style="position:absolute;left:0;top:0;width:1080px;height:1080px;overflow:visible">${k.sublinhar.map(([u])=>`<path class="ln-${u}" fill="none" stroke="#ffcc00" stroke-width="9" stroke-linecap="round"/>`).join('')}</svg>
+   <img class="marca" src="${k.marca}" style="position:absolute;left:330px;top:880px;width:420px">`;
+  $$(sc,'.ass em').forEach(e=>e.style.color='#3a8057');return {sc}})();
+function fecho(lt){const k=CFG.fecho,c=w=>q(k.fala,w)-B[k.fala],sc=FE.sc;
+  sc.style.clipPath=`circle(${E.expo(P(lt,-.4,.7))*1700}px at 820px 540px)`;
+  $(sc,'.logo').style.clipPath=`inset(0 ${(1-E.ioe(P(lt,.1,.6)))*100}% 0 0)`;
+  const m=$$(sc,'.ass .mk');m.forEach((e,i)=>rev(e,P(lt,c(k.sublinhar[i][1])-.45,.6)));
+  k.sublinhar.forEach(([u,w])=>{const e=$(sc,'.'+u).getBoundingClientRect(),pa=$(sc,'.ln-'+u),y=e.bottom-2,x0=e.left+4,x1=e.right-4;
+    pa.setAttribute('d',`M${x0} ${y} Q ${(x0+x1)/2} ${y+12} ${x1} ${y-2}`);const len=x1-x0+10;pa.style.strokeDasharray=len;pa.style.strokeDashoffset=len*(1-E.ioe(P(lt,c(w)+.1,.5)))});
+  const mf=spr(lt-(c(k.sublinhar[k.sublinhar.length-1][1])+.6),10,.65);T($(sc,'.marca'),`translateY(${(1-mf)*60}px)`);$(sc,'.marca').style.clipPath=`inset(0 0 ${(1-E.o3(C(mf)))*100}% 0)`}
+
+const F={[CFG.abertura.fala]:abertura,[CFG.tela.fala]:telaCena,[CFG.fecho.fala]:fecho};
+montar(S,F,ORD,{[CFG.fecho.fala]:.5},{});
+</script>
+</body>
+</html>

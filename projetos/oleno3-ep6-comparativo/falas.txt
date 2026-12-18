@@ -1,0 +1,17 @@
+# Episódio 6 — 2023 × 2026. Uma fala por linha: <arquivo> | <texto>.
+01_abertura | Dois mil e vinte e três e dois mil e vinte e seis, lado a lado.
+02_orcamento | O orçamento inicial passou de oitenta e um milhões para cento e dezessete vírgula seis milhões de reais. Quarenta e cinco por cento a mais.
+03_loa | E a lei orçamentária de dois mil e vinte e sete prevê cento e sessenta e cinco vírgula seis milhões. Mais que o dobro de dois mil e vinte e três.
+04_efetivos | O vencimento inicial dos servidores efetivos subiu trinta e oito vírgula dois por cento. No nível superior, de seis mil e doze para oito mil trezentos e oito reais.
+05_comissionados | Nos cargos em comissão, a remuneração cresceu vinte vírgula nove por cento, e o número de cargos passou de duzentos e oitenta e quatro para trezentos e trinta e sete.
+06_membros | O subsídio dos membros subiu onze vírgula três por cento, em todas as categorias.
+07_defensores | Os defensores em atividade passaram de quarenta e sete para cinquenta e sete. Dez a mais.
+08_beneficios | O auxílio-alimentação cresceu cinquenta e sete por cento, a assistência à saúde quase dobrou e o investimento em estágio dobrou.
+08b_leis | Nas leis, foram quatro revisões gerais, uma a cada ano, duas leis que reestruturaram cargos e carreiras e uma lei complementar que ampliou o quadro de defensores.
+09_obras | Em quatro anos: sete leis sancionadas e quatro prédios inaugurados.
+10_social | Mais de dezesseis mil atendimentos no sistema prisional, cerca de mil e cem no Mutirão da Inclusão, três prêmios de jornalismo e quatro edições do Caminho da Escola.
+10b_condege | No cenário nacional, o Doutor Oleno presidiu por dois mandatos consecutivos, de dois mil e vinte e três a dois mil e vinte e cinco, o Conselho Nacional das Defensoras e Defensores Públicos-Gerais, o Condege.
+10c_condege_legado | Nesse período, o conselho atualizou o estatuto, regularizou o CNPJ, abriu conta própria e passou a ter financiamento compartilhado entre as Defensorias.
+10d_condege_plano | Com o Ministério da Justiça, lançou o Plano Nacional Defensoria em Todos os Cantos. E, em Brasília, inaugurou a sua sede definitiva.
+11_encerramento | Uma Defensoria maior, mais estruturada e mais perto de quem precisa.
+12_assinatura | Defensoria Pública do Estado de Roraima. Onde há Defensoria, há justiça e cidadania.

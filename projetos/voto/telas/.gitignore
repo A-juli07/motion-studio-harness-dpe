@@ -1,0 +1,4 @@
+# banco fictício e log do servidor de captura (refeitos pelo subir.sh)
+django/video.sqlite3
+django/media/
+*.log

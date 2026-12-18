@@ -1,0 +1,9 @@
+# Uma fala por linha, na ordem: <arquivo> | <texto>. É daqui que sai cada wav de audio/linhas/.
+01_abertura | ATLAS: Sistema Integrado de Gestão Administrativa.
+03_login | Entre com o acesso único da Defensoria.
+04_modulos | Patrimônio, Contratos, Convênios, Transparência e Radar de Contratações, num só lugar.
+05_sirius | No Sírius, a avaliação da transparência roda em fila, e o resultado sai em PDF.
+06_radar | No Radar de Contratações, o processo do SEI aparece dentro do sistema: documentos, andamentos e a linha do tempo da contratação.
+07_contratos | Em Contratos, os Termos de Cooperação ganharam cadastro próprio, e todo instrumento gera comprovante.
+08_celular | E as telas principais agora funcionam no celular.
+09_fecho | ATLAS. A gestão da Defensoria em um só lugar.

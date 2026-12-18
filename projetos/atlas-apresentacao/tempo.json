@@ -1,0 +1,30 @@
+{
+ "dur": 102.6,
+ "bpm": 100,
+ "cenas": {
+  "01_abertura": 0,
+  "02_conheca": 4.8,
+  "03_acesso": 12,
+  "05_contratos": 21.6,
+  "06_convenios": 34.2,
+  "07_almoxarifado": 43.8,
+  "08_solicitacoes": 52.2,
+  "09_transparencia": 62.4,
+  "10_sirius": 71.4,
+  "11_radar": 82.8,
+  "13_fecho": 96
+ },
+ "falas": {
+  "01_abertura": 0.25,
+  "02_conheca": 5.05,
+  "03_acesso": 12.25,
+  "05_contratos": 21.85,
+  "06_convenios": 34.45,
+  "07_almoxarifado": 44.05,
+  "08_solicitacoes": 52.45,
+  "09_transparencia": 62.65,
+  "10_sirius": 71.65,
+  "11_radar": 83.05,
+  "13_fecho": 96.25
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "GET /localidades/ufs": [
+  {
+   "sigla": "RR",
+   "nome": "Roraima"
+  },
+  {
+   "sigla": "AM",
+   "nome": "Amazonas"
+  }
+ ],
+ "GET /localidades/paises": [
+  {
+   "codigo_iso": "BR",
+   "nome": "Brasil"
+  }
+ ]
+}

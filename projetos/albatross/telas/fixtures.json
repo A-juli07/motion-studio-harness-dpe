@@ -1,0 +1,4 @@
+{
+  "/api/auth/config/": {"keycloak": true, "senha": false},
+  "/api/me/": {"id": 1, "username": "00000000000", "nome": "Marina Albuquerque Teles", "perfis": ["admin"], "is_gerente": true, "is_gestor": true, "is_servidor": true, "is_superuser": true, "pode_gerenciar_eventos": true, "pode_gerenciar_parceiros": true}
+}

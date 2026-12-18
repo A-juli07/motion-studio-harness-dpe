@@ -1,0 +1,8 @@
+# Episódio 0 — Abertura. Uma fala por linha: <arquivo> | <texto>.
+01_gancho | Quatro anos. Quatro orçamentos. Uma Defensoria maior.
+02_apresentacao | Em janeiro de dois mil e vinte e três, o defensor público Oleno Inácio de Matos assumiu a Defensoria Pública do Estado de Roraima como Defensor Público-Geral.
+03_reconducao | Reconduzido ao cargo, ele segue à frente da instituição no biênio dois mil e vinte e cinco, dois mil e vinte e sete.
+04_primeiro_ato | O primeiro ato veio logo nos primeiros dias. A Portaria Conjunta número um, de dois mil e vinte e três, padronizou os atendimentos na capital e no interior: vinte atendimentos iniciais e vinte retornos por semana.
+05_objetivo | O objetivo: melhorar a qualidade e a eficiência do atendimento, reduzir o tempo de espera e ampliar o acesso à assistência jurídica gratuita.
+06_o_que_vem | Nos próximos minutos, você acompanha, ano a ano, o que foi feito: as leis, os novos prédios, os convênios, os projetos sociais e a atuação nacional à frente do Condege.
+07_comparacao | E, no fim, a comparação entre dois mil e vinte e três e dois mil e vinte e seis.

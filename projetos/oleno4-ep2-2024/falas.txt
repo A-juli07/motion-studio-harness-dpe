@@ -1,0 +1,17 @@
+# Episódio 2 — 2024. Uma fala por linha: <arquivo> | <texto>.
+01_ano | Dois mil e vinte e quatro. O ano da estrutura.
+02_orcamento | O orçamento começou o ano em noventa e cinco vírgula três milhões de reais e fechou em cento e onze vírgula três milhões, quase todo executado.
+03_receita | Em janeiro, um acordo com a Receita Federal criou o projeto Receita Cidadã: bens apreendidos passam a ser destinados a ações sociais da Defensoria.
+04_receita_doacoes | Ao longo da gestão, a parceria trouxe três veículos, bicicletas elétricas e mais de duas toneladas de roupas e calçados.
+04b_receita_frota | Os veículos, um Doblô, uma Saveiro e um caminhão-baú, reforçaram a frota. E as roupas e os calçados seguem para quem está em situação de vulnerabilidade.
+06_revisao | Em abril, a Lei mil novecentos e setenta e nove garantiu a revisão anual de quatro vírgula sessenta e dois por cento.
+07_mutirao | Em maio, o primeiro Mutirão da Inclusão reuniu a Prefeitura, a DPU, o INSS e outros parceiros para atender famílias de pessoas com autismo e com deficiência. Foram cerca de duzentos e cinquenta atendimentos em um só dia.
+07b_mutirao_servicos | Num só lugar, as famílias encontraram assistência jurídica, inscrição no Cadastro Único, orientação do INSS sobre o BPC, a carteira de identificação da pessoa com autismo e atendimento imediato da DPU para quem teve o benefício negado.
+10_lei2008 | Em julho, a Lei dois mil e oito reorganizou a estrutura administrativa e criou onze cargos em comissão.
+11_liberdade | No sistema prisional, o Liberdade Conectada recebeu os equipamentos: uma van, computadores, notebooks e tablets. Mais de quinhentos e setenta mil reais em bens.
+12_liberdade_numeros | E os atendimentos jurídicos passaram de quatro mil e setecentos no ano.
+13_predios | No segundo semestre, vieram os novos prédios: a Sede Administrativa, em setembro, e a Câmara de Conciliação, em outubro.
+14_rumo_certo | Também em outubro, o programa Rumo Certo, com a Prefeitura de Boa Vista, abriu até trinta vagas de aprendizagem para adolescentes, com bolsa de quinhentos reais por mês e investimento inicial previsto de cento e oitenta mil reais.
+15_res102 | Em novembro, uma resolução garantiu condições especiais de trabalho a quem tem deficiência, doença grave ou é responsável por um dependente nessas situações.
+16_escola | E o DPE a Caminho da Escola chegou à segunda edição, com duzentos e cinquenta kits.
+17_placar | Dois mil e vinte e quatro em resumo: duas leis, dois prédios inaugurados, duas novas parcerias, o primeiro Mutirão da Inclusão e mais de quatro mil e setecentos atendimentos no sistema prisional.

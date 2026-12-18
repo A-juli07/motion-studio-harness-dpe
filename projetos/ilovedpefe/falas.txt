@@ -1,0 +1,10 @@
+# Uma fala por linha, na ordem: <arquivo> | <texto>. É daqui que sai cada wav de audio/linhas/.
+01_abertura | Precisa juntar, comprimir ou converter um PDF? Agora tem iLoveDPEfe.
+02_seguro | Tudo pelo navegador, sem instalar nada, e o arquivo não sai da Defensoria.
+03_acesso | Entre com o acesso único da Defensoria.
+04_ferramentas | Escolha a ferramenta: juntar, dividir, comprimir, proteger, numerar páginas e muito mais.
+05_juntar | Junte vários arquivos num só e diminua o tamanho antes de anexar.
+06_anonimizar | O Anonimizar encontra e tarja sozinho CPF, telefone, e-mail e número de processo.
+07_word | E vem novidade: PDF para Word, para editar o texto.
+08_celular | E escanear pelo celular: aponte para o QR code, fotografe as páginas e o PDF aparece no computador.
+09_fecho | iLoveDPEfe. Seu PDF resolvido, sem sair da Defensoria.

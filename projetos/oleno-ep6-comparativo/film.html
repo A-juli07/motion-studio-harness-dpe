@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Gestão Oleno · Episódio 6 · 2023 × 2026</title>
+<link rel="stylesheet" href="../../motor/base.css">
+<link rel="stylesheet" href="../oleno-serie/serie.css">
+</head>
+<body><div id="stage"></div>
+<div style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0"><img src="fotos/oleno_2026_mesa.jpg"></div>
+<svg id="regua" viewBox="0 0 1920 1080"></svg>
+<script src="dados.js"></script>
+<script src="../../motor/seek.js"></script>
+<script src="../oleno-serie/serie.js"></script>
+<script>
+vinheta('Episódio 6 · 2023 × 2026');
+
+// duas barras 2023 × 2026 + selo de variação
+function comparar(f,o){const sc=S[f];selo(sc,1150,-160,1050,.28);
+  const tit=titulo(sc,150,120,1600,o.k,o.t,84);
+  const vmax=Math.max(o.a[1],o.b[1]),K=1050/vmax;
+  H(sc,[o.a,o.b].map(([n,v],i)=>`<div class="abs lin${i}" style="left:150px;top:${430+i*190}px">
+    <div class="d" style="font-size:26px;letter-spacing:.06em;text-transform:uppercase;color:rgba(242,239,230,.75)">${n}</div>
+    <div class="abs barra" style="left:0;top:50px;height:64px;width:${v*K}px;border-radius:4px;background:${i?'var(--ouro)':'rgba(242,239,230,.8)'};transform-origin:0 50%"></div>
+    <div class="abs num val" style="left:${v*K+28}px;top:46px;font-size:58px;white-space:nowrap;color:${i?'var(--ouro)':'var(--papel)'}">0</div></div>`).join('')+
+   `<div class="abs pill dl" style="left:150px;top:830px;font-size:40px">${o.delta}</div>${o.cap?`<div class="abs cap cp" style="left:150px;top:930px">${o.cap}</div>`:''}`);
+  const ls=[0,1].map(i=>({b:$(sc,`.lin${i} .barra`),v:$(sc,`.lin${i} .val`),l:$(sc,`.lin${i} .d`)})),dl=$(sc,'.dl'),cp=$(sc,'.cp');
+  F[f]=lt=>{entrada(sc,lt,o.ent||'dir');titUpd(tit,lt,-.35);
+    [o.a,o.b].forEach((x,i)=>{const t0=o.w[i](),p=E.o3(P(lt,t0-.3,1.5));O(ls[i].l,E.o3(P(lt,t0-.6,.4)));T(ls[i].b,`scaleX(${p})`);O(ls[i].v,p>0?1:0);ls[i].v.textContent=o.fmt(x[1]*p);T(ls[i].v,`translateX(${(p-1)*x[1]*K}px)`)});
+    pop(dl,lt,o.w[2]());if(cp)O(cp,E.o3(P(lt,o.w[1](),.6))*.9)}}
+
+// 01 · abertura
+(()=>{const f='01_abertura',sc=S[f];selo(sc,560,140,800,.3);
+  H(sc,`<div class="abs t a1" style="left:170px;top:330px;font-size:250px">${mk('2023')}</div>
+   <div class="abs num x" style="left:905px;top:420px;font-size:140px;color:var(--ouro)">×</div>
+   <div class="abs t a2" style="left:1140px;top:330px;font-size:250px;color:var(--ouro)">${mk('2026')}</div>
+   <div class="abs t la" style="left:0;right:0;top:680px;text-align:center;font-size:70px">${mk('lado a <em>lado</em>')}</div>`);
+  const a1=$(sc,'.a1 .mk'),a2=$(sc,'.a2 .mk'),x=$(sc,'.x'),la=$(sc,'.la .mk');
+  F[f]=lt=>{entrada(sc,lt,'circ');rev(a1,P(lt,qf(f,'dois')-.2,.7),130);pop(x,lt,qf(f,'dois',1)-.4);rev(a2,P(lt,qf(f,'dois',1)-.2,.7),130);rev(la,P(lt,qf(f,'lado')-.2,.6),130)};})();
+
+const mi=v=>'R$ '+fmt(v,1)+' mi',rs=v=>'R$ '+fmt(v,2);
+comparar('02_orcamento',{k:'Quadro I · Orçamento',t:['Orçamento <em>inicial</em>'],a:['2023',81.018],b:['2026',117.565],fmt:mi,delta:'+45,1%',
+  cap:'Fonte: execução orçamentária da DPE-RR',w:[()=>qf('02_orcamento','oitenta'),()=>qf('02_orcamento','cento'),()=>qf('02_orcamento','quarenta')-.1]});
+comparar('03_loa',{k:'Quadro I · Orçamento',t:['E o que <em>vem em 2027</em>'],a:['Orçamento inicial 2023',81.018],b:['Lei orçamentária 2027',165.577],fmt:mi,delta:'Mais que o dobro',ent:'esq',
+  w:[()=>-.1,()=>qf('03_loa','cento'),()=>qf('03_loa','dobro')-.2]});
+comparar('04_efetivos',{k:'Quadro II · Servidores efetivos',t:['Vencimento inicial · <em>nível superior</em>'],a:['2023 · Lei nº 1.809',6012.15],b:['2026 · Lei nº 2.365',8308.12],fmt:rs,delta:'+38,2% em todos os níveis',
+  cap:'Nível I · médio e fundamental também subiram 38,2%',w:[()=>qf('04_efetivos','seis'),()=>qf('04_efetivos','oito',1),()=>qf('04_efetivos','trinta')-.1]});
+
+// 05 · comissionados: remuneração e quantidade
+(()=>{const f='05_comissionados',sc=S[f];selo(sc,1150,-160,1050,.28);
+  const tit=titulo(sc,150,120,1600,'Quadro III · Cargos em comissão',['Remuneração e <em>quantidade</em>'],84);
+  H(sc,`<div class="abs tile t1" style="left:150px;top:380px;width:720px;height:420px">
+      <div class="num" style="font-size:150px;color:var(--ouro);line-height:1">+20,9%</div><div style="height:3px;width:56px;background:var(--acento);margin-top:26px"></div>
+      <div style="font-size:36px;margin-top:20px">remuneração, dez/2023 a dez/2026</div></div>
+    <div class="abs tile t2" style="left:930px;top:380px;width:840px;height:420px">
+      <div style="display:flex;align-items:center;gap:30px"><span class="num a" style="font-size:130px;color:rgba(242,239,230,.75);line-height:1">284</span>
+      <svg class="seta" width="120" height="50" viewBox="0 0 120 50"><path d="M4 25 H106 M86 6 L110 25 L86 44" fill="none" stroke="#F6C445" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="num b" style="font-size:130px;color:var(--ouro);line-height:1">337</span></div><div style="height:3px;width:56px;background:var(--acento);margin-top:26px"></div>
+      <div style="font-size:36px;margin-top:20px">cargos em comissão · <b style="color:var(--ouro)">+53</b></div></div>
+    <div class="abs cap" style="left:150px;top:860px">Fonte: Relatório de RH da gestão (SEI 0894702)</div>`);
+  const t1=$(sc,'.t1'),t2=$(sc,'.t2'),a=$(sc,'.a'),b=$(sc,'.b'),seta=$(sc,'.seta');
+  F[f]=lt=>{entrada(sc,lt,'marca');titUpd(tit,lt,-.35);const s1=qf(f,'vinte')-.3,p1=spr(lt-s1,11,.55);V(t1,lt>=s1);T(t1,`translateY(${(1-p1)*260}px)`);
+    const s2=qf(f,'numero')-.3,p2=spr(lt-s2,11,.55);V(t2,lt>=s2);T(t2,`translateY(${(1-p2)*260}px)`);
+    pop(a,lt,qf(f,'duzentos')-.2);seta.style.clipPath=`inset(0 ${(1-E.o3(P(lt,qf(f,'para')-.1,.4)))*100}% 0 0)`;pop(b,lt,qf(f,'trezentos')-.2)};})();
+
+// 06 · membros
+(()=>{const f='06_membros',sc=S[f];selo(sc,-300,-200,820,.28);
+  const CT=[['Especial',37589.96,41845.49],['1ª Categoria',35710.46,39753.22],['Substituto',33924.94,37765.56]];
+  H(sc,`<div class="abs" style="left:150px;top:140px"><div class="k">${mk('Quadro IV · Membros')}</div></div>
+   <div class="abs num big" style="left:130px;top:220px;font-size:240px;line-height:1;color:var(--ouro)">+11,3%</div>
+   <div class="abs t sb" style="left:150px;top:490px;font-size:56px">${mk('no subsídio, em todas as categorias')}</div>
+   ${CT.map(([n,a,b],i)=>`<div class="abs ln${i}" style="left:150px;top:${640+i*100}px;width:1620px;display:flex;align-items:baseline;border-bottom:2px solid rgba(191,242,211,.25);padding-bottom:14px">
+     <span class="t" style="font-size:44px;width:520px">${n}</span><span class="num" style="font-size:44px;width:440px;color:rgba(242,239,230,.75)">R$ ${fmt(a,2)}</span>
+     <span style="font-size:40px;width:120px;color:var(--ouro)">→</span><span class="num" style="font-size:44px;color:var(--ouro)">R$ ${fmt(b,2)}</span></div>`).join('')}`);
+  const kk=$(sc,'.k .mk'),big=$(sc,'.big'),sb=$(sc,'.sb .mk'),ln=CT.map((_,i)=>$(sc,'.ln'+i));
+  F[f]=lt=>{entrada(sc,lt,'esq');rev(kk,P(lt,-.45,.6),130);conta(big,lt,qf(f,'onze')-.1,qf(f,'cento')+.2,11.3,1,'%','+');rev(sb,P(lt,qf(f,'todas')-.3,.6),130);
+    ln.forEach((e,i)=>sobe(e,lt,qf(f,'todas')+.2+i*.25))};})();
+
+// 07 · defensores em atividade
+(()=>{const f='07_defensores',sc=S[f];selo(sc,1150,-160,1050,.28);
+  H(sc,`<div class="abs" style="left:150px;top:150px"><div class="k">${mk('Quadro V · Defensores em atividade')}</div></div>
+   <div class="abs cmp" style="left:150px;top:230px;display:flex;align-items:center;gap:40px">
+     <span class="num a" style="font-size:220px;line-height:1;color:rgba(242,239,230,.75)">47</span>
+     <svg class="seta" width="150" height="60" viewBox="0 0 150 60"><path d="M4 30 H136 M112 8 L140 30 L112 52" fill="none" stroke="#F6C445" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+     <span class="num b" style="font-size:220px;line-height:1;color:var(--ouro)">57</span></div>
+   <div class="abs pill p10" style="left:150px;top:500px;font-size:38px">+10 defensores</div>
+   <div class="abs pts" style="left:150px;top:620px;width:1620px;display:grid;grid-template-columns:repeat(19,1fr);gap:14px 0">${Array.from({length:57},(_,i)=>`<i style="display:block;width:54px;height:54px;border-radius:50%;background:${i>=47?'var(--ouro)':'rgba(242,239,230,.55)'}"></i>`).join('')}</div>
+   <div class="abs cap" style="left:150px;top:900px">dez/2023 × dez/2026 · Relatório de RH da gestão</div>`);
+  const kk=$(sc,'.k .mk'),a=$(sc,'.a'),b=$(sc,'.b'),seta=$(sc,'.seta'),p10=$(sc,'.p10'),pts=$$(sc,'.pts i');
+  F[f]=lt=>{entrada(sc,lt,'dir');rev(kk,P(lt,-.45,.6),130);pop(a,lt,qf(f,'quarenta')-.2);seta.style.clipPath=`inset(0 ${(1-E.o3(P(lt,qf(f,'para')-.1,.4)))*100}% 0 0)`;pop(b,lt,qf(f,'cinquenta')-.2);
+    const t0=qf(f,'quarenta')-.2;pts.forEach((e,i)=>{const s=i<47?t0+i*.012:qf(f,'dez')-.2+(i-47)*.06;pop(e,lt,s)});pop(p10,lt,qf(f,'dez')-.1)};})();
+
+// 08 · benefícios
+(()=>{const f='08_beneficios',sc=S[f];selo(sc,1150,-140,1000,.28);
+  const tit=titulo(sc,130,130,1600,'Quadro VI · Benefícios e estágio',['Investimento <em>anual</em>'],80);
+  const IT=[['Auxílio-alimentação','+57%','R$ 6,06 mi → R$ 9,51 mi','auxilio'],['Assistência à saúde','+98%','R$ 1,88 mi → R$ 3,72 mi','assistencia'],['Estágio','+101%','R$ 1,12 mi → R$ 2,25 mi','estagio']];
+  H(sc,IT.map(([n,p,v],i)=>`<div class="abs tile it${i}" style="left:${130+i*560}px;top:380px;width:520px;height:430px">
+     <div class="t" style="font-size:44px">${n}</div><div class="num" style="font-size:130px;color:var(--ouro);margin-top:20px;line-height:1">${p}</div>
+     <div style="height:3px;width:56px;background:var(--acento);margin-top:26px"></div><div class="num" style="font-size:32px;margin-top:20px">${v}</div></div>`).join('')+`<div class="abs cap" style="left:130px;top:860px">2023 × 2026 · Relatório de RH da gestão</div>`);
+  const its=IT.map((_,i)=>$(sc,'.it'+i));
+  F[f]=lt=>{entrada(sc,lt,'cima');titUpd(tit,lt);IT.forEach(([, , ,w],i)=>{const t0=qf(f,w)-.3,p=spr(lt-t0,11,.55);V(its[i],lt>=t0);T(its[i],`translateY(${(1-p)*260}px) scale(${L(.9,1,C(p))})`)})};})();
+
+// placares 09 e 10
+function placar(f,k,t,TL){const sc=S[f];selo(sc,1050,-180,1150,.32);
+  H(sc,`<div class="abs" style="left:112px;top:150px"><div class="k">${mk(k)}</div><div class="t" style="font-size:100px;margin-top:10px">${mk(t)}</div></div>
+  ${TL.map(([n,l],i)=>{const w=(1696-(TL.length-1)*26)/TL.length;return `<div class="abs tile tile${i}" style="left:${112+i*(w+26)}px;top:440px;width:${w}px;height:400px">
+     <div class="num" style="font-size:${n.length>5?78:n.length>3?96:130}px;line-height:1.1;color:var(--ouro);height:150px;display:flex;align-items:flex-end;white-space:nowrap">${n}</div>
+     <div style="height:3px;width:56px;background:var(--acento);margin-top:22px"></div>
+     <div style="font-size:34px;line-height:1.3;margin-top:18px">${l}</div></div>`}).join('')}`);
+  const kk=$(sc,'.k .mk'),tt=$(sc,'.t .mk'),ts=TL.map((_,i)=>$(sc,'.tile'+i));
+  F[f]=lt=>{entrada(sc,lt,'cima');rev(kk,P(lt,-.45,.6),130);rev(tt,P(lt,-.3,.7),130);
+    TL.forEach(([, ,w,n],i)=>{const t0=qf(f,w,n||0)-.25,p=spr(lt-t0,11,.55);V(ts[i],lt>=t0);T(ts[i],`translateY(${(1-p)*260}px) scale(${L(.9,1,C(p))})`)})}}
+placar('09_obras','Em quatro anos','A gestão em números',[['7','leis sancionadas','sete'],['4','prédios inaugurados','quatro',1],['2','mandatos à frente do Condege','dois']]);
+placar('10_social','Em quatro anos','Perto de quem precisa',[['16.158','atendimentos jurídicos no sistema prisional','dezesseis'],['≈ 1.097','atendimentos no Mutirão da Inclusão','cerca'],['3','edições do Prêmio de Jornalismo','tres'],['4','edições do Caminho da Escola','quatro']]);
+
+// 11 · encerramento
+(()=>{const f='11_encerramento',sc=S[f];
+  H(sc,`<div class="foto" style="left:0;top:-40px;width:1920px;height:1280px;background-image:url(fotos/oleno_2026_mesa.jpg);background-position:50% 30%"></div>
+  <div class="abs" style="inset:0;background:linear-gradient(0deg,rgba(11,77,53,1) 0%,rgba(11,77,53,.9) 38%,rgba(11,77,53,.25) 70%,rgba(11,77,53,.1) 100%)"></div>
+  <div class="abs t fr" style="left:130px;top:680px;font-size:80px;width:1660px">${mk('Uma Defensoria')} <em>${mk('maior,')}</em> ${mk('mais estruturada')}<br>${mk('e mais perto de')} <em>${mk('quem precisa.')}</em></div>`);
+  const foto=$(sc,'.foto'),ws=$$(sc,'.fr .mk');
+  const tw=[['uma'],['maior'],['mais',0],['mais',1],['quem']];
+  F[f]=lt=>{entrada(sc,lt,'circ');T(foto,`scale(${L(1.04,1.12,C(lt/7))})`);ws.forEach((e,i)=>rev(e,P(lt,qf(f,...tw[i])-.2,.6),130))};})();
+
+// 12 · assinatura
+(()=>{const f='12_assinatura',sc=S[f];const sl=selo(sc,560,60,800,.32);
+  H(sc,`<img class="abs logo" src="img/logo-dpe-contraste.png" style="left:${960-498*1.5/2}px;top:330px;width:${498*1.5}px">
+   <div class="abs t sl2" style="left:0;right:0;top:640px;text-align:center;font-size:66px">${mk('Onde há Defensoria,')}<br>${mk('há <em>justiça e cidadania.</em>')}</div>`);
+  const lg=$(sc,'.logo'),ss=$$(sc,'.sl2 .mk');
+  F[f]=lt=>{entrada(sc,lt,'circ');T(sl,`rotate(${lt*2}deg)`);const p=E.o3(P(lt,0,.9));O(lg,p);T(lg,`scale(${L(.92,1,p)})`);
+    ss.forEach((e,i)=>rev(e,P(lt,qf(f,'onde')-.2+i*.9,.7),130))};})();
+
+iniciar(null);
+</script></body></html>

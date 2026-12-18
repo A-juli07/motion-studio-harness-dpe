@@ -1,0 +1,32 @@
+{
+ "dur": 114,
+ "bpm": 100,
+ "cenas": {
+  "01_abertura": 0,
+  "02_acesso": 6,
+  "03_servidores": 14.4,
+  "04_cadastro": 26.4,
+  "05_ficha": 36.6,
+  "06_vida_funcional": 48,
+  "07_movimentar": 57,
+  "08_cargos": 69,
+  "09_unidades": 79.2,
+  "10_desligamentos": 89.4,
+  "11_publicacoes": 99,
+  "12_fecho": 106.8
+ },
+ "falas": {
+  "01_abertura": 0.25,
+  "02_acesso": 6.25,
+  "03_servidores": 14.65,
+  "04_cadastro": 26.65,
+  "05_ficha": 36.85,
+  "06_vida_funcional": 48.25,
+  "07_movimentar": 57.25,
+  "08_cargos": 69.25,
+  "09_unidades": 79.45,
+  "10_desligamentos": 89.65,
+  "11_publicacoes": 99.25,
+  "12_fecho": 107.05
+ }
+}

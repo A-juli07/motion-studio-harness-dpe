@@ -1,0 +1,8 @@
+# Vertical 9:16 (WhatsApp): só o eleitor votando pelo celular. Uma fala por linha: <arquivo> | <texto>.
+01_abertura | Vai votar na eleição da Defensoria? Com o Voto Eletrônico, você vota pelo celular em poucos passos.
+02_email | Abra o e-mail da Comissão Eleitoral e toque no link de votação. O link é só seu e vale para um único acesso.
+03_identidade | Confirme sua identidade com o seu usuário, que é o CPF, e a senha da rede.
+04_cedula | Em cada vaga, toque em Votar no seu candidato ou vote em branco. Quem você já escolheu não aparece de novo.
+05_revisar | Revise o seu voto e toque em Confirmar votação. Depois disso, ele não pode ser alterado.
+06_comprovante | Pronto: baixe ou imprima o comprovante. Ele mostra que você votou, mas não em quem.
+07_fecho | Dúvidas? Procure a Comissão Eleitoral. Voto Eletrônico: votar ficou simples.

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<title>Albatross — apresentação por etapa (16:9)</title>
+<!--
+  Apresentação do Albatross em duas partes: quem organiza eventos (gestor) e o servidor. 1920×1080.
+  Telas reais do frontend (projetos/albatross/src, commit uat 9e90b8f), dados fictícios.
+  Coluna da esquerda = mapa das etapas; direita = janela 16:10 com as telas reais, trocando nas palavras medidas.
+  Cores do próprio sistema (verde do login e dourado da logo); acento único = dourado. Display Georgia, UI Segoe UI.
+-->
+<link rel="stylesheet" href="../../motor/base.css">
+<style>
+:root{--sol:#D8B45A;--papel:#f5f7f6;--ui:"Segoe UI",system-ui,sans-serif;--disp:Georgia,"Times New Roman",serif;
+  --v950:#10261B;--v900:#173F2C;--v700:#1F5A3A;--v600:#2E6E4A;--v500:#3A8057;--menta:#E3C477}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--v950)}
+body{font-family:var(--ui);-webkit-font-smoothing:antialiased}
+#stage{position:absolute;inset:0;overflow:hidden}
+.scene{position:absolute;inset:0;overflow:hidden;display:none}
+.fundo{position:absolute;inset:0;background:linear-gradient(160deg,#173f2e 0%,var(--v900) 45%,var(--v950) 100%)}
+.orbitas{position:absolute;inset:0;width:1920px;height:1080px}
+/* coluna da esquerda */
+.cap{position:absolute;left:84px;top:150px;width:470px}
+.cap .k{font-weight:700;font-size:24px;letter-spacing:.24em;text-transform:uppercase;color:var(--menta);margin-bottom:14px}
+.cap .t{font-family:var(--disp);font-size:68px;color:#fff;line-height:1.02;letter-spacing:-.015em}
+.cap .t em{color:var(--menta);font-style:italic}
+.cap .d{margin-top:22px;font-size:28px;line-height:1.38;color:rgba(255,255,255,.78)}
+.mapa{position:absolute;left:84px;top:600px;width:470px}
+.mapa li{list-style:none;display:flex;align-items:center;gap:16px;height:38px;font-size:23px;color:rgba(255,255,255,.38)}
+.mapa li i{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.25);flex:none}
+.mapa li:nth-child(9){margin-top:22px}
+.mapa li.feito{color:rgba(255,255,255,.62)} .mapa li.feito i{background:var(--v500)}
+.mapa li.agora{color:#fff;font-weight:600} .mapa li.agora i{background:var(--menta);box-shadow:0 0 0 6px rgba(140,204,168,.18)}
+.mark{background:rgba(140,204,168,.5)}
+.mark.luz{mix-blend-mode:screen;background:rgba(140,204,168,.42)}
+.vazio{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#5c6b63;font-size:30px;background:#eef3f0}
+</style>
+<script src="dados.js"></script>
+<script src="../../motor/seek.js"></script>
+</head>
+<body>
+<div id="stage"></div>
+<script>
+const ORD=['01_abertura','02_acesso','03_gestor','04_eventos','05_divulgar','06_inscritos','07_selecao','08_equipe','09_triagem','10_fila','11_painel','12_servidor','13_voluntario','14_fecho'];
+const S={};ORD.forEach(k=>{const s=document.createElement('section');s.className='scene';s.id='c'+k;document.getElementById('stage').appendChild(s);S[k]=s});
+const WX=612,WY=140,WW=1248,WH=780;  // janela 16:10 à direita (capturas 1440×900 a 0,87: texto legível em 1080p)
+const MODULOS=['Montar o evento','Divulgar','Inscritos e resumo','Processo seletivo','Equipe','Triagem','Fila','Painel','Eventos internos','Voluntariado'];
+
+// órbitas finas (motivo do login do ATLAS), giram devagar
+// logo do Albatross (imagem 880×699): o pássaro (y 0–500) e o nome (y 500–699) entram separados
+const LG={src:'../../marca/albatross/albatross-logo.png',w:880,h:699,corte:500};
+function logoAlb(x,y,larg){const k=larg/LG.w;return `<div class="lgw" style="position:absolute;left:${x}px;top:${y}px;width:${larg}px;height:${LG.h*k}px">
+  <div class="ave" style="position:absolute;left:0;top:0;width:${larg}px;height:${LG.corte*k}px;overflow:hidden"><img src="${LG.src}" style="position:absolute;left:0;top:0;width:${larg}px"></div>
+  <div class="nome" style="position:absolute;left:0;top:${LG.corte*k}px;width:${larg}px;height:${(LG.h-LG.corte)*k}px;overflow:hidden"><img src="${LG.src}" style="position:absolute;left:0;top:${-LG.corte*k}px;width:${larg}px"></div></div>`}
+function logoAlbUpd(root,t0,t){const pa=spr(t-t0,9,.62),pn=E.o4(P(t,t0+.35,.6));
+  T($(root,'.ave'),`translate(${(1-C(pa))*-260}px,${(1-C(pa))*120}px) rotate(${(1-C(pa))*-14}deg)`);O($(root,'.ave'),C(pa*2.5));
+  $(root,'.nome').style.clipPath=`inset(0 ${(1-pn)*100}% 0 0)`}
+function orbitas(sc,cx=1500,cy=980,op=.10){sc.insertAdjacentHTML('beforeend',`<svg class="orbitas" viewBox="0 0 1920 1080"><g class="orb" style="transform-origin:${cx}px ${cy}px" fill="none" stroke="#8CCCA8" stroke-opacity="${op}" stroke-width="1.5">
+  ${[140,250,360,470,580].map(r=>`<circle cx="${cx}" cy="${cy}" r="${r}"/>`).join('')}
+  ${[0,52,118,170,233,296].map(a=>{const r=a*Math.PI/180;return `<line x1="${cx}" y1="${cy}" x2="${cx+Math.cos(r)*470}" y2="${cy+Math.sin(r)*470}"/><circle cx="${cx+Math.cos(r)*360}" cy="${cy+Math.sin(r)*360}" r="10" fill="#8CCCA8" fill-opacity="${op*1.3}" stroke="none"/>`}).join('')}
+  </g></svg>`);return $$(sc,'.orb').pop()}
+
+
+// ---------- cena de tela real genérica ----------
+// cfg: {fala, tela, kicker, titulo, entrada:[camadas], passos:[{w|t, foco:[ids]|'cheio', smax, ring, mark, clique, troca}]}
+// troca: outra captura (mesmo tamanho) que cobre a tela a partir da palavra; ids "captura:id" usam as caixas dela
+function cenaTela(cfg){const sc=S[cfg.fala];sc.innerHTML=`<div class="fundo"></div>`;
+  const orb=orbitas(sc);
+  const cap=document.createElement('div');cap.className='cap';cap.innerHTML=`<div class="k">${mk(cfg.kicker)}</div><div class="t">${mk(cfg.titulo)}</div>`;sc.appendChild(cap);
+  // descrição curta e o mapa dos 9 módulos (o atual aceso, os anteriores marcados)
+  if(cfg.desc){const d=document.createElement('div');d.className='d';d.innerHTML=cfg.desc;cap.appendChild(d)}
+  if(cfg.idx!=null){const m=document.createElement('ul');m.className='mapa';m.innerHTML=MODULOS.map((n,i)=>`<li class="${i<cfg.idx?'feito':i===cfg.idx?'agora':''}"><i></i>${n}</li>`).join('');sc.appendChild(m)}
+  const w=janela(sc,WX,cfg.wy||WY,WW,WH);const o={sc,cap,w,orb,cfg,W:WW,H:WH};
+  if(!BOX[cfg.tela]){w.innerHTML=`<div class="vazio">capture "${cfg.tela}"</div>`;return o}
+  const t=tela(cfg.tela);o.t=t;w.appendChild(t.el);
+  const caixa=id=>{if(typeof id!=='string')return id;if(id.includes(':')){const [k,i]=id.split(':');const b=BOX[k];return [...b.camadas,...(b.caixas||[])].find(l=>l.id===i)}return t.box[id]};
+  o.caixa=caixa;o.trocas=[];
+  (cfg.passos||[]).forEach(p=>{
+    if(p.troca){const i=document.createElement('img');i.src=dirOf(p.troca)+'full.png';i.style.cssText=`left:0;top:0;width:${t.w}px;height:${t.h}px;z-index:5`;t.el.appendChild(i);p._img=i}
+    if(p.ring)p._r=ringAt(t.el,caixa(p.ring),8);
+    if(p.mark)p._m=[].concat(p.mark).map(m=>{const e=markAt(t.el,caixa(m));if(p.luz)e.classList.add('luz');return e})});
+  t.el.insertAdjacentHTML('beforeend',CURSOR);return o}
+function cenaTelaUpd(o,lt){const cfg=o.cfg,c=(w,n)=>q(cfg.fala,w,n||0)-B[cfg.fala],tw=p=>p.t!=null?p.t:c(p.w,p.n);
+  rev($(o.cap,'.k .mk'),P(lt,-.25,.6));rev($(o.cap,'.t .mk'),P(lt,-.15,.7));
+  const dd=$(o.cap,'.d');if(dd){O(dd,E.o3(P(lt,.15,.5)));T(dd,`translateY(${(1-E.o3(P(lt,.15,.5)))*16}px)`)}
+  const ag=$(o.sc,'.mapa li.agora i');if(ag)T(ag,`scale(${1+.5*(1-E.o3(P(lt,0,.6)))})`);
+  T(o.orb,`rotate(${lt*4}deg)`);
+  T(o.w,`translateY(${(1-spr(lt+.32,9,.75))*900}px)`);
+  if(!o.t)return;const t=o.t;
+  (cfg.entrada||[]).forEach((id,i)=>entra(t.L[id],lt+.75-i*.07,30,.95));
+  // câmera: plano aberto -> cada foco na sua palavra
+  let ks=[[0,...cheio(o)]],ult=cheio(o);
+  (cfg.passos||[]).forEach(p=>{if(!p.foco)return;const x=tw(p),alvo=p.foco==='cheio'?cheio(o):fit(o,p.foco.map(o.caixa),p.pad||34,p.smax||1.7);
+    ks.push([Math.max(ks[ks.length-1][0]+.01,x-.35),...ult],[x+.45,...alvo]);ult=alvo});
+  const [px,py,s]=keys(lt,ks);camT(t,o.W,o.H,px,py,s);
+  const cl=[],ck=[];
+  (cfg.passos||[]).forEach((p,i)=>{const x=tw(p);
+    if(p._img){V(p._img,lt>=x-.02);p._img.style.clipPath=`inset(0 0 ${(1-E.o4(P(lt,x-.02,.35)))*100}% 0)`}
+    // numa troca de tela o anel só acende depois que a tela nova cobriu a antiga
+    if(p._r)ringUpd(p._r,lt,x+(p.troca?.35:0),p.dur||1.3);
+    if(p._m)p._m.forEach((m,j)=>markUpd(m,lt,x+j*.12));
+    if(p.clique){const b=o.caixa(p.clique),cx=b.x+b.w/2,cy=b.y+b.h/2;ck.push([x-.7,cx+220,cy+160],[x-.05,cx,cy],[x+.35,cx,cy]);cl.push(x)}});
+  if(ck.length)cursor(t.el,lt,ck,cl,.9/Math.max(.6,s));else cursor(t.el,lt,[[-9,0,0],[-8,0,0]],[])}
+
+// ===================== 01 abertura (fundo claro, como o lado do acesso no login) =====================
+const AB=(()=>{const sc=S['01_abertura'];sc.innerHTML=`<div style="position:absolute;inset:0;background:var(--papel)"></div>`;const orb=orbitas(sc,1500,520,.22);
+  orb.querySelectorAll('*').forEach(e=>{if(e.getAttribute('stroke'))e.setAttribute('stroke','#1F5A3A');if(e.getAttribute('fill')&&e.getAttribute('fill')!=='none')e.setAttribute('fill','#D8B45A')});
+  sc.insertAdjacentHTML('beforeend',logoAlb(150,150,640)+`
+   <div class="sub" style="position:absolute;left:880px;top:330px;width:900px;font-family:var(--disp);font-size:76px;line-height:1.12;color:#173F2C;letter-spacing:-.015em">
+    ${mk('Os eventos e')} ${mk('<em>mutirões</em>')}<br>${mk('da Defensoria,')}<br>${mk('do')} ${mk('<em>convite</em>')} ${mk('ao')} ${mk('<em>relatório</em>.')}</div>`);
+  $$(sc,'.sub em').forEach(e=>{e.style.color='#B88B2E';e.style.fontStyle='italic'});
+  return {sc,orb,m:$$(sc,'.sub .mk')}})();
+function abertura(t){const c=w=>q('01_abertura',w),sc=AB.sc;T(AB.orb,`rotate(${t*5}deg)`);
+  logoAlbUpd(sc,-.1,t);
+  ['eventos','mutiroes','da','do','convite','ao','relatorio'].forEach((w,i)=>rev(AB.m[i],P(t,c(w)-.15,.5),150))}
+
+// ===================== 02 acesso =====================
+const AC=cenaTela({fala:'02_acesso',tela:'login_d',kicker:'Entrada',titulo:'Acesso <em>único</em>',desc:'O mesmo login dos outros sistemas da Defensoria.',
+  passos:[{w:'acesso',foco:[{x:880,y:300,w:470,h:440}],pad:1,smax:1.4,ring:'sso',clique:'sso'}]});
+
+// ===================== parte 1: quem organiza =====================
+const GE=cenaTela({fala:'03_gestor',tela:'ev_lista_d',kicker:'Parte 1',titulo:'Para quem <em>organiza</em>',desc:'Do primeiro rascunho ao relatório do mutirão.',
+  passos:[{w:'eventos',foco:[{x:304,y:420,w:1088,h:470}],pad:1,smax:1.2},{w:'etapa',foco:'cheio'}]});
+const EV=cenaTela({fala:'04_eventos',idx:0,tela:'ev_config',kicker:'Etapa 1',titulo:'Montar o <em>evento</em>',desc:'Configurações, perguntas, design e parceiros, com o assistente de IA.',
+  passos:[{w:'configuracoes',foco:['cab','abas'],pad:20,smax:1.2,ring:{x:304,y:385,w:117,h:38}},
+    {w:'perguntas',troca:'ev_perg',foco:'cheio',ring:{x:421,y:76,w:88,h:38},dur:.9},
+    {w:'design',troca:'ev_design',foco:'cheio',ring:{x:509,y:76,w:68,h:38},dur:.9},
+    {w:'parceiros',troca:'ev_parc',foco:'cheio',ring:{x:577,y:103,w:83,h:38},dur:.9},
+    {w:'assistente',troca:'ev_assist',foco:[{x:144,y:36,w:1152,h:828}],pad:1,smax:1.1,ring:{x:549,y:283,w:726,h:172},dur:2.2},
+    {w:'espanhol',troca:'ev_es',foco:[{x:533,y:80,w:630,h:500}],pad:20,smax:1.3,ring:{x:533,y:168,w:630,h:82}}]});
+const DI=(()=>{const o=cenaTela({fala:'05_divulgar',idx:1,tela:'ev_divulgar',kicker:'Etapa 2',titulo:'<em>Divulgar</em>',desc:'Link, QR Code e inscrição pelo celular.',
+  passos:[{w:'link',foco:['link','qr'],pad:30,smax:1.2,ring:'link',dur:.8},{w:'qr',ring:'qr',dur:1}]});
+  // celular com a inscrição pública entra no lugar do texto da coluna (não cobre a janela)
+  const ph=celular(o.sc,120,140,.86);const tl=$(ph,'.tela');const im=imgTela(tl,'pub_topo_m');im.style.width='390px';im.style.height='844px';
+  const r=ringAt(tl,{x:37,y:421,w:316,h:32},4);r.style.zIndex=30;return Object.assign(o,{ph,r})})();
+function divulgar(lt){cenaTelaUpd(DI,lt);const c=w=>q('05_divulgar',w)-B['05_divulgar'];
+  const e=spr(lt-c('cidadao')+.3,10,.65);T(DI.ph,`translateY(${(1-e)*1100}px) rotate(${(1-C(e))*-8}deg) scale(.86)`);
+  O(DI.cap,1-E.o3(P(lt,c('cidadao')-.3,.3)));O($(DI.sc,'.mapa'),1-E.o3(P(lt,c('cidadao')-.3,.3)));ringUpd(DI.r,lt,c('prazo'),1.4)}
+const IN=cenaTela({fala:'06_inscritos',idx:2,tela:'ev_inscritos',kicker:'Etapa 3',titulo:'Inscritos e <em>resumo</em>',desc:'Cada resposta, na hora, com filtros.',
+  passos:[{w:'inscritos',ring:'excel',dur:.8},{w:'resumo',troca:'ev_resumo',foco:['ev_resumo:visao'],pad:20,smax:1.2,ring:'ev_resumo:visao'},
+    {w:'aparecem',troca:'ev_graficos',foco:'cheio'},{w:'filtros',troca:'ev_filtro',foco:[{x:304,y:76,w:1088,h:300}],pad:1,smax:1.25,ring:{x:321,y:172,w:324,h:30}}]});
+const SE=cenaTela({fala:'07_selecao',idx:3,tela:'sel_lista_d',kicker:'Etapa 4',titulo:'Processo <em>seletivo</em>',desc:'Documentos, checklist, resultado e a lista em Excel ou PDF.',
+  passos:[{w:'selecionar',ring:'l0',dur:1},{w:'processo',troca:'sel_proc',foco:'cheio',ring:'sel_proc:fases',dur:1},
+    {w:'documentos',troca:'sel_conf',foco:'cheio'},{w:'checklist',ring:'sel_conf:curriculo',clique:'sel_conf:curriculo',dur:.9},
+    {w:'resultado',troca:'sel_def',foco:[{x:289,y:0,w:1151,h:330}],pad:1,smax:1.2,ring:'sel_def:status'},
+    {w:'excel',troca:'sel_proc',foco:['sel_proc:excel','sel_proc:pdf'],pad:120,smax:1.5,ring:'sel_proc:excel',dur:.6},{w:'pdf',ring:'sel_proc:pdf'}]});
+const EQ=cenaTela({fala:'08_equipe',idx:4,tela:'vol_perfis_d',kicker:'Etapa 5',titulo:'A <em>equipe</em>',desc:'Perfis de atuação e aprovação dos voluntários.',
+  passos:[{w:'perfis',foco:['lista'],pad:20,smax:1.2,ring:'lista'},{w:'aprovacao',troca:'vol_gestao_d',foco:['vol_gestao_d:pendentes'],pad:30,smax:1.3,ring:'vol_gestao_d:pendentes'}]});
+const TR=cenaTela({fala:'09_triagem',idx:5,tela:'tri_busca',kicker:'Etapa 6 · No dia',titulo:'<em>Triagem</em>',desc:'Presença, senha, pulseira e encaminhamento.',
+  passos:[{w:'triagem',foco:['form','cartao'],pad:20,smax:1.2},{w:'confirma',ring:'botao',clique:'botao',dur:.8},
+    {w:'presenca',troca:'tri_presente',foco:['tri_presente:cartao'],pad:20,smax:1.25},
+    {w:'senha',troca:'tri_senha',foco:['tri_senha:cartao'],pad:20,smax:1.25,ring:'tri_senha:pulseira',dur:1.1},
+    {w:'encaminha',ring:'tri_senha:senhas'}]});
+const FI=cenaTela({fala:'10_fila',idx:6,tela:'fila_rg',kicker:'Etapa 7 · No dia',titulo:'<em>Fila</em>',desc:'Quem está sendo chamado, sala por sala.',
+  passos:[{w:'chamado',foco:['cab','chamando'],pad:20,smax:1.25,ring:'chamando',dur:.7},
+    {w:'cada',troca:'fila_jur',ring:'fila_jur:chamando',dur:.6},{w:'sala',troca:'fila_ali',ring:'fila_ali:chamando'}]});
+const PA=cenaTela({fala:'11_painel',idx:7,tela:'painel_d',kicker:'Etapa 8',titulo:'<em>Painel</em>',desc:'Atendimentos, serviços e satisfação.',
+  passos:[{w:'atendimentos',foco:['contadores'],pad:20,smax:1.25,ring:'contadores',dur:.9},
+    {w:'servicos',foco:['servicos','satisfacao'],pad:20,smax:1.15,ring:'servicos',dur:.9},{w:'satisfacao',ring:'satisfacao'}]});
+
+// ===================== parte 2: o servidor =====================
+const SV=cenaTela({fala:'12_servidor',idx:8,tela:'int_lista_d',kicker:'Parte 2 · Para o servidor',titulo:'Eventos <em>internos</em>',desc:'Capacitações, palestras e encontros num só lugar.',
+  passos:[{w:'internos',foco:['e0','e1'],pad:30,smax:1.3,ring:'e0'},{w:'inscricao',troca:'int_ev',foco:['int_ev:dados','int_ev:minha'],pad:24,smax:1.2,ring:'int_ev:minha',dur:.9},
+    {w:'sistema',troca:'int_ok',foco:['int_ok:minha'],pad:40,smax:1.4,ring:'int_ok:minha'}]});
+const VO=cenaTela({fala:'13_voluntario',idx:9,tela:'vol_minhas_d',kicker:'Parte 2 · Para o servidor',titulo:'<em>Voluntariado</em>',desc:'Inscrição, escala e frequência.',
+  passos:[{w:'voluntario',ring:'c0',dur:.9},{w:'inscreve',troca:'vol_nova_d',foco:'cheio',ring:'vol_nova_d:evento',dur:.8},
+    {w:'escala',troca:'vol_escala_d',foco:['vol_escala_d:freq'],pad:20,smax:1.25,ring:'vol_escala_d:freq'}]});
+
+// ===================== 14 fecho =====================
+const FE=(()=>{const sc=S['14_fecho'];
+  sc.innerHTML=`<div style="position:absolute;inset:0;background:var(--papel)"></div>`;
+  sc.insertAdjacentHTML('beforeend',logoAlb(700,90,520)+`
+   <div class="ass" style="position:absolute;left:0;right:0;top:560px;text-align:center;font-family:var(--disp);font-size:88px;color:#173F2C;letter-spacing:-.015em;line-height:1.15">
+    ${mk('Cada <em class="u1">mutirão</em>,')}<br>${mk('do começo ao <em class="u2">fim</em>.')}</div>
+   <svg style="position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:visible"><path class="ln-u1" fill="none" stroke="#D8B45A" stroke-width="9" stroke-linecap="round"/><path class="ln-u2" fill="none" stroke="#D8B45A" stroke-width="9" stroke-linecap="round"/></svg>
+   <img class="marca" src="../../marca/dpe-rr/logo-dpe-rr.png" style="position:absolute;left:740px;top:900px;width:440px">`);
+  $$(sc,'.ass em').forEach(e=>{e.style.color='#B88B2E';e.style.fontStyle='italic'});return {sc}})();
+function fecho(lt){const c=w=>q('14_fecho',w)-B['14_fecho'],sc=FE.sc;
+  sc.style.clipPath=`circle(${E.expo(P(lt,-.45,.7))*2400}px at 960px 300px)`;
+  logoAlbUpd(sc,-.35,lt);
+  const m=$$(sc,'.ass .mk');rev(m[0],P(lt,c('cada')-.15,.6),150);rev(m[1],P(lt,c('do')-.15,.6),150);
+  [['u1','mutirao'],['u2','fim']].forEach(([u,w])=>{const e=$(sc,'.'+u).getBoundingClientRect(),pa=$(sc,'.ln-'+u),y=e.bottom-4,x0=e.left+4,x1=e.right-4;
+    pa.setAttribute('d',`M${x0} ${y} Q ${(x0+x1)/2} ${y+12} ${x1} ${y-2}`);const len=x1-x0+10;pa.style.strokeDasharray=len;pa.style.strokeDashoffset=len*(1-E.ioe(P(lt,c(w)+.1,.5)));O(pa,lt>c(w)+.1?1:0)});
+  const mf=spr(lt-(c('fim')+.5),10,.65);T($(sc,'.marca'),`translateY(${(1-mf)*60}px)`);$(sc,'.marca').style.clipPath=`inset(0 0 ${(1-E.o3(C(mf)))*100}% 0)`}
+
+const up=o=>lt=>cenaTelaUpd(o,lt);
+const F={'01_abertura':abertura,'02_acesso':up(AC),'03_gestor':up(GE),'04_eventos':up(EV),'05_divulgar':divulgar,'06_inscritos':up(IN),'07_selecao':up(SE),
+  '08_equipe':up(EQ),'09_triagem':up(TR),'10_fila':up(FI),'11_painel':up(PA),'12_servidor':up(SV),'13_voluntario':up(VO),'14_fecho':fecho};
+montar(S,F,ORD,{'14_fecho':.5},{});
+</script>
+</body>
+</html>

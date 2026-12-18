@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<title>ATLAS — apresentação dos módulos (16:9)</title>
+<!--
+  Apresentação do ATLAS ao Doutor: todos os módulos, na ordem do menu. 1920×1080.
+  Telas reais do frontend (projetos/atlas/src, commit uat dccc7c3), dados fictícios.
+  Coluna da esquerda = mapa dos módulos (onde estamos); direita = janela 16:10 com as telas reais, trocando nas palavras.
+  Tudo dispara no instante MEDIDO das palavras: q(fala, palavra). Enquadramento só por fit() nas caixas reais.
+  Cores do ATLAS (marca/atlas/marca.json); acento único = verde-claro da estrela (#8CCCA8). Display Georgia, UI Segoe UI.
+-->
+<link rel="stylesheet" href="../../motor/base.css">
+<style>
+:root{--sol:#8CCCA8;--papel:#f5f7f6;--ui:"Segoe UI",system-ui,sans-serif;--disp:Georgia,"Times New Roman",serif;
+  --v950:#0C261C;--v900:#0F2E22;--v700:#1B4D3A;--v600:#24644B;--v500:#2C7A5B;--menta:#8CCCA8}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--v950)}
+body{font-family:var(--ui);-webkit-font-smoothing:antialiased}
+#stage{position:absolute;inset:0;overflow:hidden}
+.scene{position:absolute;inset:0;overflow:hidden;display:none}
+.fundo{position:absolute;inset:0;background:linear-gradient(160deg,#173f2e 0%,var(--v900) 45%,var(--v950) 100%)}
+.orbitas{position:absolute;inset:0;width:1920px;height:1080px}
+/* coluna da esquerda */
+.cap{position:absolute;left:84px;top:150px;width:470px}
+.cap .k{font-weight:700;font-size:24px;letter-spacing:.24em;text-transform:uppercase;color:var(--menta);margin-bottom:14px}
+.cap .t{font-family:var(--disp);font-size:68px;color:#fff;line-height:1.02;letter-spacing:-.015em}
+.cap .t em{color:var(--menta);font-style:italic}
+.cap .d{margin-top:22px;font-size:28px;line-height:1.38;color:rgba(255,255,255,.78)}
+.mapa{position:absolute;left:84px;top:640px;width:470px}
+.mapa li{list-style:none;display:flex;align-items:center;gap:16px;height:38px;font-size:23px;color:rgba(255,255,255,.38)}
+.mapa li i{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.25);flex:none}
+.mapa li.feito{color:rgba(255,255,255,.62)} .mapa li.feito i{background:var(--v500)}
+.mapa li.agora{color:#fff;font-weight:600} .mapa li.agora i{background:var(--menta);box-shadow:0 0 0 6px rgba(140,204,168,.18)}
+.mark{background:rgba(140,204,168,.5)}
+.mark.luz{mix-blend-mode:screen;background:rgba(140,204,168,.42)}
+.vazio{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#5c6b63;font-size:30px;background:#eef3f0}
+</style>
+<script src="dados.js"></script>
+<script src="logo.js"></script>
+<script src="../../motor/seek.js"></script>
+</head>
+<body>
+<div id="stage"></div>
+<script>
+const ORD=['01_abertura','02_conheca','03_acesso','05_contratos','06_convenios','07_almoxarifado','08_solicitacoes','09_transparencia','10_sirius','11_radar','13_fecho'];
+const S={};ORD.forEach(k=>{const s=document.createElement('section');s.className='scene';s.id='c'+k;document.getElementById('stage').appendChild(s);S[k]=s});
+const WX=612,WY=140,WW=1248,WH=780;  // janela 16:10 à direita (capturas 1440×900 a 0,87: texto legível em 1080p)
+const MODULOS=['Contratos','Convênios','Almoxarifado','Solicitações','Transparência','Sírius','Radar de Contratações'];
+
+// órbitas finas (motivo do login do ATLAS), giram devagar
+function orbitas(sc,cx=1500,cy=980,op=.10){sc.insertAdjacentHTML('beforeend',`<svg class="orbitas" viewBox="0 0 1920 1080"><g class="orb" style="transform-origin:${cx}px ${cy}px" fill="none" stroke="#8CCCA8" stroke-opacity="${op}" stroke-width="1.5">
+  ${[140,250,360,470,580].map(r=>`<circle cx="${cx}" cy="${cy}" r="${r}"/>`).join('')}
+  ${[0,52,118,170,233,296].map(a=>{const r=a*Math.PI/180;return `<line x1="${cx}" y1="${cy}" x2="${cx+Math.cos(r)*470}" y2="${cy+Math.sin(r)*470}"/><circle cx="${cx+Math.cos(r)*360}" cy="${cy+Math.sin(r)*360}" r="10" fill="#8CCCA8" fill-opacity="${op*1.3}" stroke="none"/>`}).join('')}
+  </g></svg>`);return $$(sc,'.orb').pop()}
+function logoSVG(tom){const L=tom==='claro'?{l:'#FFFFFF',e:['#4E9670','#8CCCA8','#D3EDDD']}:{l:'#0F2E22',e:['#24644B','#2C7A5B','#8CCCA8']};const id='g'+tom;
+  return `<svg viewBox="0 0 531 159" overflow="visible" style="position:absolute;overflow:visible"><defs><linearGradient id="${id}" x1="282.355" y1="158.592" x2="439.613" y2="-20.5269" gradientUnits="userSpaceOnUse"><stop stop-color="${L.e[0]}"/><stop offset=".5" stop-color="${L.e[1]}"/><stop offset="1" stop-color="${L.e[2]}"/></linearGradient>
+   <clipPath id="${id}ca"><rect x="0" y="0" width="531" height="159"/></clipPath><clipPath id="${id}cb"><rect x="0" y="0" width="531" height="159"/></clipPath></defs>
+   <g clip-path="url(#${id}ca)"><path class="la" d="${LOGO.a}" fill="${L.l}"/></g>
+   <g class="est" style="transform-box:view-box;transform-origin:372.675px 79.3px"><path d="${LOGO.estrela}" fill-rule="evenodd" fill="url(#${id})"/><path d="${LOGO.sombra}" fill="#0C261C" fill-opacity=".38"/></g>
+   <g clip-path="url(#${id}cb)"><path class="lb" d="${LOGO.b}" fill="${L.l}"/></g></svg>`}
+function logoUpd(root,t0,t,vel=1){const pa=E.o4(P(t,t0,.5/vel)),pe=spr((t-t0-.12/vel)*vel,11,.5),pb=E.o4(P(t,t0+.2/vel,.5/vel));
+  T($(root,'.la'),`translateY(${(1-pa)*170}px)`);T($(root,'.lb'),`translateY(${(1-pb)*170}px)`);
+  T($(root,'.est'),`rotate(${(1-C(pe,0,1.2))*-200}deg) scale(${Math.max(0,pe)})`)}
+
+// ---------- cena de tela real genérica ----------
+// cfg: {fala, tela, kicker, titulo, entrada:[camadas], passos:[{w|t, foco:[ids]|'cheio', smax, ring, mark, clique, troca}]}
+// troca: outra captura (mesmo tamanho) que cobre a tela a partir da palavra; ids "captura:id" usam as caixas dela
+function cenaTela(cfg){const sc=S[cfg.fala];sc.innerHTML=`<div class="fundo"></div>`;
+  const orb=orbitas(sc);
+  const cap=document.createElement('div');cap.className='cap';cap.innerHTML=`<div class="k">${mk(cfg.kicker)}</div><div class="t">${mk(cfg.titulo)}</div>`;sc.appendChild(cap);
+  // descrição curta e o mapa dos 9 módulos (o atual aceso, os anteriores marcados)
+  if(cfg.desc){const d=document.createElement('div');d.className='d';d.innerHTML=cfg.desc;cap.appendChild(d)}
+  if(cfg.idx!=null){const m=document.createElement('ul');m.className='mapa';m.innerHTML=MODULOS.map((n,i)=>`<li class="${i<cfg.idx?'feito':i===cfg.idx?'agora':''}"><i></i>${n}</li>`).join('');sc.appendChild(m)}
+  const w=janela(sc,WX,cfg.wy||WY,WW,WH);const o={sc,cap,w,orb,cfg,W:WW,H:WH};
+  if(!BOX[cfg.tela]){w.innerHTML=`<div class="vazio">capture "${cfg.tela}"</div>`;return o}
+  const t=tela(cfg.tela);o.t=t;w.appendChild(t.el);
+  const caixa=id=>{if(typeof id!=='string')return id;if(id.includes(':')){const [k,i]=id.split(':');const b=BOX[k];return [...b.camadas,...(b.caixas||[])].find(l=>l.id===i)}return t.box[id]};
+  o.caixa=caixa;o.trocas=[];
+  (cfg.passos||[]).forEach(p=>{
+    if(p.troca){const i=document.createElement('img');i.src=dirOf(p.troca)+'full.png';i.style.cssText=`left:0;top:0;width:${t.w}px;height:${t.h}px;z-index:5`;t.el.appendChild(i);p._img=i}
+    if(p.ring)p._r=ringAt(t.el,caixa(p.ring),8);
+    if(p.mark)p._m=[].concat(p.mark).map(m=>{const e=markAt(t.el,caixa(m));if(p.luz)e.classList.add('luz');return e})});
+  t.el.insertAdjacentHTML('beforeend',CURSOR);return o}
+function cenaTelaUpd(o,lt){const cfg=o.cfg,c=(w,n)=>q(cfg.fala,w,n||0)-B[cfg.fala],tw=p=>p.t!=null?p.t:c(p.w,p.n);
+  rev($(o.cap,'.k .mk'),P(lt,-.25,.6));rev($(o.cap,'.t .mk'),P(lt,-.15,.7));
+  const dd=$(o.cap,'.d');if(dd){O(dd,E.o3(P(lt,.15,.5)));T(dd,`translateY(${(1-E.o3(P(lt,.15,.5)))*16}px)`)}
+  const ag=$(o.sc,'.mapa li.agora i');if(ag)T(ag,`scale(${1+.5*(1-E.o3(P(lt,0,.6)))})`);
+  T(o.orb,`rotate(${lt*4}deg)`);
+  T(o.w,`translateY(${(1-spr(lt+.32,9,.75))*900}px)`);
+  if(!o.t)return;const t=o.t;
+  (cfg.entrada||[]).forEach((id,i)=>entra(t.L[id],lt+.75-i*.07,30,.95));
+  // câmera: plano aberto -> cada foco na sua palavra
+  let ks=[[0,...cheio(o)]],ult=cheio(o);
+  (cfg.passos||[]).forEach(p=>{if(!p.foco)return;const x=tw(p),alvo=p.foco==='cheio'?cheio(o):fit(o,p.foco.map(o.caixa),p.pad||34,p.smax||1.7);
+    ks.push([Math.max(ks[ks.length-1][0]+.01,x-.35),...ult],[x+.45,...alvo]);ult=alvo});
+  const [px,py,s]=keys(lt,ks);camT(t,o.W,o.H,px,py,s);
+  const cl=[],ck=[];
+  (cfg.passos||[]).forEach((p,i)=>{const x=tw(p);
+    if(p._img){V(p._img,lt>=x-.02);p._img.style.clipPath=`inset(0 0 ${(1-E.o4(P(lt,x-.02,.35)))*100}% 0)`}
+    // numa troca de tela o anel só acende depois que a tela nova cobriu a antiga
+    if(p._r)ringUpd(p._r,lt,x+(p.troca?.35:0),p.dur||1.3);
+    if(p._m)p._m.forEach((m,j)=>markUpd(m,lt,x+j*.12));
+    if(p.clique){const b=o.caixa(p.clique),cx=b.x+b.w/2,cy=b.y+b.h/2;ck.push([x-.7,cx+220,cy+160],[x-.05,cx,cy],[x+.35,cx,cy]);cl.push(x)}});
+  if(ck.length)cursor(t.el,lt,ck,cl,.9/Math.max(.6,s));else cursor(t.el,lt,[[-9,0,0],[-8,0,0]],[])}
+
+// ===================== 01 abertura =====================
+const AB=(()=>{const sc=S['01_abertura'];sc.innerHTML=`<div class="fundo"></div>`;const orb=orbitas(sc,1380,540,.16);
+  sc.insertAdjacentHTML('beforeend',`<div class="lg" style="position:absolute;left:150px;top:250px;width:1100px;height:329px">${logoSVG('claro')}</div>
+   <div class="fio" style="position:absolute;left:156px;top:640px;width:1100px;height:5px;background:var(--menta);transform-origin:left center"></div>
+   <div class="nm" style="position:absolute;left:156px;top:680px;font-family:var(--disp);font-size:92px;line-height:1.1;color:#fff;letter-spacing:-.015em">
+    ${mk('Sistema')} ${mk('Integrado')} ${mk('de')} ${mk('<em>Gestão</em>')}<br>${mk('<em>Administrativa</em>')}</div>`);
+  $(sc,'.lg svg').style.cssText='position:absolute;left:0;top:0;width:1100px;height:329px;overflow:visible';
+  $$(sc,'.nm em').forEach(e=>{e.style.color='var(--menta)';e.style.fontStyle='italic'});
+  return {sc,orb,m:$$(sc,'.nm .mk')}})();
+function abertura(t){const c=w=>q('01_abertura',w),sc=AB.sc;T(AB.orb,`rotate(${t*6}deg) scale(${L(.92,1.05,E.o3(C(t/4.8)))})`);
+  logoUpd(sc,-.05,t,1.1);T($(sc,'.fio'),`scaleX(${E.o4(P(t,c('sistema')-.25,.6))})`);
+  ['sistema','integrado','de','gestao','administrativa'].forEach((w,i)=>rev(AB.m[i],P(t,c(w)-.1,.5),150))}
+
+// ===================== 02 conheça (menu) =====================
+const CO=cenaTela({fala:'02_conheca',tela:'menu_d',kicker:'Apresentação',titulo:'Os <em>módulos</em>',desc:'Toda a administração da Defensoria, no menu lateral do ATLAS.',
+  passos:[{w:'modulos',foco:['m1','m7'],pad:30,smax:1.6},
+    ...[1,2,3,4,5,6,7].map(i=>({t:q('02_conheca','menu')-B['02_conheca']-.6+(i-1)*.19,mark:'m'+i,luz:1})),
+    {w:'mao',foco:'cheio'}]});
+const conheca=lt=>cenaTelaUpd(CO,lt);
+
+// ===================== 03 acesso =====================
+const AC=cenaTela({fala:'03_acesso',tela:'login_d',kicker:'Entrada',titulo:'Acesso <em>único</em>',desc:'O mesmo login dos outros sistemas da Defensoria.',
+  passos:[{w:'acesso',foco:[{x:880,y:180,w:470,h:460}],pad:1,smax:1.4,ring:'sso',clique:'sso'},
+    {w:'atalhos',troca:'inicio_d',foco:['inicio_d:saudacao','inicio_d:atalhos'],pad:30,smax:1.3,ring:'inicio_d:atalhos'}]});
+const acesso=lt=>cenaTelaUpd(AC,lt);
+
+// ===================== módulos =====================
+const CT=cenaTela({fala:'05_contratos',idx:0,tela:'ctr_lista',kicker:'Módulo 1 de 7',titulo:'<em>Contratos</em>',desc:'Contratos, atas, fiscalização, eventos e execução financeira.',
+  passos:[{w:'contratos',n:1,foco:['a0','a1'],pad:24,smax:1.2,ring:'a0'},
+    {w:'fiscalizacao',troca:'ctr_fiscalizacao',foco:['ctr_fiscalizacao:mes'],pad:20,smax:1.2},
+    {w:'aditivos',troca:'ctr_eventos',foco:['ctr_eventos:e0','ctr_eventos:e1'],pad:30,smax:1.2,ring:'ctr_eventos:e1'},
+    {w:'empenhos',troca:'ctr_financeiro',foco:['ctr_financeiro:resumo','ctr_financeiro:empenhos'],pad:20,smax:1.2},
+    {w:'painel',troca:'ctr_painel',foco:['ctr_painel:kpis','ctr_painel:quadros'],pad:10,smax:1.1,ring:'ctr_painel:kpis'},
+    {w:'termos',troca:'termos_d',foco:'cheio',ring:'termos_d:tabela'}]});
+const CV=cenaTela({fala:'06_convenios',idx:1,tela:'conv_painel',kicker:'Módulo 2 de 7',titulo:'<em>Convênios</em>',desc:'Descontos para servidores, estagiários e dependentes.',
+  passos:[{w:'descontos',foco:['kpis'],pad:30,smax:1.2,ring:'kpis'},
+    {w:'cadastro',troca:'conv_detalhe',foco:['conv_detalhe:dados'],pad:20,smax:1.15},
+    {w:'consulta',troca:'conv_lista',foco:'cheio',ring:'conv_lista:chips'}]});
+const AL=cenaTela({fala:'07_almoxarifado',idx:2,tela:'alm_painel',kicker:'Módulo 3 de 7',titulo:'<em>Almoxarifado</em>',desc:'Estoque e movimentações de material de consumo.',
+  passos:[{w:'estoque',ring:'kpis'},{w:'entradas',foco:['movs'],pad:20,smax:1.3,ring:'movs'},
+    {w:'saldo',troca:'alm_materiais',foco:'cheio',ring:'alm_materiais:saldo'},
+    {w:'relatorio',troca:'alm_relatorio',foco:'cheio'}]});
+const SO=cenaTela({fala:'08_solicitacoes',idx:3,tela:'sol_novo',kicker:'Módulo 4 de 7',titulo:'<em>Solicitações</em>',desc:'Pedidos de bem, transferência, reparo, baixa e material de consumo.',
+  passos:[{w:'pede',foco:['tipo','item'],pad:30,smax:1.4,ring:'tipo'},
+    {w:'transferencia',troca:'sol_painel',foco:['sol_painel:tipos'],pad:20,smax:1.5,ring:'sol_painel:tipos',dur:2.6},
+    {w:'acompanha',troca:'sol_historico',foco:'cheio',ring:'sol_historico:resultado'}]});
+const TR=cenaTela({fala:'09_transparencia',idx:4,tela:'tra_inicio',kicker:'Módulo 5 de 7',titulo:'<em>Transparência</em>',desc:'Portal público: licitações, contratos e empenhos.',
+  passos:[{w:'login',foco:['lic','emp'],pad:30,smax:1.3,ring:'lic',dur:.6},
+    {w:'licitacoes',troca:'tra_lic',foco:'cheio'},{w:'contratos',troca:'tra_ctr',foco:'cheio'},
+    {w:'empenhos',troca:'tra_emp',foco:'cheio'},{w:'busca',foco:['tra_emp:busca'],pad:30,smax:1.3,ring:'tra_emp:busca'}]});
+const SI=cenaTela({fala:'10_sirius',idx:5,tela:'sirius_d',kicker:'Módulo 6 de 7',titulo:'<em>Sírius</em>',desc:'Acompanhamento da avaliação de transparência da ATRICON.',
+  passos:[{w:'avaliacao',foco:['indice'],pad:12,smax:1.8,ring:'indice'},
+    {w:'criterio',troca:'sirius_12',foco:['sirius_12:resumo','sirius_12:pdf'],pad:30,smax:1.1,ring:'sirius_12:resumo'},
+    {w:'pdf',ring:'sirius_12:pdf',clique:'sirius_12:pdf'}]});
+const RA=cenaTela({fala:'11_radar',idx:6,tela:'pca_painel',kicker:'Módulo 7 de 7',titulo:'Radar de <em>Contratações</em>',desc:'Planejamento e consulta do Plano de Contratações Anual.',
+  passos:[{w:'organiza',ring:'cartoes'},
+    {w:'itens',troca:'pca_itens',foco:'cheio'},{w:'unidades',troca:'pca_unidades',foco:'cheio'},
+    {w:'calendario',troca:'pca_calendario',foco:'cheio',ring:'pca_calendario:nov',dur:.7},
+    {w:'prorrogacoes',troca:'pca_prorrogacoes',foco:'cheio'},
+    {w:'alertas',troca:'pca_alertas',foco:['pca_alertas:a0','pca_alertas:a1'],pad:30,smax:1.3},
+    {w:'processo',troca:'radar_d',foco:['radar_d:cabecalho'],pad:20,smax:1.1,ring:'radar_d:cabecalho'},
+    {w:'etapa',troca:'radar_tl',foco:[{x:0,y:90,w:760,h:470}],pad:1,smax:1.4}]});
+
+// ===================== 13 fecho =====================
+const FE=(()=>{const sc=S['13_fecho'];
+  sc.innerHTML=`<div style="position:absolute;inset:0;background:var(--papel)"></div>`;const orb=orbitas(sc,960,360,.35);
+  sc.insertAdjacentHTML('beforeend',`<div class="lg" style="position:absolute;left:585px;top:180px;width:750px;height:224px">${logoSVG('escuro')}</div>
+   <div class="ass" style="position:absolute;left:0;right:0;top:500px;text-align:center;font-family:var(--disp);font-size:92px;color:#0F2E22;letter-spacing:-.015em;line-height:1.15">
+    ${mk('A gestão da <em class="u1">Defensoria</em>')}<br>${mk('em um só <em class="u2">lugar</em>.')}</div>
+   <svg style="position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:visible"><path class="ln-u1" fill="none" stroke="#2C7A5B" stroke-width="9" stroke-linecap="round"/><path class="ln-u2" fill="none" stroke="#2C7A5B" stroke-width="9" stroke-linecap="round"/></svg>
+   <img class="marca" src="../../marca/dpe-rr/logo-dpe-rr.png" style="position:absolute;left:730px;top:880px;width:460px">`);
+  $(sc,'.lg svg').style.cssText='position:absolute;left:0;top:0;width:750px;height:224px;overflow:visible';
+  $$(sc,'.ass em').forEach(e=>{e.style.color='#2C7A5B';e.style.fontStyle='italic'});return {sc,orb}})();
+function fecho(lt){const c=w=>q('13_fecho',w)-B['13_fecho'],sc=FE.sc;
+  sc.style.clipPath=`circle(${E.expo(P(lt,-.45,.7))*2400}px at 960px 300px)`;T(FE.orb,`rotate(${lt*-5}deg)`);
+  logoUpd(sc,-.3,lt,1.2);
+  const m=$$(sc,'.ass .mk');rev(m[0],P(lt,c('gestao')-.3,.6),150);rev(m[1],P(lt,c('em')-.15,.6),150);
+  [['u1','defensoria'],['u2','lugar']].forEach(([u,w])=>{const e=$(sc,'.'+u).getBoundingClientRect(),pa=$(sc,'.ln-'+u),y=e.bottom-4,x0=e.left+4,x1=e.right-4;
+    pa.setAttribute('d',`M${x0} ${y} Q ${(x0+x1)/2} ${y+12} ${x1} ${y-2}`);const len=x1-x0+10;pa.style.strokeDasharray=len;pa.style.strokeDashoffset=len*(1-E.ioe(P(lt,c(w)+.1,.5)));O(pa,lt>c(w)+.1?1:0)});
+  const mf=spr(lt-(c('lugar')+.5),10,.65);T($(sc,'.marca'),`translateY(${(1-mf)*60}px)`);$(sc,'.marca').style.clipPath=`inset(0 0 ${(1-E.o3(C(mf)))*100}% 0)`}
+
+const up=o=>lt=>cenaTelaUpd(o,lt);
+const F={'01_abertura':abertura,'02_conheca':conheca,'03_acesso':acesso,'05_contratos':up(CT),'06_convenios':up(CV),'07_almoxarifado':up(AL),
+  '08_solicitacoes':up(SO),'09_transparencia':up(TR),'10_sirius':up(SI),'11_radar':up(RA),'13_fecho':fecho};
+montar(S,F,ORD,{'13_fecho':.5},{});
+</script>
+</body>
+</html>

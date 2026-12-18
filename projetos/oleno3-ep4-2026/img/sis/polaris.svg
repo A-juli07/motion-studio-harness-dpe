@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300">
+  <!-- Marca só tipográfica para o vídeo: o Polaris não tem logo própria no código (confirmar com a pessoa). -->
+  <g transform="translate(120 140)">
+    <path d="M0 -92 L22 -22 L92 0 L22 22 L0 92 L-22 22 L-92 0 L-22 -22 Z" fill="#2da160"/>
+    <path d="M0 -46 L11 -11 L46 0 L11 11 L0 46 L-11 11 L-46 0 L-11 -11 Z" fill="#ebfaf1"/>
+  </g>
+  <text x="250" y="170" font-family="Georgia, serif" font-size="138" fill="#16201b" letter-spacing="-3">Polaris</text>
+  <text x="256" y="232" font-family="Segoe UI, sans-serif" font-size="34" fill="#108548" letter-spacing="10">GESTÃO DE PESSOAS · DPE-RR</text>
+</svg>

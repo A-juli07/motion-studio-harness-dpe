@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Gestão Oleno · Episódio 0 · Abertura</title>
+<link rel="stylesheet" href="../../motor/base.css">
+<link rel="stylesheet" href="../oleno-serie/serie.css">
+</head>
+<body><div id="stage"></div>
+<div style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0"><img src="fotos/termo.jpg"><img src="fotos/mesa.jpg"><img src="fotos/entrevista.jpg"><img src="img/portaria-1.png"></div>
+<svg id="regua" viewBox="0 0 1920 1080"></svg>
+<script src="dados.js"></script>
+<script src="../../motor/seek.js"></script>
+<script src="../oleno-serie/serie.js"></script>
+<script>
+vinheta('Abertura');
+const st='fill="none" stroke="#F2EFE6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"';
+
+// 01 · quatro anos, quatro orçamentos
+(()=>{const f='01_gancho',sc=S[f];selo(sc,1100,-100,1100,.3);
+  const AN=[['2023',81.0],['2024',95.3],['2025',102.5],['2026',117.6]],K=3.2;
+  H(sc,AN.map(([a,v],i)=>`<div class="abs col${i}" style="left:${220+i*380}px;top:180px;width:300px;height:640px">
+     <div class="abs barra" style="left:60px;bottom:110px;width:180px;height:${v*K}px;background:${i==3?'var(--ouro)':'rgba(191,242,211,.55)'};border-radius:8px 8px 0 0;transform-origin:50% 100%"></div>
+     <div class="abs num v" style="left:0;width:300px;bottom:${v*K+130}px;text-align:center;font-size:44px;color:var(--ouro)">R$ ${fmt(v,1)} mi</div>
+     <div class="abs t a" style="left:0;width:300px;bottom:30px;text-align:center;font-size:70px">${a}</div></div>`).join('')+
+   `<div class="abs t fr" style="left:0;right:0;top:880px;text-align:center;font-size:72px">${mk('Uma Defensoria')} <em>${mk('maior')}</em></div>
+    <div class="abs cap leg" style="left:220px;top:150px">Orçamento inicial de cada ano</div>`);
+  const cs=AN.map((_,i)=>({a:$(sc,`.col${i} .a`),b:$(sc,`.col${i} .barra`),v:$(sc,`.col${i} .v`)})),fr=$$(sc,'.fr .mk'),leg=$(sc,'.leg');
+  F[f]=lt=>{entrada(sc,lt,'circ');const t1=qf(f,'anos'),t2=qf(f,'orcamentos');
+    cs.forEach((c,i)=>{pop(c.a,lt,t1-.4+i*.12);const p=spr(lt-(t2-.3+i*.15),10,.6);T(c.b,`scaleY(${Math.max(0,p)})`);O(c.v,E.o3(P(lt,t2+.1+i*.15,.4)))});
+    O(leg,E.o3(P(lt,t2,.5)));rev(fr[0],P(lt,qf(f,'uma')-.15,.6),130);rev(fr[1],P(lt,qf(f,'maior')-.15,.6),130)};})();
+
+// 02 · apresentação
+(()=>{const f='02_apresentacao',sc=S[f];
+  H(sc,`<div class="foto" style="left:380px;top:-60px;width:1800px;height:1200px;background-image:url(fotos/termo.jpg);background-position:55% 40%"></div>
+  <div class="abs" style="inset:0;background:linear-gradient(90deg,rgba(11,77,53,1) 0%,rgba(11,77,53,.95) 28%,rgba(11,77,53,.5) 46%,rgba(11,77,53,.05) 62%)"></div>`);
+  const tit=titulo(sc,120,250,900,'Janeiro de 2023 · Posse',['Oleno Inácio','<em>de Matos</em>'],110,`<div class="pill cg" style="margin-top:46px;font-size:34px">Defensor Público-Geral</div><div class="d dp" style="margin-top:26px;width:700px">Defensoria Pública do Estado de Roraima</div>`);
+  const foto=$(sc,'.foto'),cg=$(sc,'.cg'),dp=$(sc,'.dp');
+  F[f]=lt=>{entrada(sc,lt,'dir');T(foto,`scale(${L(1.03,1.12,C(lt/11))}) translateX(${-lt*5}px)`);rev(tit.k,P(lt,qf(f,'janeiro')-.3,.6),130);
+    tit.tt.forEach((e,i)=>rev(e,P(lt,qf(f,'oleno')-.25+i*.35,.7),140));O(dp,E.o3(P(lt,qf(f,'defensoria')-.2,.6)));pop(cg,lt,qf(f,'defensor',2)-.15)};})();
+
+// 03 · recondução
+(()=>{const f='03_reconducao',sc=S[f];
+  const fp=fotoDir(sc,'mesa','50% 40%',900);
+  const tit=titulo(sc,130,240,800,'Recondução',['À frente da','<em>instituição</em>'],100,
+    `<div class="gs" style="margin-top:50px;display:flex;gap:18px;align-items:center"><span class="chip g1" style="margin:0;font-size:34px">Gestão 2023–2025</span><span class="pill g2" style="font-size:34px">Gestão 2026–2027</span></div>`);
+  const g1=$(sc,'.g1'),g2=$(sc,'.g2');
+  F[f]=lt=>{entrada(sc,lt,'marca');T(fp,`scale(${L(1.1,1,E.o3(C(lt/7)))})`);titUpd(tit,lt,qf(f,'segue')-.4);pop(g1,lt,qf(f,'reconduzido')+.1);pop(g2,lt,qf(f,'gestao')-.1)};})();
+
+// 04 · primeiro ato: Portaria Conjunta
+(()=>{const f='04_primeiro_ato',sc=S[f];
+  const d=docEsq(sc,'portaria-1.png',[[60,246,310,24],[60,874,790,48],[60,924,790,48]],640,140,70,909);
+  const tit=titulo(sc,880,140,940,'Janeiro de 2023 · Primeiro ato',['Portaria Conjunta','<em>nº 1/2023</em>'],86);
+  H(sc,`<div class="abs nn" style="left:880px;top:470px;display:flex;align-items:flex-end;gap:36px">
+     <div class="n1"><div class="num" style="font-size:180px;line-height:1;color:var(--ouro)">20</div><div class="d">atendimentos iniciais</div></div>
+     <div class="num mais" style="font-size:120px;line-height:1.3;color:var(--acento)">+</div>
+     <div class="n2"><div class="num" style="font-size:180px;line-height:1;color:var(--ouro)">20</div><div class="d">retornos</div></div></div>
+   <div class="abs pill ps" style="left:880px;top:780px;font-size:36px">por semana · capital e interior</div>`);
+  const n1=$(sc,'.n1'),n2=$(sc,'.n2'),ma=$(sc,'.mais'),ps=$(sc,'.ps');
+  F[f]=lt=>{entrada(sc,lt,'dir');docUpd(d,lt,60);titUpd(tit,lt,qf(f,'portaria')-.4);
+    markUpd(d.mks[0],lt,qf(f,'portaria'));markUpd(d.mks[1],lt,qf(f,'iniciais')-.4);markUpd(d.mks[2],lt,qf(f,'retornos')-.3);
+    sobe(n1,lt,qf(f,'vinte',1)-.3);pop(ma,lt,qf(f,'vinte',2)-.3);sobe(n2,lt,qf(f,'vinte',2)-.2);pop(ps,lt,qf(f,'semana')-.2)};})();
+
+// 05 · objetivo
+(()=>{const f='05_objetivo',sc=S[f];
+  const fp=fotoDir(sc,'entrevista','40% 35%',1060);
+  H(sc,`<div class="abs" style="left:130px;top:220px"><div class="k">${mk('O objetivo')}</div></div>
+   <div class="abs l1" style="left:130px;top:330px;display:flex;align-items:center;gap:30px"><svg width="90" height="90" viewBox="0 0 90 90"><path d="M45 10 V75 M20 52 L45 78 L70 52" fill="none" stroke="#F6C445" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="t" style="font-size:70px">tempo de <em>espera</em></div></div>
+   <div class="abs l2" style="left:130px;top:520px;display:flex;align-items:center;gap:30px"><svg width="90" height="90" viewBox="0 0 90 90"><path d="M45 80 V15 M20 38 L45 12 L70 38" fill="none" stroke="#F6C445" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="t" style="font-size:70px">acesso à <em>assistência</em></div></div>
+   <div class="abs d gr" style="left:250px;top:620px">jurídica gratuita</div>`);
+  const kk=$(sc,'.k .mk'),l1=$(sc,'.l1'),l2=$(sc,'.l2'),gr=$(sc,'.gr');
+  F[f]=lt=>{entrada(sc,lt,'esq');T(fp,`scale(${L(1.1,1,E.o3(C(lt/6)))})`);rev(kk,P(lt,-.3,.6),130);sobe(l1,lt,qf(f,'reduzir')-.3);sobe(l2,lt,qf(f,'ampliar')-.3);O(gr,E.o3(P(lt,qf(f,'gratuita')-.3,.5)))};})();
+
+// 06 · o que vem: temas sobre a linha dos 4 anos
+(()=>{const f='06_o_que_vem',sc=S[f];selo(sc,1150,-140,1000,.26);
+  const IC={leis:`<path ${st} d="M30 20 H90 V100 H30 Z M42 40 H78 M42 56 H78 M42 72 H66"/>`,
+   predios:`<path ${st} d="M15 100 H105 M25 100 V45 H95 V100 M18 45 L60 18 L102 45 M50 100 V72 H70 V100"/>`,
+   convenios:`<path ${st} d="M15 60 L40 40 L60 52 L80 40 L105 60 M40 40 L22 28 M80 40 L98 28 M45 70 L60 82 L75 70"/>`,
+   projetos:`<circle ${st} cx="40" cy="42" r="14"/><circle ${st} cx="80" cy="42" r="14"/><path ${st} d="M15 98 Q40 62 60 90 Q80 62 105 98"/>`,
+   condege:`<circle ${st} cx="60" cy="60" r="42"/><path ${st} d="M18 60 H102 M60 18 Q35 60 60 102 Q85 60 60 18"/>`};
+  const TM=[['leis','As leis'],['predios','Os novos prédios'],['convenios','Os convênios'],['projetos','Os projetos sociais'],['condege','A atuação nacional']];
+  const tit=titulo(sc,130,120,1600,'Nos próximos minutos',['Ano a ano, <em>o que foi feito</em>'],84);
+  H(sc,TM.map(([k,n],i)=>`<div class="abs tile tm${i}" style="left:${130+i*336}px;top:380px;width:310px;height:330px;text-align:center">
+     <svg viewBox="0 0 120 120" style="width:130px;height:130px">${IC[k]}</svg><div class="t" style="font-size:38px;margin-top:22px">${n}</div></div>`).join('')+
+   `<div class="abs anos" style="left:130px;top:800px;width:1660px">
+     <div class="abs ln" style="left:0;top:40px;height:4px;width:1660px;background:var(--acento);transform-origin:0 50%"></div>
+     ${['2023','2024','2025','2026'].map((a,i)=>`<div class="abs t ya" style="left:${i*540}px;top:62px;font-size:44px">${a}</div><i class="abs dt" style="left:${i*540}px;top:30px;width:24px;height:24px;border-radius:50%;background:var(--ouro);display:block"></i>`).join('')}</div>`);
+  const tms=TM.map((_,i)=>$(sc,'.tm'+i)),ln=$(sc,'.ln'),ya=$$(sc,'.ya'),dt=$$(sc,'.dt');
+  F[f]=lt=>{entrada(sc,lt,'cima');titUpd(tit,lt,qf(f,'ano')-.4);
+    const p=E.ioe(P(lt,qf(f,'ano')-.2,1.6));T(ln,`scaleX(${p})`);ya.forEach((e,i)=>{O(e,E.o3(P(lt,qf(f,'ano')-.2+i*.4,.4)));O(dt[i],E.o3(P(lt,qf(f,'ano')-.2+i*.4,.3)))});
+    TM.forEach(([k],i)=>{const w={leis:'leis',predios:'novos',convenios:'convenios',projetos:'projetos',condege:'atuacao'}[k];const t0=qf(f,w)-.3,pp=spr(lt-t0,11,.55);V(tms[i],lt>=t0);T(tms[i],`translateY(${(1-pp)*260}px) scale(${L(.9,1,C(pp))})`)})};})();
+
+// 07 · comparação no fim
+(()=>{const f='07_comparacao',sc=S[f];selo(sc,560,140,800,.3);
+  H(sc,`<div class="abs" style="left:0;right:0;top:200px;text-align:center"><div class="k">${mk('No fim')}</div></div>
+   <div class="abs t a1" style="left:170px;top:330px;font-size:250px">${mk('2023')}</div>
+   <div class="abs num x" style="left:905px;top:420px;font-size:140px;color:var(--ouro)">×</div>
+   <div class="abs t a2" style="left:1140px;top:330px;font-size:250px;color:var(--ouro)">${mk('2026')}</div>`);
+  const kk=$(sc,'.k .mk'),a1=$(sc,'.a1 .mk'),a2=$(sc,'.a2 .mk'),x=$(sc,'.x');
+  F[f]=lt=>{entrada(sc,lt,'circ');rev(kk,P(lt,-.3,.6),130);rev(a1,P(lt,qf(f,'dois')-.2,.7),130);pop(x,lt,qf(f,'dois',1)-.5);rev(a2,P(lt,qf(f,'dois',1)-.2,.7),130)};})();
+
+// 08 · transição: o primeiro ano
+(()=>{const f='08_transicao',sc=S[f];selo(sc,1000,-100,1250,.34);
+  H(sc,`<div class="abs t ano" style="left:110px;top:240px;font-size:280px;color:rgba(242,239,230,.92)">${mk('2023')}</div>
+  <div class="abs t vc" style="left:118px;top:580px;font-size:90px">${mk('o primeiro')} <em>${mk('ano')}</em></div>`);
+  const ano=$(sc,'.ano .mk'),vc=$$(sc,'.vc .mk');
+  const fim=fechoLogo(sc,f,()=>qf(f,'ano')+1.6);
+  F[f]=lt=>{entrada(sc,lt,'esq');rev(ano,P(lt,.0,.7),130);rev(vc[0],P(lt,qf(f,'primeiro')-.2,.6),130);rev(vc[1],P(lt,qf(f,'ano')-.2,.6),130);fim(lt)};})();
+
+iniciar(null);
+</script></body></html>

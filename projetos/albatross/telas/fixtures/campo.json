@@ -1,0 +1,976 @@
+{
+ "POST /api/campo/buscar/": {
+  "id": "b8e1c4d2-3f5a-4e7b-9c1d-2a6f8e0b4c31",
+  "protocolo": "MDA-7KQ4P2",
+  "presente": false,
+  "cidadao": {
+   "nome": "Antônia Celestina Barros",
+   "prioridade": true
+  },
+  "servicos": [
+   "Emissão de RG",
+   "Orientação jurídica",
+   "Pensão alimentícia"
+  ]
+ },
+ "POST /api/campo/presenca/b8e1c4d2-3f5a-4e7b-9c1d-2a6f8e0b4c31/": {
+  "id": "b8e1c4d2-3f5a-4e7b-9c1d-2a6f8e0b4c31",
+  "protocolo": "MDA-7KQ4P2",
+  "presente": true,
+  "cidadao": {
+   "nome": "Antônia Celestina Barros",
+   "prioridade": true
+  },
+  "servicos": [
+   "Emissão de RG",
+   "Orientação jurídica",
+   "Pensão alimentícia"
+  ]
+ },
+ "POST /api/campo/triagem/b8e1c4d2-3f5a-4e7b-9c1d-2a6f8e0b4c31/": {
+  "pulseira": {
+   "cor": "dourada",
+   "cor_label": "Dourada (prioridade)"
+  },
+  "encaminhamento": [
+   {
+    "ordem": 1,
+    "servico": "Emissão de RG",
+    "sala": "Sala 1",
+    "senha": "RG-047"
+   },
+   {
+    "ordem": 2,
+    "servico": "Orientação jurídica",
+    "sala": "Sala 2",
+    "senha": "JUR-032"
+   },
+   {
+    "ordem": 3,
+    "servico": "Pensão alimentícia",
+    "sala": "Sala 3",
+    "senha": "ALI-018"
+   }
+  ]
+ },
+ "GET /api/campo/servicos/": [
+  {
+   "id": "a1000000-0000-4000-8000-000000000001",
+   "nome": "Emissão de RG",
+   "sala": "Sala 1",
+   "evento": "Mutirão de Atendimento – Bairro Exemplo",
+   "aguardando": 7
+  },
+  {
+   "id": "a1000000-0000-4000-8000-000000000002",
+   "nome": "Orientação jurídica",
+   "sala": "Sala 2",
+   "evento": "Mutirão de Atendimento – Bairro Exemplo",
+   "aguardando": 7
+  },
+  {
+   "id": "a1000000-0000-4000-8000-000000000003",
+   "nome": "Pensão alimentícia",
+   "sala": "Sala 3",
+   "evento": "Mutirão de Atendimento – Bairro Exemplo",
+   "aguardando": 5
+  },
+  {
+   "id": "a1000000-0000-4000-8000-000000000004",
+   "nome": "Divórcio consensual",
+   "sala": "Sala 4",
+   "evento": "Mutirão de Atendimento – Bairro Exemplo",
+   "aguardando": 3
+  },
+  {
+   "id": "a1000000-0000-4000-8000-000000000005",
+   "nome": "Certidões e registro civil",
+   "sala": "Sala 5",
+   "evento": "Mutirão de Atendimento – Bairro Exemplo",
+   "aguardando": 6
+  },
+  {
+   "id": "a1000000-0000-4000-8000-000000000006",
+   "nome": "Atendimento psicossocial",
+   "sala": "Sala 6",
+   "evento": "Mutirão de Atendimento – Bairro Exemplo",
+   "aguardando": 2
+  }
+ ],
+ "GET /api/campo/fila/a1000000-0000-4000-8000-000000000001/": {
+  "servico": "Emissão de RG",
+  "sala": "Sala 1",
+  "aguardando": 7,
+  "chamando": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000001",
+    "senha": "RG-039",
+    "cidadao": "Ivanete Brandão Cruz",
+    "prioridade": false,
+    "status": "chamado",
+    "posicao": null,
+    "espera_estimada_min": 0
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000002",
+    "senha": "RG-040",
+    "cidadao": "Odair Juvêncio Paixão",
+    "prioridade": false,
+    "status": "chamado",
+    "posicao": null,
+    "espera_estimada_min": 0
+   }
+  ],
+  "fila": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000003",
+    "senha": "RG-041",
+    "cidadao": "Luzia Helena Matoso",
+    "prioridade": true,
+    "status": "aguardando",
+    "posicao": 1,
+    "espera_estimada_min": 3
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000004",
+    "senha": "RG-042",
+    "cidadao": "Raimundo Nonato Felix",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 2,
+    "espera_estimada_min": 6
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000005",
+    "senha": "RG-043",
+    "cidadao": "Francinete Lustosa Ávila",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 3,
+    "espera_estimada_min": 9
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000006",
+    "senha": "RG-044",
+    "cidadao": "Edinaldo Prates Viana",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 4,
+    "espera_estimada_min": 12
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000007",
+    "senha": "RG-045",
+    "cidadao": "Josilene Carvalhal Reis",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 5,
+    "espera_estimada_min": 15
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000008",
+    "senha": "RG-046",
+    "cidadao": "Valdemir Coutinho Prado",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 6,
+    "espera_estimada_min": 18
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000009",
+    "senha": "RG-047",
+    "cidadao": "Rosilene Cardim Alves",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 7,
+    "espera_estimada_min": 21
+   }
+  ]
+ },
+ "POST /api/campo/fila/a1000000-0000-4000-8000-000000000001/chamar/": {
+  "servico": "Emissão de RG",
+  "sala": "Sala 1",
+  "aguardando": 7,
+  "chamando": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000001",
+    "senha": "RG-039",
+    "cidadao": "Ivanete Brandão Cruz",
+    "prioridade": false,
+    "status": "chamado",
+    "posicao": null,
+    "espera_estimada_min": 0
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000002",
+    "senha": "RG-040",
+    "cidadao": "Odair Juvêncio Paixão",
+    "prioridade": false,
+    "status": "chamado",
+    "posicao": null,
+    "espera_estimada_min": 0
+   }
+  ],
+  "fila": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000003",
+    "senha": "RG-041",
+    "cidadao": "Luzia Helena Matoso",
+    "prioridade": true,
+    "status": "aguardando",
+    "posicao": 1,
+    "espera_estimada_min": 3
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000004",
+    "senha": "RG-042",
+    "cidadao": "Raimundo Nonato Felix",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 2,
+    "espera_estimada_min": 6
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000005",
+    "senha": "RG-043",
+    "cidadao": "Francinete Lustosa Ávila",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 3,
+    "espera_estimada_min": 9
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000006",
+    "senha": "RG-044",
+    "cidadao": "Edinaldo Prates Viana",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 4,
+    "espera_estimada_min": 12
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000007",
+    "senha": "RG-045",
+    "cidadao": "Josilene Carvalhal Reis",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 5,
+    "espera_estimada_min": 15
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000008",
+    "senha": "RG-046",
+    "cidadao": "Valdemir Coutinho Prado",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 6,
+    "espera_estimada_min": 18
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000009",
+    "senha": "RG-047",
+    "cidadao": "Rosilene Cardim Alves",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 7,
+    "espera_estimada_min": 21
+   }
+  ]
+ },
+ "GET /api/campo/fila/a1000000-0000-4000-8000-000000000002/": {
+  "servico": "Orientação jurídica",
+  "sala": "Sala 2",
+  "aguardando": 7,
+  "chamando": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000010",
+    "senha": "JUR-025",
+    "cidadao": "Adalberto Mesquita Frota",
+    "prioridade": false,
+    "status": "chamado",
+    "posicao": null,
+    "espera_estimada_min": 0
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000011",
+    "senha": "JUR-026",
+    "cidadao": "Eunice Amorim Bastos",
+    "prioridade": false,
+    "status": "chamado",
+    "posicao": null,
+    "espera_estimada_min": 0
+   }
+  ],
+  "fila": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000012",
+    "senha": "JUR-027",
+    "cidadao": "Gilberto Sena Moura",
+    "prioridade": true,
+    "status": "aguardando",
+    "posicao": 1,
+    "espera_estimada_min": 6
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000013",
+    "senha": "JUR-028",
+    "cidadao": "Sebastiana Dutra Leal",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 2,
+    "espera_estimada_min": 12
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000014",
+    "senha": "JUR-029",
+    "cidadao": "Claudionor Teles Barreto",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 3,
+    "espera_estimada_min": 18
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000015",
+    "senha": "JUR-030",
+    "cidadao": "Cleonice Aragão Pires",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 4,
+    "espera_estimada_min": 24
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000016",
+    "senha": "JUR-031",
+    "cidadao": "Erivaldo Campelo Sá",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 5,
+    "espera_estimada_min": 30
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000017",
+    "senha": "JUR-032",
+    "cidadao": "Lucicleide Neves Abreu",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 6,
+    "espera_estimada_min": 36
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000018",
+    "senha": "JUR-033",
+    "cidadao": "Wanderson Lobo Taveira",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 7,
+    "espera_estimada_min": 42
+   }
+  ]
+ },
+ "POST /api/campo/fila/a1000000-0000-4000-8000-000000000002/chamar/": {
+  "servico": "Orientação jurídica",
+  "sala": "Sala 2",
+  "aguardando": 7,
+  "chamando": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000010",
+    "senha": "JUR-025",
+    "cidadao": "Adalberto Mesquita Frota",
+    "prioridade": false,
+    "status": "chamado",
+    "posicao": null,
+    "espera_estimada_min": 0
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000011",
+    "senha": "JUR-026",
+    "cidadao": "Eunice Amorim Bastos",
+    "prioridade": false,
+    "status": "chamado",
+    "posicao": null,
+    "espera_estimada_min": 0
+   }
+  ],
+  "fila": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000012",
+    "senha": "JUR-027",
+    "cidadao": "Gilberto Sena Moura",
+    "prioridade": true,
+    "status": "aguardando",
+    "posicao": 1,
+    "espera_estimada_min": 6
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000013",
+    "senha": "JUR-028",
+    "cidadao": "Sebastiana Dutra Leal",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 2,
+    "espera_estimada_min": 12
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000014",
+    "senha": "JUR-029",
+    "cidadao": "Claudionor Teles Barreto",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 3,
+    "espera_estimada_min": 18
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000015",
+    "senha": "JUR-030",
+    "cidadao": "Cleonice Aragão Pires",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 4,
+    "espera_estimada_min": 24
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000016",
+    "senha": "JUR-031",
+    "cidadao": "Erivaldo Campelo Sá",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 5,
+    "espera_estimada_min": 30
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000017",
+    "senha": "JUR-032",
+    "cidadao": "Lucicleide Neves Abreu",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 6,
+    "espera_estimada_min": 36
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000018",
+    "senha": "JUR-033",
+    "cidadao": "Wanderson Lobo Taveira",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 7,
+    "espera_estimada_min": 42
+   }
+  ]
+ },
+ "GET /api/campo/fila/a1000000-0000-4000-8000-000000000003/": {
+  "servico": "Pensão alimentícia",
+  "sala": "Sala 3",
+  "aguardando": 5,
+  "chamando": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000019",
+    "senha": "ALI-014",
+    "cidadao": "Marluce Bentes Ramalho",
+    "prioridade": false,
+    "status": "chamado",
+    "posicao": null,
+    "espera_estimada_min": 0
+   }
+  ],
+  "fila": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000020",
+    "senha": "ALI-015",
+    "cidadao": "José Ribamar Quintela",
+    "prioridade": true,
+    "status": "aguardando",
+    "posicao": 1,
+    "espera_estimada_min": 15
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000021",
+    "senha": "ALI-016",
+    "cidadao": "Ivanete Brandão Cruz",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 2,
+    "espera_estimada_min": 30
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000022",
+    "senha": "ALI-017",
+    "cidadao": "Odair Juvêncio Paixão",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 3,
+    "espera_estimada_min": 45
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000023",
+    "senha": "ALI-018",
+    "cidadao": "Luzia Helena Matoso",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 4,
+    "espera_estimada_min": 60
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000024",
+    "senha": "ALI-019",
+    "cidadao": "Raimundo Nonato Felix",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 5,
+    "espera_estimada_min": 75
+   }
+  ]
+ },
+ "POST /api/campo/fila/a1000000-0000-4000-8000-000000000003/chamar/": {
+  "servico": "Pensão alimentícia",
+  "sala": "Sala 3",
+  "aguardando": 5,
+  "chamando": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000019",
+    "senha": "ALI-014",
+    "cidadao": "Marluce Bentes Ramalho",
+    "prioridade": false,
+    "status": "chamado",
+    "posicao": null,
+    "espera_estimada_min": 0
+   }
+  ],
+  "fila": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000020",
+    "senha": "ALI-015",
+    "cidadao": "José Ribamar Quintela",
+    "prioridade": true,
+    "status": "aguardando",
+    "posicao": 1,
+    "espera_estimada_min": 15
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000021",
+    "senha": "ALI-016",
+    "cidadao": "Ivanete Brandão Cruz",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 2,
+    "espera_estimada_min": 30
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000022",
+    "senha": "ALI-017",
+    "cidadao": "Odair Juvêncio Paixão",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 3,
+    "espera_estimada_min": 45
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000023",
+    "senha": "ALI-018",
+    "cidadao": "Luzia Helena Matoso",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 4,
+    "espera_estimada_min": 60
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000024",
+    "senha": "ALI-019",
+    "cidadao": "Raimundo Nonato Felix",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 5,
+    "espera_estimada_min": 75
+   }
+  ]
+ },
+ "GET /api/campo/fila/a1000000-0000-4000-8000-000000000004/": {
+  "servico": "Divórcio consensual",
+  "sala": "Sala 4",
+  "aguardando": 3,
+  "chamando": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000025",
+    "senha": "DIV-010",
+    "cidadao": "Francinete Lustosa Ávila",
+    "prioridade": false,
+    "status": "chamado",
+    "posicao": null,
+    "espera_estimada_min": 0
+   }
+  ],
+  "fila": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000026",
+    "senha": "DIV-011",
+    "cidadao": "Edinaldo Prates Viana",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 1,
+    "espera_estimada_min": 18
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000027",
+    "senha": "DIV-012",
+    "cidadao": "Josilene Carvalhal Reis",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 2,
+    "espera_estimada_min": 36
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000028",
+    "senha": "DIV-013",
+    "cidadao": "Valdemir Coutinho Prado",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 3,
+    "espera_estimada_min": 54
+   }
+  ]
+ },
+ "POST /api/campo/fila/a1000000-0000-4000-8000-000000000004/chamar/": {
+  "servico": "Divórcio consensual",
+  "sala": "Sala 4",
+  "aguardando": 3,
+  "chamando": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000025",
+    "senha": "DIV-010",
+    "cidadao": "Francinete Lustosa Ávila",
+    "prioridade": false,
+    "status": "chamado",
+    "posicao": null,
+    "espera_estimada_min": 0
+   }
+  ],
+  "fila": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000026",
+    "senha": "DIV-011",
+    "cidadao": "Edinaldo Prates Viana",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 1,
+    "espera_estimada_min": 18
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000027",
+    "senha": "DIV-012",
+    "cidadao": "Josilene Carvalhal Reis",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 2,
+    "espera_estimada_min": 36
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000028",
+    "senha": "DIV-013",
+    "cidadao": "Valdemir Coutinho Prado",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 3,
+    "espera_estimada_min": 54
+   }
+  ]
+ },
+ "GET /api/campo/fila/a1000000-0000-4000-8000-000000000005/": {
+  "servico": "Certidões e registro civil",
+  "sala": "Sala 5",
+  "aguardando": 6,
+  "chamando": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000029",
+    "senha": "CER-022",
+    "cidadao": "Rosilene Cardim Alves",
+    "prioridade": false,
+    "status": "chamado",
+    "posicao": null,
+    "espera_estimada_min": 0
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000030",
+    "senha": "CER-023",
+    "cidadao": "Adalberto Mesquita Frota",
+    "prioridade": false,
+    "status": "chamado",
+    "posicao": null,
+    "espera_estimada_min": 0
+   }
+  ],
+  "fila": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000031",
+    "senha": "CER-024",
+    "cidadao": "Eunice Amorim Bastos",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 1,
+    "espera_estimada_min": 4
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000032",
+    "senha": "CER-025",
+    "cidadao": "Gilberto Sena Moura",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 2,
+    "espera_estimada_min": 8
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000033",
+    "senha": "CER-026",
+    "cidadao": "Sebastiana Dutra Leal",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 3,
+    "espera_estimada_min": 12
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000034",
+    "senha": "CER-027",
+    "cidadao": "Claudionor Teles Barreto",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 4,
+    "espera_estimada_min": 16
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000035",
+    "senha": "CER-028",
+    "cidadao": "Cleonice Aragão Pires",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 5,
+    "espera_estimada_min": 20
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000036",
+    "senha": "CER-029",
+    "cidadao": "Erivaldo Campelo Sá",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 6,
+    "espera_estimada_min": 24
+   }
+  ]
+ },
+ "POST /api/campo/fila/a1000000-0000-4000-8000-000000000005/chamar/": {
+  "servico": "Certidões e registro civil",
+  "sala": "Sala 5",
+  "aguardando": 6,
+  "chamando": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000029",
+    "senha": "CER-022",
+    "cidadao": "Rosilene Cardim Alves",
+    "prioridade": false,
+    "status": "chamado",
+    "posicao": null,
+    "espera_estimada_min": 0
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000030",
+    "senha": "CER-023",
+    "cidadao": "Adalberto Mesquita Frota",
+    "prioridade": false,
+    "status": "chamado",
+    "posicao": null,
+    "espera_estimada_min": 0
+   }
+  ],
+  "fila": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000031",
+    "senha": "CER-024",
+    "cidadao": "Eunice Amorim Bastos",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 1,
+    "espera_estimada_min": 4
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000032",
+    "senha": "CER-025",
+    "cidadao": "Gilberto Sena Moura",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 2,
+    "espera_estimada_min": 8
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000033",
+    "senha": "CER-026",
+    "cidadao": "Sebastiana Dutra Leal",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 3,
+    "espera_estimada_min": 12
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000034",
+    "senha": "CER-027",
+    "cidadao": "Claudionor Teles Barreto",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 4,
+    "espera_estimada_min": 16
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000035",
+    "senha": "CER-028",
+    "cidadao": "Cleonice Aragão Pires",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 5,
+    "espera_estimada_min": 20
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000036",
+    "senha": "CER-029",
+    "cidadao": "Erivaldo Campelo Sá",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 6,
+    "espera_estimada_min": 24
+   }
+  ]
+ },
+ "GET /api/campo/fila/a1000000-0000-4000-8000-000000000006/": {
+  "servico": "Atendimento psicossocial",
+  "sala": "Sala 6",
+  "aguardando": 2,
+  "chamando": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000037",
+    "senha": "PSI-007",
+    "cidadao": "Lucicleide Neves Abreu",
+    "prioridade": false,
+    "status": "chamado",
+    "posicao": null,
+    "espera_estimada_min": 0
+   }
+  ],
+  "fila": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000038",
+    "senha": "PSI-008",
+    "cidadao": "Wanderson Lobo Taveira",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 1,
+    "espera_estimada_min": 20
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000039",
+    "senha": "PSI-009",
+    "cidadao": "Marluce Bentes Ramalho",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 2,
+    "espera_estimada_min": 40
+   }
+  ]
+ },
+ "POST /api/campo/fila/a1000000-0000-4000-8000-000000000006/chamar/": {
+  "servico": "Atendimento psicossocial",
+  "sala": "Sala 6",
+  "aguardando": 2,
+  "chamando": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000037",
+    "senha": "PSI-007",
+    "cidadao": "Lucicleide Neves Abreu",
+    "prioridade": false,
+    "status": "chamado",
+    "posicao": null,
+    "espera_estimada_min": 0
+   }
+  ],
+  "fila": [
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000038",
+    "senha": "PSI-008",
+    "cidadao": "Wanderson Lobo Taveira",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 1,
+    "espera_estimada_min": 20
+   },
+   {
+    "atendimento_id": "c2000000-0000-4000-8000-000000000039",
+    "senha": "PSI-009",
+    "cidadao": "Marluce Bentes Ramalho",
+    "prioridade": false,
+    "status": "aguardando",
+    "posicao": 2,
+    "espera_estimada_min": 40
+   }
+  ]
+ },
+ "/api/eventos/": [
+  {
+   "id": "5f3c2a10-7b1e-4c2d-9a3e-6d1f0e8b2a01",
+   "titulo": "Mutirão de Atendimento – Bairro Exemplo"
+  }
+ ],
+ "GET /api/eventos/5f3c2a10-7b1e-4c2d-9a3e-6d1f0e8b2a01/dashboard/": {
+  "evento": "Mutirão de Atendimento – Bairro Exemplo",
+  "contadores": {
+   "inscritos": 412,
+   "presentes": 356,
+   "atendidos": 410,
+   "ausentes": 21,
+   "pendentes": 41
+  },
+  "servicos": [
+   {
+    "nome": "Emissão de RG",
+    "qtd": 138
+   },
+   {
+    "nome": "Certidões e registro civil",
+    "qtd": 97
+   },
+   {
+    "nome": "Orientação jurídica",
+    "qtd": 91
+   },
+   {
+    "nome": "Pensão alimentícia",
+    "qtd": 64
+   },
+   {
+    "nome": "Divórcio consensual",
+    "qtd": 47
+   },
+   {
+    "nome": "Atendimento psicossocial",
+    "qtd": 35
+   }
+  ],
+  "bairros": [
+   {
+    "bairro": "Bairro Exemplo",
+    "qtd": 164
+   },
+   {
+    "bairro": "Vila Modelo",
+    "qtd": 87
+   },
+   {
+    "bairro": "Parque das Gaivotas",
+    "qtd": 63
+   },
+   {
+    "bairro": "Conjunto Horizonte",
+    "qtd": 51
+   },
+   {
+    "bairro": "Residencial Ipê Amarelo",
+    "qtd": 47
+   }
+  ],
+  "tempo_medio_min": 11.4,
+  "satisfacao_media": 4.7
+ }
+}

@@ -1,0 +1,23 @@
+# Episódio 4 — 2026. Uma fala por linha: <arquivo> | <texto>.
+01_ano | Dois mil e vinte e seis. O ano das carreiras.
+02_orcamento | O orçamento de dois mil e vinte e seis chegou a cento e trinta e um vírgula seis milhões de reais. E, para dois mil e vinte e sete, a lei orçamentária prevê cento e sessenta e cinco vírgula seis milhões.
+03_lei2326 | Logo em janeiro, duas leis no mesmo dia. A Lei dois mil trezentos e vinte e seis reestruturou as carreiras dos servidores e criou gratificações e adicionais.
+04_lc370 | E a Lei Complementar trezentos e setenta ampliou o quadro de defensores públicos, de cinquenta e oito para sessenta e cinco cargos, e criou a Assessoria Militar como órgão permanente.
+05_estrutura | Em março, a nova estrutura organizacional ampliou a tecnologia da informação, as compras e licitações e o controle interno.
+06_itinerante | No mesmo mês, foi inaugurado o prédio da Defensoria Itinerante, que ganhou também um cargo de chefia próprio.
+07_revisao | Em abril, a Lei dois mil trezentos e sessenta e cinco garantiu a revisão anual de cinco por cento.
+08_nucleo | Em maio, nasceu o Núcleo de Planejamento Estratégico e Gestão de Dados.
+09_liberdade | Em agosto, o Liberdade Conectada fechou com dezesseis mil cento e cinquenta e oito atendimentos jurídicos. A meta era de cerca de seis mil e oitocentos.
+10_liberdade_social | Foram também seis mil oitocentos e nove atendimentos do Serviço Social e o perfil de duas mil novecentas e quarenta e uma pessoas privadas de liberdade.
+11_residencia | Em setembro, a Defensoria instituiu a Residência Jurídica.
+12_site | A tecnologia também mudou de patamar. O site institucional, que era antigo, foi refeito do zero.
+12b_selo | E a transparência foi reconhecida: em dois mil e vinte e quatro e em dois mil e vinte e cinco, a Defensoria recebeu o Selo Diamante de Qualidade em Transparência Pública.
+13_cargos | Depois, a área de tecnologia ganhou quatorze novos cargos, e a Defensoria passou a desenvolver os seus próprios sistemas.
+13b_sistemas | O Atlas, para a gestão administrativa; o Polaris, para a gestão de pessoas; o Albatross, para os eventos e mutirões; o Voto Eletrônico, para as eleições internas; o Ai lóv dê-pê-é-fe, com ferramentas de PDF; o DPE Play, com jogos educativos; e o Tucuna, de conscientização em segurança digital.
+13c_app | E o aplicativo oficial: atendimentos, processos e serviços na palma da mão.
+14_rumo_certo | O programa Rumo Certo, com a Prefeitura de Boa Vista, foi prorrogado até dois mil e vinte e sete.
+15_pl173 | E o Projeto de Lei cento e setenta e três, que amplia os cargos em comissão, está em andamento.
+16_premio | Em dezembro, o terceiro Prêmio de Jornalismo recebeu vinte e oito inscrições, com quarenta mil reais em premiação.
+16b_premio_total | Em três edições, foram oitenta e três mil e quinhentos reais em prêmios, e o valor da premiação quase triplicou da primeira para a terceira.
+17_escola | E o DPE a Caminho da Escola chegou à quarta edição, com trezentos e vinte kits para o ano letivo de dois mil e vinte e sete.
+18_placar | Dois mil e vinte e seis em resumo: três leis, sete novos cargos de defensor, um novo prédio, o aplicativo oficial e mais de dezesseis mil atendimentos no Liberdade Conectada.

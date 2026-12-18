@@ -1,0 +1,35 @@
+{
+ "/api/instituicao": {
+  "nome": "Defensoria Pública do Estado de Roraima",
+  "referencia": "da Defensoria",
+  "lema": "Assistência Jurídica Integral e Gratuita",
+  "sistema": "iLoveDPEfe",
+  "logoSistemaUrl": null,
+  "suporteUrl": "https://suporte.exemplo.def.br/"
+ },
+ "/api/auth/mode": {
+  "modo": "keycloak"
+ },
+ "/api/auth/me": {
+  "usuario": {
+   "sub": "00000000-0000-0000-0000-000000000001",
+   "cpf": "00000000000",
+   "nome": "Marina Albuquerque Teles",
+   "email": "marina.teles@exemplo.def.br"
+  }
+ },
+ "/api/auth/sessao": {
+  "ativa": true
+ },
+ "/api/estatisticas": {
+  "total": 12486,
+  "grupos": {
+   "convertidos": 4210,
+   "comprimidos": 3125,
+   "organizados": 2894,
+   "editados": 1118,
+   "protegidos": 612,
+   "anonimizados": 527
+  }
+ }
+}

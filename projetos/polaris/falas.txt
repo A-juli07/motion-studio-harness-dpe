@@ -1,0 +1,13 @@
+# Uma fala por linha, na ordem: <arquivo> | <texto>. É daqui que sai cada wav de audio/linhas/.
+01_abertura | Polaris. O novo sistema de gestão de pessoas da Defensoria Pública.
+02_acesso | Para entrar, você usa o acesso único da Defensoria: um clique no botão, e você já está no sistema.
+03_servidores | Em Servidores, você vê o quadro inteiro: membros, efetivos, comissionados, requisitados e estagiários, com os totais no topo e a busca por nome ou CPF.
+04_cadastro | O cadastro de um novo vínculo tem cinco etapas. Você informa o CPF, o sistema confere se já existe vínculo ativo, e você escolhe o tipo.
+05_ficha | A ficha do servidor reúne os dados pessoais, o endereço, os documentos e a formação acadêmica. E tudo se edita ali mesmo, bloco por bloco.
+06_vida_funcional | Mais abaixo, a vida funcional: o cargo, a posse, o exercício e a lotação vigente, cada um com o seu histórico.
+07_movimentar | Precisa mudar a lotação? Na própria ficha, você escolhe a unidade de destino, a data e o ato. Nomear em comissão, designar função e desligar também ficam ali.
+08_cargos | Em Cargos, o plano de pessoal da Defensoria: o tipo, a carreira, a lei de criação, a escolaridade e a carga horária de cada cargo.
+09_unidades | Em Unidades, a estrutura da Defensoria. No organograma, você arrasta uma unidade para mudar a subordinação, e nada muda antes de você salvar.
+10_desligamentos | Em Desligamentos, cada saída aparece com a causa, a data e o ato, com filtros por causa, por período e por situação.
+11_publicacoes | E em Publicações ficam as portarias, resoluções e editais, com a indicação de quais já estão ligados a algum servidor.
+12_fecho | Polaris. Cada servidor e cada ato, num só lugar.

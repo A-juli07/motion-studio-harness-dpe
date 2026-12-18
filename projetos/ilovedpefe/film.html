@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<title>iLoveDPEfe — lançamento + novidades (1:1)</title>
+<!--
+  Vídeo do iLoveDPEfe. Telas reais do frontend (commit em src/COMMIT), dados fictícios.
+  Tudo dispara no instante MEDIDO das palavras: q(fala, palavra). Enquadramento só por fit() nas caixas reais.
+  Cores do próprio sistema (marca/ilovedpefe/marca.json); acento único = verde vivo da dobra do coração (#0BAE4C).
+  Display: Georgia (marca DPE-RR). UI: Segoe UI. Motivo de fundo: folhas de papel inclinadas (como no login do sistema).
+-->
+<link rel="stylesheet" href="../../motor/base.css">
+<style>
+:root{--sol:#2FCB72;--papel:#f5f7f6;--ui:"Segoe UI",system-ui,sans-serif;--disp:Georgia,"Times New Roman",serif;
+  --v1:#3A8057;--v2:#204931;--v3:#12301f;--viva:#0BAE4C;--menta:#7ED9A3}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1080px;overflow:hidden;background:var(--v3)}
+body{font-family:var(--ui);-webkit-font-smoothing:antialiased}
+#stage{position:absolute;inset:0;overflow:hidden}
+.scene{position:absolute;inset:0;overflow:hidden;display:none}
+.fundo{position:absolute;inset:0;background:linear-gradient(165deg,#3f8a5d 0%,var(--v2) 48%,#122b1d 100%)}
+.folhas{position:absolute;inset:0;pointer-events:none}
+.folhas i{position:absolute;width:300px;height:400px;border-radius:14px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.08)}
+.cap{position:absolute;left:56px;top:50px;right:40px}
+.cap .k{font-weight:700;font-size:22px;letter-spacing:.22em;text-transform:uppercase;color:var(--menta);margin-bottom:8px}
+.cap .t{position:absolute;left:0;top:40px;font-family:var(--disp);font-size:72px;color:#fff;line-height:1.05;letter-spacing:-.015em;white-space:nowrap}
+.cap .t em{color:var(--menta);font-style:italic}
+.mark{background:rgba(47,203,114,.35)}
+.vazio{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#5c6b63;font-size:30px;background:#eef3f0}
+.chip{position:absolute;display:flex;align-items:center;gap:14px;padding:12px 26px 12px 12px;border-radius:999px;background:rgba(18,48,31,.72);border:1.5px solid rgba(255,255,255,.18);color:#fff;font-weight:600;font-size:38px;white-space:nowrap}
+.chip b{width:58px;height:58px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;color:var(--v2);font-size:30px}
+.folha{position:absolute;background:#fff;border-radius:16px;box-shadow:0 30px 70px rgba(0,0,0,.35)}
+.tarja{position:absolute;background:#000;transform-origin:left center;z-index:22}
+.selo{position:absolute;padding:8px 18px;border-radius:999px;background:var(--viva);color:#fff;font-weight:700;font-size:26px;letter-spacing:.06em;text-transform:uppercase}
+</style>
+<script src="dados.js"></script>
+<script src="logo.js"></script>
+<script src="../../motor/seek.js"></script>
+</head>
+<body>
+<div id="stage"></div>
+<script>
+const S={},ORD=['01_abertura','02_seguro','03_acesso','04_ferramentas','05_juntar','06_anonimizar','07_word','08_celular','09_fecho'];
+ORD.forEach(k=>{const s=document.createElement('section');s.className='scene';s.id='c'+k;document.getElementById('stage').appendChild(s);S[k]=s});
+const WX=20,WY=300,WW=1040,WH=650;  // janela 16:10 (proporção das capturas)
+
+// ---------- peças comuns ----------
+// folhas de papel inclinadas ao fundo (motivo do login do iLoveDPEfe); giram devagar. Mesmo papel do "orbitas" do ATLAS
+function orbitas(sc){const r=mulberry32(11);const d=document.createElement('div');d.className='folhas orb';
+  d.innerHTML=[[640,560,-14],[780,640,9],[90,760,12],[860,120,-8]].map(([x,y,a])=>`<i style="left:${x}px;top:${y}px;transform:rotate(${a}deg)"></i>`).join('');
+  sc.appendChild(d);d.style.transformOrigin='540px 540px';return d}
+// logo montável: "I", coração (com a dobra) e "DPEfe"
+function logoSVG(tom){const l=tom==='claro'?'#FFFFFF':'#111111';const co=tom==='claro'?'#2FCB72':'#3A8057';const db=tom==='claro'?'#D7F5E3':'#0BAE4C';
+  return `<svg viewBox="0 0 386 109" style="position:absolute;overflow:visible"><path class="li" d="${LOGO.i}" fill="${l}"/>
+   <g class="co" style="transform-box:fill-box;transform-origin:50% 60%"><path d="${LOGO.coracao}" fill="${co}"/><path class="db" d="${LOGO.dobra}" fill="${db}"/></g>
+   <g style="clip-path:inset(-10% -5% -30% -5%)"><path class="ld" d="${LOGO.dpefe}" fill="${l}"/></g></svg>`}
+function logoUpd(root,t0,t,vel=1){const pi=E.o4(P(t,t0,.45/vel)),pc=spr((t-t0-.15/vel)*vel,12,.42),pd=E.o4(P(t,t0+.25/vel,.55/vel));
+  T($(root,'.li'),`translateY(${(1-pi)*130}px)`);O($(root,'.li'),C(pi*3));
+  T($(root,'.co'),`scale(${Math.max(0,pc)}) rotate(${(1-C(pc))*-25}deg)`);
+  T($(root,'.ld'),`translateX(${(1-pd)*-60}px)`);$(root,'.ld').style.clipPath=`inset(0 ${(1-pd)*100}% 0 0)`}
+
+// ---------- cena de tela real genérica ----------
+// cfg: {fala, tela, kicker, titulo, entrada:[camadas], passos:[{w|t, foco:[ids]|'cheio', smax, ring, mark, clique, troca}]}
+// troca: outra captura (mesmo tamanho) que cobre a tela a partir da palavra; ids "captura:id" usam as caixas dela
+function cenaTela(cfg){const sc=S[cfg.fala];sc.innerHTML=`<div class="fundo"></div>`;
+  const orb=orbitas(sc,900,980,.10);
+  const cap=document.createElement('div');cap.className='cap';cap.innerHTML=`<div class="k">${mk(cfg.kicker)}</div><div class="t">${mk(cfg.titulo)}</div>`;sc.appendChild(cap);
+  const w=janela(sc,WX,cfg.wy||WY,WW,WH);const o={sc,cap,w,orb,cfg,W:WW,H:WH};
+  if(!BOX[cfg.tela]){w.innerHTML=`<div class="vazio">capture "${cfg.tela}"</div>`;return o}
+  const t=tela(cfg.tela);o.t=t;w.appendChild(t.el);
+  const caixa=id=>{if(typeof id!=='string')return id;if(id.includes(':')){const [k,i]=id.split(':');const b=BOX[k];return [...b.camadas,...(b.caixas||[])].find(l=>l.id===i)}return t.box[id]};
+  o.caixa=caixa;o.trocas=[];
+  (cfg.passos||[]).forEach(p=>{
+    if(p.troca){const i=document.createElement('img');i.src=dirOf(p.troca)+'full.png';i.style.cssText=`left:0;top:0;width:${t.w}px;height:${t.h}px;z-index:5`;t.el.appendChild(i);p._img=i}
+    if(p.ring)p._r=ringAt(t.el,caixa(p.ring),8);
+    if(p.mark)p._m=[].concat(p.mark).map(m=>{const e=markAt(t.el,caixa(m));if(p.luz)e.classList.add('luz');return e})});
+  t.el.insertAdjacentHTML('beforeend',CURSOR);return o}
+function cenaTelaUpd(o,lt){const cfg=o.cfg,c=w=>q(cfg.fala,w)-B[cfg.fala],tw=p=>p.t!=null?p.t:c(p.w,p.n);
+  rev($(o.cap,'.k .mk'),P(lt,-.25,.6));rev($(o.cap,'.t .mk'),P(lt,-.15,.7));
+  T(o.orb,`rotate(${lt*4}deg)`);
+  T(o.w,`translateY(${(1-spr(lt+.32,9,.75))*900}px)`);
+  if(!o.t)return;const t=o.t;
+  (cfg.entrada||[]).forEach((id,i)=>entra(t.L[id],lt+.75-i*.07,30,.95));
+  // câmera: plano aberto -> cada foco na sua palavra
+  let ks=[[0,...cheio(o)]],ult=cheio(o);
+  (cfg.passos||[]).forEach(p=>{if(!p.foco)return;const x=tw(p),alvo=p.foco==='cheio'?cheio(o):fit(o,p.foco.map(o.caixa),p.pad||34,p.smax||1.7);
+    ks.push([Math.max(ks[ks.length-1][0]+.01,x-.35),...ult],[x+.45,...alvo]);ult=alvo});
+  const [px,py,s]=keys(lt,ks);camT(t,o.W,o.H,px,py,s);
+  const cl=[],ck=[];
+  (cfg.passos||[]).forEach((p,i)=>{const x=tw(p);
+    if(p._img){V(p._img,lt>=x-.02);p._img.style.clipPath=`inset(0 0 ${(1-E.o4(P(lt,x-.02,.35)))*100}% 0)`}
+    // numa troca de tela o anel só acende depois que a tela nova cobriu a antiga
+    if(p._r)ringUpd(p._r,lt,x+(p.troca?.35:0),p.dur||1.3);
+    if(p._m)p._m.forEach((m,j)=>markUpd(m,lt,x+j*.12));
+    if(p.clique){const b=o.caixa(p.clique),cx=b.x+b.w/2,cy=b.y+b.h/2;ck.push([x-.7,cx+220,cy+160],[x-.05,cx,cy],[x+.35,cx,cy]);cl.push(x)}});
+  if(ck.length)cursor(t.el,lt,ck,cl,.9/Math.max(.6,s));else cursor(t.el,lt,[[-9,0,0],[-8,0,0]],[])}
+
+// ===================== 01 abertura =====================
+// uma folha de PDF no centro; "Juntar", "Comprimir", "Converter" chegam como os chips do login, cada um na sua palavra;
+// no "Agora tem" tudo sai e a logo do iLoveDPEfe se monta no nome dito
+const AB=(()=>{const sc=S['01_abertura'];sc.innerHTML=`<div class="fundo"></div>`;const orb=orbitas(sc);
+  sc.insertAdjacentHTML('beforeend',`<div class="grupo" style="position:absolute;inset:0">
+   <div class="folha f2" style="left:400px;top:300px;width:300px;height:400px;transform:rotate(8deg)"></div>
+   <div class="folha f1" style="left:360px;top:280px;width:320px;height:420px">
+     <div style="position:absolute;left:34px;top:40px;padding:6px 14px;border-radius:8px;background:var(--v1);color:#fff;font-weight:700;font-size:26px">PDF</div>
+     ${[110,150,190,230].map((y,i)=>`<div style="position:absolute;left:34px;top:${y}px;height:14px;width:${[250,210,240,170][i]}px;border-radius:7px;background:#e3ece6"></div>`).join('')}
+     <div style="position:absolute;left:34px;top:280px;width:252px;height:80px;border-radius:12px;background:#d9e8de"></div></div>
+   <div class="chip c0" style="left:120px;top:250px"><b>⧉</b>Juntar</div>
+   <div class="chip c1" style="left:620px;top:420px"><b>⇲</b>Comprimir</div>
+   <div class="chip c2" style="left:150px;top:620px"><b>⇄</b>Converter</div>
+   <div class="pergunta" style="position:absolute;left:0;right:0;top:820px;text-align:center;font-family:var(--disp);font-size:70px;color:#fff;letter-spacing:-.015em">${mk('um')} ${mk('<em style="color:var(--menta);font-style:italic">PDF?</em>')}</div></div>
+   <div class="agora" style="position:absolute;left:0;right:0;top:300px;text-align:center;font-family:var(--disp);font-size:64px;color:#fff">${mk('Agora')} ${mk('tem')}</div>
+   <div class="lg" style="position:absolute;left:115px;top:420px;width:850px;height:240px">${logoSVG('claro')}</div>`);
+  $(sc,'.lg svg').style.cssText='position:absolute;left:0;top:0;width:850px;height:240px;overflow:visible';
+  return {sc,orb,ch:$$(sc,'.chip'),pq:$$(sc,'.pergunta .mk'),ag:$$(sc,'.agora .mk')}})();
+function abertura(t){const c=w=>q('01_abertura',w),sc=AB.sc;T(AB.orb,`rotate(${t*1.5}deg)`);
+  const ta=c('agora'),ti=c('ilove');
+  // a folha já está na tela no primeiro quadro (gancho); cada chip entra com mola na sua palavra
+  const fe=spr(t+.25,10,.6);T($(sc,'.f1'),`translateY(${(1-fe)*60}px) rotate(${(1-C(fe))*-6}deg)`);
+  ['juntar','comprimir','converter'].forEach((w,i)=>{const p=spr(t-c(w)+.08,13,.5);const e=AB.ch[i];T(e,`scale(${Math.max(0,p)})`);O(e,C(p*3))});
+  // "juntar": a folha de trás encosta; "comprimir": a folha achata; "converter": troca a etiqueta de cor
+  T($(sc,'.f2'),`rotate(${L(8,2,E.o3(P(t,c('juntar'),.4)))}deg) translateX(${L(0,-30,E.o3(P(t,c('juntar'),.4)))}px)`);
+  const cp=E.o3(P(t,c('comprimir'),.25))*(1-E.o3(P(t,c('comprimir')+.3,.35)));$(sc,'.f1').style.transform+=` scaleY(${1-cp*.18})`;
+  AB.pq.forEach((m,i)=>rev(m,P(t,c(['um','pdf'][i])-.1,.5)));
+  // sai tudo no "Agora"
+  const s=E.ioe(P(t,ta-.15,.5));T($(sc,'.grupo'),`translateY(${s*-140}px) scale(${1-s*.15})`);O($(sc,'.grupo'),1-s);
+  AB.ag.forEach((m,i)=>rev(m,P(t,c(['agora','tem'][i])-.1,.5)));
+  V($(sc,'.lg'),t>ti-.3);logoUpd(sc,ti-.2,t,1.1);
+  // depois de montada, o coração bate na batida da trilha (100 BPM) até o corte
+  if(t>ti+.9){const ph=((t-ti-.9)/.6)%1;T($(sc,'.co'),`scale(${1+.09*Math.exp(-ph*6)})`)}}
+
+// ===================== 02 seguro (tela inicial) =====================
+const SE=cenaTela({fala:'02_seguro',tela:'inicio_d',kicker:'Sem instalar nada',titulo:'Tudo pelo <em>navegador</em>',entrada:[],
+  passos:[{t:-.3,foco:[{x:40,y:80,w:1360,h:520}],pad:1,smax:1},{w:'instalar',foco:['titulo','filtros'],pad:20,smax:1.4,ring:'titulo'},
+    {w:'arquivo',foco:['f0','f1','f2'],pad:24,smax:1.25},{w:'defensoria',foco:[{x:40,y:80,w:1360,h:900}],pad:1,smax:1}]});
+const seguro=lt=>cenaTelaUpd(SE,lt);
+
+// ===================== 03 acesso =====================
+const AC=cenaTela({fala:'03_acesso',tela:'login_d',kicker:'Entrada',titulo:'Acesso <em>único</em>',entrada:['vitrine'],
+  passos:[{w:'acesso',foco:[{x:880,y:180,w:470,h:440}],pad:1,smax:1.46,ring:'sso',clique:'sso'}]});
+const acesso=lt=>cenaTelaUpd(AC,lt);
+
+// ===================== 04 ferramentas =====================
+const FR=cenaTela({fala:'04_ferramentas',tela:'inicio_d',kicker:'Ferramentas',titulo:'Escolha e <em>pronto</em>',entrada:[],
+  passos:[{t:-.3,foco:['f0','f1','f2'],pad:24,smax:1.2},{w:'juntar',ring:'f0',dur:.9},{w:'dividir',ring:'f1',dur:.9},{w:'comprimir',ring:'f2',dur:.9},
+    {w:'proteger',foco:['f3'],pad:60,smax:1.6,ring:'f3',dur:.9},{w:'numerar',foco:['f4'],pad:60,smax:1.6,ring:'f4',dur:.9},
+    {w:'muito',foco:[{x:40,y:340,w:1360,h:1000}],pad:1,smax:1}]});
+const ferramentas=lt=>cenaTelaUpd(FR,lt);
+
+// ===================== 05 juntar + comprimir =====================
+const JU=cenaTela({fala:'05_juntar',tela:'juntar_d',kicker:'Juntar e comprimir',titulo:'Num só arquivo, <em>leve</em>',entrada:[],
+  passos:[{w:'junte',foco:['lista','cta'],pad:30,smax:1.5,ring:'lista'},{w:'arquivos',clique:'cta'},
+    {w:'diminua',troca:'comprimir_d',foco:['comprimir_d:arquivo','comprimir_d:niveis'],pad:30,smax:1.5,ring:'comprimir_d:tamanho',dur:1},
+    {w:'anexar',troca:'comprimir_ok',foco:['comprimir_ok:titulo','comprimir_ok:baixar'],pad:40,smax:1.6,ring:'comprimir_ok:baixar'}]});
+const juntar=lt=>cenaTelaUpd(JU,lt);
+
+// ===================== 06 anonimizar =====================
+// tarjas pretas pousadas nas caixas medidas de cada dado (mesmo lugar em que o sistema tarja; ver anon_ok)
+const TJ={processo:[[270.3,420.1,162.5,17.8]],cpf:[[230.3,512.1,90.6,17.8],[487.0,624.1,90.6,17.8]],
+  telefone:[[254.8,532.1,95.6,17.8],[254.8,644.1,88.4,17.8]],mail:[[241.1,552.1,190.0,17.8],[574.7,572.1,61.8,17.8]]};
+const AN=(()=>{const o=cenaTela({fala:'06_anonimizar',tela:'anon_d',kicker:'Anonimizar',titulo:'Dados pessoais <em>tarjados</em>',entrada:[],
+  passos:[{w:'anonimizar',foco:[{x:90,y:400,w:620,h:280}],pad:1,smax:1.65}]});
+  o.tj=[];if(o.t)Object.entries(TJ).forEach(([w,bs])=>bs.forEach((b,j)=>{const d=document.createElement('div');d.className='tarja';
+    Object.assign(d.style,{left:b[0]-2+'px',top:b[1]-1+'px',width:b[2]+4+'px',height:b[3]+2+'px'});o.t.el.appendChild(d);o.tj.push({d,w,j})}));
+  return o})();
+function anonimizar(lt){cenaTelaUpd(AN,lt);const c=w=>q('06_anonimizar',w)-B['06_anonimizar'];
+  AN.tj.forEach(({d,w,j})=>{const t0=c(w)+j*.12;T(d,`scaleX(${E.o4(P(lt,t0-.05,.22))})`)})}
+
+// ===================== 07 PDF para Word =====================
+const WO=(()=>{const o=cenaTela({fala:'07_word',tela:'word_d',kicker:'Novidade',titulo:'PDF para <em>Word</em>',entrada:[],
+  passos:[{w:'word',foco:['arquivo','modo'],pad:30,smax:1.3,ring:'modo',dur:.8},
+    {w:'editar',troca:'word_ok',foco:['word_ok:titulo','word_ok:baixar','word_ok:resumo'],pad:40,smax:1.5,ring:'word_ok:baixar',clique:'word_ok:baixar'}]});
+  const s=document.createElement('div');s.className='selo';s.textContent='Novo';Object.assign(s.style,{left:'56px',top:'250px'});o.sc.appendChild(s);o.selo=s;return o})();
+function word(lt){cenaTelaUpd(WO,lt);const p=spr(lt-(q('07_word','novidade')-B['07_word'])+.05,13,.5);T(WO.selo,`scale(${Math.max(0,p)})`)}
+
+// ===================== 08 escanear pelo celular =====================
+// computador (QR) à esquerda e celular à direita, lado a lado; o celular fotografa (visor com o contorno do OpenCV),
+// recorta, junta 3 páginas, e no "computador" as páginas aparecem na tela da esquerda
+const CE=(()=>{const sc=S['08_celular'];sc.innerHTML=`<div class="fundo"></div>`;const orb=orbitas(sc);
+  const cap=document.createElement('div');cap.className='cap';cap.innerHTML=`<div class="k">${mk('Novidade')}</div><div class="t">${mk('Escaneie com o <em>celular</em>')}</div>`;sc.appendChild(cap);
+  const s=document.createElement('div');s.className='selo';s.textContent='Novo';Object.assign(s.style,{left:'56px',top:'250px'});sc.appendChild(s);
+  const W=688,H=430,w=janela(sc,28,410,W,H);const t=tela('scan_qr',{camadas:false});w.appendChild(t.el);
+  const rec=document.createElement('img');rec.src=dirOf('scan_rec')+'full.png';rec.style.cssText=`left:0;top:0;width:${t.w}px;height:${t.h}px;z-index:5`;t.el.appendChild(rec);
+  const rq=ringAt(t.el,BOX.scan_qr.caixas.find(b=>b.id==='moldura'),6),rl=ringAt(t.el,BOX.scan_rec.caixas.find(b=>b.id==='lista'),8);
+  const ph=celular(sc,690,170,.8);const tl=$(ph,'.tela');
+  const im=src=>{const i=document.createElement('img');i.src=src;i.style.cssText='left:0;top:0;width:390px;height:844px';tl.appendChild(i);return i};
+  const vi=im('assets_extra/celular/visor.png'),re=im('assets_extra/celular/recorte.png'),li=im(dirOf('scan_cel_m')+'full.png');
+  const fl=document.createElement('div');fl.style.cssText='position:absolute;inset:0;background:#fff;opacity:0;z-index:8';tl.appendChild(fl);
+  return {sc,orb,cap,s,w,t,rec,rq,rl,ph,vi,re,li,fl,W,H}})();
+function celularCena(lt){const c=w=>q('08_celular',w)-B['08_celular'],o=CE;
+  rev($(o.cap,'.k .mk'),P(lt,-.25,.6));rev($(o.cap,'.t .mk'),P(lt,-.15,.7));T(o.orb,`rotate(${lt*1.5}deg)`);
+  T(o.s,`scale(${Math.max(0,spr(lt+.1,13,.5))})`);
+  T(o.w,`translateY(${(1-spr(lt+.32,9,.75))*900}px)`);
+  // câmera do computador: QR em destaque; no "computador" a tela recebe as páginas
+  const tc=c('computador'),oo={t:o.t,W:o.W,H:o.H},bq=o.t.box&&BOX.scan_qr.caixas.find(b=>b.id==='moldura'),bl=BOX.scan_rec.caixas.find(b=>b.id==='lista');
+  const A=fit(oo,[{x:180,y:440,w:740,h:400}],1,1.2),Bq=fit(oo,[{x:20,y:80,w:900,h:340}],1,1);
+  const [px,py,s]=keys(lt,[[0,...cheio(oo)],[c('aponte')-.3,...cheio(oo)],[c('qr')+.2,...A],[tc-.35,...A],[tc+.45,...Bq]]);camT(o.t,o.W,o.H,px,py,s);
+  V(o.rec,lt>=tc-.02);o.rec.style.clipPath=`inset(0 0 ${(1-E.o4(P(lt,tc-.02,.35)))*100}% 0)`;
+  ringUpd(o.rq,lt,c('qr'),1.2);ringUpd(o.rl,lt,tc+.35,1.4);
+  // celular entra no "celular"; foto no "fotografe" (flash), recorte, e a lista de 3 páginas no "páginas"
+  const e=spr(lt-c('celular')+.5,10,.62);T(o.ph,`translate(${(1-e)*480}px,${(1-C(e))*80}px) rotate(${(1-C(e))*10}deg) scale(.8)`);
+  const tf=c('fotografe'),tp=c('paginas');O(o.fl,P(lt,tf-.02,.05)*(1-P(lt,tf+.05,.3)));
+  V(o.re,lt>=tf+.05);V(o.li,lt>=tp);o.li.style.clipPath=`inset(0 0 ${(1-E.o4(P(lt,tp,.35)))*100}% 0)`}
+
+// ===================== 09 fecho =====================
+const FE=(()=>{const sc=S['09_fecho'];
+  sc.innerHTML=`<div style="position:absolute;inset:0;background:var(--papel)"></div>`;
+  sc.insertAdjacentHTML('beforeend',`<div class="lg" style="position:absolute;left:190px;top:200px;width:700px;height:198px">${logoSVG('escuro')}</div>
+   <div class="ass" style="position:absolute;left:0;right:0;top:500px;text-align:center;font-family:var(--disp);font-size:80px;color:#173a28;letter-spacing:-.015em;line-height:1.15">
+    ${mk('Seu PDF <em class="u1">resolvido</em>,')}<br>${mk('sem sair da <em class="u2">Defensoria</em>.')}</div>
+   <svg style="position:absolute;left:0;top:0;width:1080px;height:1080px;overflow:visible"><path class="ln-u1" fill="none" stroke="#0BAE4C" stroke-width="8" stroke-linecap="round"/><path class="ln-u2" fill="none" stroke="#0BAE4C" stroke-width="8" stroke-linecap="round"/></svg>
+   <img class="marca" src="../../marca/dpe-rr/logo-dpe-rr.png" style="position:absolute;left:340px;top:870px;width:400px">`);
+  $(sc,'.lg svg').style.cssText='position:absolute;left:0;top:0;width:700px;height:198px;overflow:visible';
+  $$(sc,'.ass em').forEach(e=>{e.style.color='#3A8057';e.style.fontStyle='italic'});return {sc}})();
+function fecho(lt){const c=w=>q('09_fecho',w)-B['09_fecho'],sc=FE.sc;
+  sc.style.clipPath=`circle(${E.expo(P(lt,-.45,.7))*1600}px at 540px 300px)`;
+  logoUpd(sc,-.3,lt,1.2);
+  const m=$$(sc,'.ass .mk');rev(m[0],P(lt,c('seu')-.15,.6));rev(m[1],P(lt,c('sem')-.15,.6));
+  [['u1','resolvido'],['u2','defensoria']].forEach(([u,w])=>{const e=$(sc,'.'+u).getBoundingClientRect(),pa=$(sc,'.ln-'+u),y=e.bottom-4,x0=e.left+4,x1=e.right-4;
+    pa.setAttribute('d',`M${x0} ${y} Q ${(x0+x1)/2} ${y+12} ${x1} ${y-2}`);const len=x1-x0+10;pa.style.strokeDasharray=len;pa.style.strokeDashoffset=len*(1-E.ioe(P(lt,c(w)+.1,.5)));O(pa,lt>c(w)+.1?1:0)});
+  const mf=spr(lt-(c('defensoria')+.5),10,.65);T($(sc,'.marca'),`translateY(${(1-mf)*60}px)`);$(sc,'.marca').style.clipPath=`inset(0 0 ${(1-E.o3(C(mf)))*100}% 0)`}
+
+const F={'01_abertura':abertura,'02_seguro':seguro,'03_acesso':acesso,'04_ferramentas':ferramentas,'05_juntar':juntar,'06_anonimizar':anonimizar,'07_word':word,'08_celular':celularCena,'09_fecho':fecho};
+montar(S,F,ORD,{'09_fecho':.5},{});
+</script>
+</body>
+</html>

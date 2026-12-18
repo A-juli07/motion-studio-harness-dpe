@@ -1,0 +1,41 @@
+{
+  "instituicao": "Defensoria Pública do Estado de Roraima (DPE-RR)",
+  "logo": "marca/dpe-rr/logo-dpe-rr.png",
+  "brasao": "marca/dpe-rr/brasao-rr.png",
+  "voz": {
+    "servico": "ElevenLabs",
+    "nome": "Isabela - Commercial & Corporate",
+    "voice_id": "Pxxu743NJcLUqO1QxfD6",
+    "modelo": "eleven_v4",
+    "perfil": "feminina, português do Brasil, institucional"
+  },
+  "fontes": {
+    "display": "Georgia (fonte do Windows; precisa estar instalada para o render sair igual)",
+    "ui": "Segoe UI (idem)"
+  },
+  "som": {
+    "lufs": -14,
+    "pico_dbtp": -1.5,
+    "bpm_padrao": 100
+  },
+  "formato_padrao": {
+    "largura": 1080,
+    "altura": 1080,
+    "fps": 30
+  },
+  "cores": {
+    "_aviso": "a DPE-RR ainda não passou cores institucionais próprias; os vídeos até agora usaram as do sistema mostrado (ver marca/solar)."
+  },
+  "fundo_degrade": {
+    "de": "#0b784e",
+    "para": "#0b4d35",
+    "css": "linear-gradient(135deg,#0b784e 0%,#0b4d35 100%)",
+    "_fonte": "pedido da Ana Julia em 11/12/2026, igual ao DPE Play"
+  },
+  "selo_marca_dagua": {
+    "arquivo": "marca/dpe-rr/selo-dpe-marca-dagua.png",
+    "uso": "mix-blend-mode:soft-light; opacity .26 a .4, grande e cortado na borda, em cenas sem foto",
+    "_fonte": "selo extraído do PDF Efetivos.pdf (598 px), em tons de cinza e ampliado"
+  },
+  "logo_contraste": "marca/atlas/logo-dpe-contraste.png (logo da DPE para fundo escuro)"
+}

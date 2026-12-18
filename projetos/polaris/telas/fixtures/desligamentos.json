@@ -1,0 +1,111 @@
+{
+ "GET /rh/desligamentos": {
+  "count": 6,
+  "limit": 10,
+  "offset": 0,
+  "result": [
+   {
+    "id": "dededede-0000-4000-8000-000000000001",
+    "anulado": false,
+    "data": "2026-11-24",
+    "tipo": "EXONERACAO",
+    "pessoa": {
+     "id": "ddddddd2-0000-4000-8000-000000000001",
+     "nome": "Lucas Andrade Peixoto",
+     "tipo": "SERVIDOR"
+    },
+    "publicacao": {
+     "id": "99999991-0000-4000-8000-000000000001",
+     "numero": "688",
+     "ano": 2026,
+     "tipo": "PORTARIA"
+    }
+   },
+   {
+    "id": "dededede-0000-4000-8000-000000000002",
+    "anulado": false,
+    "data": "2026-11-18",
+    "tipo": "DESLIGAMENTO_DE_ESTAGIARIO",
+    "pessoa": {
+     "id": "ddddddd2-0000-4000-8000-000000000002",
+     "nome": "Mariana Teles Fontes",
+     "tipo": "ESTAGIARIO"
+    },
+    "publicacao": {
+     "id": "99999991-0000-4000-8000-000000000002",
+     "numero": "671",
+     "ano": 2026,
+     "tipo": "PORTARIA"
+    }
+   },
+   {
+    "id": "dededede-0000-4000-8000-000000000003",
+    "anulado": false,
+    "data": "2026-11-03",
+    "tipo": "APOSENTADORIA",
+    "pessoa": {
+     "id": "ddddddd2-0000-4000-8000-000000000003",
+     "nome": "Otávio Reis Damasceno",
+     "tipo": "SERVIDOR"
+    },
+    "publicacao": {
+     "id": "99999991-0000-4000-8000-000000000003",
+     "numero": "640",
+     "ano": 2026,
+     "tipo": "PORTARIA"
+    }
+   },
+   {
+    "id": "dededede-0000-4000-8000-000000000004",
+    "anulado": false,
+    "data": "2026-10-27",
+    "tipo": "FIM_DE_REQUISICAO",
+    "pessoa": {
+     "id": "ddddddd2-0000-4000-8000-000000000004",
+     "nome": "Patrícia Gomes Aranha",
+     "tipo": "SERVIDOR"
+    },
+    "publicacao": {
+     "id": "99999991-0000-4000-8000-000000000004",
+     "numero": "622",
+     "ano": 2026,
+     "tipo": "PORTARIA"
+    }
+   },
+   {
+    "id": "dededede-0000-4000-8000-000000000005",
+    "anulado": false,
+    "data": "2026-10-15",
+    "tipo": "POSSE_EM_CARGO_INACUMULAVEL",
+    "pessoa": {
+     "id": "ddddddd2-0000-4000-8000-000000000005",
+     "nome": "Renato Brito Salgado",
+     "tipo": "SERVIDOR"
+    },
+    "publicacao": {
+     "id": "99999991-0000-4000-8000-000000000005",
+     "numero": "603",
+     "ano": 2026,
+     "tipo": "PORTARIA"
+    }
+   },
+   {
+    "id": "dededede-0000-4000-8000-000000000006",
+    "anulado": false,
+    "data": "2026-09-30",
+    "tipo": "DESLIGAMENTO_DE_ESTAGIARIO",
+    "pessoa": {
+     "id": "ddddddd2-0000-4000-8000-000000000006",
+     "nome": "Sofia Lemos Quintela",
+     "tipo": "ESTAGIARIO"
+    },
+    "publicacao": {
+     "id": "99999991-0000-4000-8000-000000000006",
+     "numero": "577",
+     "ano": 2026,
+     "tipo": "PORTARIA"
+    }
+   }
+  ]
+ }
+}

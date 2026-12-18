@@ -1,0 +1,71 @@
+{
+ "/atendimento/recepcao/marcados/261124000123/json/get/liberacao/": {
+  "atendimento": {
+   "id": 5001,
+   "numero": "261124000123",
+   "defensoria": "1ª Defensoria Pública Cível",
+   "agenda": 1
+  },
+  "defensor": {
+   "nome": "Helena Maria Prado",
+   "foto": "/static/img/default_person.jpg"
+  },
+  "pessoas": [],
+  "liberar_atendimento_pj_sem_pf": true,
+  "requerente_responsavel": {
+   "idoso": false,
+   "pne": false,
+   "foto": "/static/img/default_person.jpg",
+   "nome": "MARIANA COSTA RIBEIRO",
+   "eh_pessoa_fisica": true,
+   "cpf": "12345678909",
+   "data_nascimento": "1988-03-14",
+   "filiacao": [
+    {
+     "nome": "ROSÂNGELA COSTA RIBEIRO"
+    }
+   ]
+  }
+ },
+ "/atendimento/261124000123/json/get/pessoas/0/": {
+  "requerentes": [
+   {
+    "pessoa_id": 101,
+    "nome": "MARIANA COSTA RIBEIRO",
+    "nome_tratado": "Mariana Costa Ribeiro",
+    "cpf": "12345678909",
+    "data_nascimento": "1988-03-14",
+    "eh_pessoa_fisica": true,
+    "responsavel": true,
+    "interessado": true
+   }
+  ]
+ },
+ "/atendimento/261124000123/json/get/pessoas/1/": {
+  "requeridos": []
+ },
+ "/defensor/3/supervisores/atuacoes/": [],
+ "/nucleo/defensoria/listar/": [],
+ "POST /atendimento/recepcao/buscar_pessoa/": {
+  "sucesso": true,
+  "request": 1,
+  "pessoas": [
+   {
+    "pessoa_id": 201,
+    "id": 201,
+    "nome": "MARIA APARECIDA DA SILVA",
+    "nome_tratado": "MARIA APARECIDA DA SILVA",
+    "cpf": "11122233396",
+    "data_nascimento": "1979-05-21",
+    "eh_pessoa_fisica": true,
+    "possui_nome_social": false,
+    "possui_nome_fantasia": false,
+    "filiacao": [
+     {
+      "nome": "JOSEFA MARIA DA SILVA"
+     }
+    ]
+   }
+  ]
+ }
+}

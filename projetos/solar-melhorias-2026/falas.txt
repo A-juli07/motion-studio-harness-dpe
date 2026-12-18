@@ -1,0 +1,11 @@
+01_abertura | Solar: o que mudou em 2026. Melhorias pensadas para o seu dia a dia no atendimento.
+02_agenda | Agora o calendário de agendamentos mostra o mês inteiro de uma vez: os totais no topo, a cor de cada dia, as pautas livres e quantos atendimentos já foram feitos.
+03_busca | Na recepção, a pesquisa avançada encontra a pessoa certa mesmo sem o CPF: busque pelo nome da mãe, data de nascimento, RG, telefone ou endereço.
+04_copiar | No atendimento, um clique copia o nome, o CPF ou o telefone do assistido. Sem selecionar texto, sem erro de digitação.
+05_whatsapp | Também ficou mais fácil lembrar o assistido: copie a mensagem do lembrete de WhatsApp no menu do atendimento e cole direto na conversa.
+06_documentos | Os documentos agora abrem direto no navegador: carta convite com o número do atendimento, comprovante de agendamento e declarações, prontos para baixar em PDF.
+07_historico | E o novo histórico de atendimento reúne tudo numa folha só: o resumo, as ocorrências em ordem e o que foi registrado em cada uma.
+08_suporte | Precisa de suporte? Agora o pedido vem com perguntas para responder, e a equipe recebe tudo o que precisa logo na primeira mensagem.
+09_celular | No celular, o Solar ganhou telas próprias: atendimento, agenda e recepção cabem na palma da mão. E dá para instalar como aplicativo, direto na tela inicial.
+10_tocantins | E o Solar de Roraima já está em dia com a versão mais recente do Solar do Tocantins: mais de quatrocentas melhorias, já em homologação.
+11_fecho | Solar. Do cadastro à petição.

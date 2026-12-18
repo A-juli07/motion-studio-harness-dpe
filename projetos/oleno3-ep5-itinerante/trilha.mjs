@@ -1,0 +1,37 @@
+// Trilha + efeitos do episódio 5 (Itinerante e projetos sociais). node projetos/oleno3-ep5-itinerante/trilha.mjs
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { tocar } from '../oleno3-serie/trilha_base.mjs';
+tocar(path.dirname(fileURLToPath(import.meta.url)), { seed: 2305, mioloDe: '02_itinerante_cresce', mioloAte: '14_escola_kits',
+  hits: ({ q, m }) => { const { bell, tick, whoosh, impact, sweep } = m;
+    [0, 1, 2, 3].forEach(i => tick(q('01_abertura', 'anos') - .1 + i * .14, 2200 + i * 200, .08)); bell(q('01_abertura', 'pessoas') - .2, 81, .07, 1.8);
+    sweep(q('02_itinerante_cresce', 'seis') - .15, q('02_itinerante_cresce', 'um') + .3, 300, 1800, .05); bell(q('02_itinerante_cresce', 'um') + .3, 76, .06, 1.4);
+    sweep(q('02_itinerante_cresce', 'quinze') - .15, q('02_itinerante_cresce', 'sessenta') + .5, 300, 3000, .06); bell(q('02_itinerante_cresce', 'sessenta') + .5, 83, .08, 1.8);
+    sweep(q('02_itinerante_cresce', 'cento') - .15, q('02_itinerante_cresce', 'oito') + .4, 500, 3400, .05); impact(q('02_itinerante_cresce', 'oito') + .4, .28);
+    sweep(q('02b_itinerante_efetivos', 'quatro') - .15, q('02b_itinerante_efetivos', 'para') - .05, 300, 1800, .05); sweep(q('02b_itinerante_efetivos', 'quatorze') - .15, q('02b_itinerante_efetivos', 'um') + .3, 300, 3000, .06); impact(q('02b_itinerante_efetivos', 'triplo') - .6, .26);
+    sweep(q('03_itinerante_total', 'quarenta') - .15, q('03_itinerante_total', 'dois') + .35, 300, 3200, .06); impact(q('03_itinerante_total', 'dois') + .35, .26);
+    sweep(q('03_itinerante_total', 'quarenta', 1) - .2, q('03_itinerante_total', 'dezoito') + .45, 300, 2600, .05); bell(q('03_itinerante_total', 'dezoito') + .45, 81, .07, 1.6);
+    whoosh(q('04_carreta', 'julho') - .5, 1.6, .16); bell(q('04_carreta', 'carreta') - .3, 78, .07, 1.6); bell(q('04_carreta', 'arraial') - .2, 85, .07, 1.6);
+    bell(q('05_direito_existir', 'direito') - .3, 81, .07, 1.6); whoosh(q('05_direito_existir', 'documentos') - .3, .7, .14);
+    ['registro', 'certidoes', 'identidade', 'cpf'].forEach((w, i) => tick(q('05_direito_existir', w) - .2, 2200 + i * 200, .1));
+    bell(q('05_direito_existir', 'tres') - .15, 86, .07, 1.6); tick(q('05_direito_existir', 'boa') - .15, 2600, .07); tick(q('05_direito_existir', 'rorainopolis') - .15, 2800, .07); tick(q('05_direito_existir', 'rorainopolis') + .35, 3000, .07);
+    bell(q('05b_existir_servicos', 'sub') - .2, 79, .07, 1.6); ['corrige', 'altera', 'emite'].forEach((w, i) => tick(q('05b_existir_servicos', w) - .25, 2200 + i * 200, .1));
+    bell(q('06_previdenciario', 'mutirao') - .3, 78, .07, 1.6);
+    ['aposentadorias', 'bpc', 'outros'].forEach((w, i) => tick(q('06_previdenciario', w) - .15, 2300 + i * 200, .09));
+    ['sao', 'caroebe', 'pacaraima'].forEach((w, i) => bell(q('06_previdenciario', w) - .2, [76, 79, 83][i], .06, 1.2));
+    bell(q('06b_previdenciario_servicos', 'resolve') - .3, 81, .07, 1.6); ['salario', 'pensao', 'beneficio', 'extratos', 'desbloqueio'].forEach((w, i) => tick(q('06b_previdenciario_servicos', w) - .3, 2100 + i * 160, .09));
+    [['tribunal'], ['justica', 1], ['policia'], ['receita'], ['inss'], ['funai'], ['sebrae'], ['tribunal', 1], ['cras'], ['correios']].forEach(([w, n], i) => tick(q('07_parcerias', w, n || 0) - .25, 2000 + i * 110, .1));
+    bell(q('08_casados', 'enfim') - .2, 78, .07, 1.6); bell(q('08_casados', 'casados') - .2, 83, .07, 1.8);
+    sweep(q('08_casados', 'mais') - .15, q('08_casados', 'oitocentos') + .6, 300, 3400, .06); impact(q('08_casados', 'oitocentos') + .6, .3);
+    ['formaliza', 'da', 'protege'].forEach((w, i) => bell(q('08b_casados_direitos', w) - .2, [76, 79, 83][i], .06, 1.4));
+    sweep(q('09_casados_2023', 'quinhentos') - .15, q('09_casados_2023', 'dois', 1) + .45, 400, 2800, .05); bell(q('09_casados_2023', 'dois', 1) + .45, 81, .07, 1.6);
+    ['rorainopolis', 'boa', 'sao', 'sem'].forEach((w, i) => tick(q('09_casados_2023', w) - .2, 2200 + i * 200, .09)); whoosh(q('09_casados_2023', 'sem') - .3, .7, .12);
+    sweep(q('10_casados_2024', 'trezentos') - .15, q('10_casados_2024', 'nove') + .45, 400, 2800, .05); bell(q('10_casados_2024', 'nove') + .45, 79, .07, 1.6);
+    ['boa', 'caracarai', 'toda', 'direito'].forEach((w, i) => tick(q('10_casados_2024', w) - .2, 2200 + i * 200, .09)); whoosh(q('10_casados_2024', 'toda') - .3, .7, .12); whoosh(q('10_casados_2024', 'direito') - .3, .7, .12);
+    sweep(q('11_casados_2025', 'quinhentos') - .15, q('11_casados_2025', 'trinta') + .45, 400, 2800, .05); bell(q('11_casados_2025', 'trinta') + .45, 83, .07, 1.6);
+    for (let i = 0; i < 7; i++) tick(q('11_casados_2025', 'sete') - .15 + i * .16, 2000 + i * 160, .07); whoosh(q('11_casados_2025', 'boa') - .3, .7, .12);
+    sweep(q('12_casados_2026', 'quatrocentos') - .15, q('12_casados_2026', 'quatrocentos') + 1.0, 400, 2800, .05); bell(q('12_casados_2026', 'quatrocentos') + 1.0, 84, .07, 1.6);
+    ['quarta', 'terceira', 'dezessete'].forEach((w, i) => tick(q('12_casados_2026', w) - .2, 2300 + i * 200, .09)); bell(q('12_casados_2026', 'prisional') + .55, 86, .08, 2);
+    ['capital', 'migrantes', 'sistema', 'populacao'].forEach((w, i) => bell(q('13_casados_edicoes', w) - .3, [74, 78, 81, 86][i], .07, 1.3)); impact(q('13_casados_edicoes', 'lgbtqia') + .9, .22);
+    sweep(q('14_escola_kits', 'mil') - .15, q('14_escola_kits', 'setenta') + .5, 400, 3000, .05); bell(q('14_escola_kits', 'setenta') + .5, 83, .08, 1.8);
+    [0, 1, 2, 3].forEach(i => tick(q('14_escola_kits', 'quatro') - .2 + i * .16, 2200 + i * 200, .08)); } });

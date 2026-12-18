@@ -1,0 +1,16 @@
+# Uma fala por linha, na ordem: <arquivo> | <texto>. É daqui que sai cada wav de audio/linhas/.
+01_abertura | Chegou o novo Voto Eletrônico: as eleições da Defensoria, do cadastro ao boletim.
+02_acesso | Para entrar, use o seu usuário e a senha da rede da Defensoria.
+03_painel | Se você organiza eleições, agora vê todas num painel só, com o que pede atenção primeiro.
+04_criar | Na secretaria, você cria a eleição, define o período e a forma de apuração, e indica quem é da comissão.
+05_cadastro | Depois, você cadastra as vagas, os candidatos e os eleitores, um a um ou importando a lista de uma vez.
+06_zeresima | O painel mostra o que falta antes da zerésima, que confirma a urna vazia. A comissão assina reunida, ou cada membro pelo seu link, de onde estiver.
+07_tokens | Depois, você gera os tokens: cada eleitor recebe o link de votação por e-mail e um aviso no WhatsApp, e você acompanha o envio na tela.
+08_aovivo | Com a votação aberta, você acompanha o comparecimento ao vivo, e o telão público projeta os números sem mostrar nenhum eleitor.
+09_apuracao | No fim, a comissão assina a apuração e o boletim de urna sai pronto, com os relatórios e o documento em PDF.
+10_eleitor | E se você é eleitor, vota pelo celular. Abra o e-mail da Comissão Eleitoral e toque no link de votação.
+11_identidade | Confirme sua identidade com o seu usuário, que é o CPF, e a senha da rede.
+12_cedula | Em cada vaga, toque em Votar no seu candidato ou vote em branco. Quem você já escolheu não aparece de novo.
+13_revisar | Revise o seu voto e confirme. Depois disso, ele não pode ser alterado.
+14_comprovante | Pronto: baixe ou imprima o comprovante. Ele mostra que você votou, mas não em quem, e o código pode ser conferido no sistema.
+15_fecho | Voto Eletrônico. Cada eleição, do cadastro ao boletim.

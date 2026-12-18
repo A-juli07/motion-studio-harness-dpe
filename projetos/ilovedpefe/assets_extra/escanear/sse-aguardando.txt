@@ -1,0 +1,5 @@
+retry: 3600000
+
+event: estado
+data: {"confirmado":false,"concluido":false,"pendentes":[]}
+

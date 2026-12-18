@@ -1,0 +1,114 @@
+{
+ "/suporte/get_modulos": {
+  "modulos": [
+   {
+    "id": 1,
+    "nome": "Atendimento"
+   },
+   {
+    "id": 2,
+    "nome": "Agendamento"
+   },
+   {
+    "id": 3,
+    "nome": "Acesso e senha"
+   },
+   {
+    "id": 4,
+    "nome": "Peticionamento"
+   }
+  ]
+ },
+ "/suporte/get_suportes_enviados": {
+  "suportes_enviados": [
+   {
+    "id": 31,
+    "numero": "SUP-2026-0031",
+    "titulo": "Agenda sem horários",
+    "estado": 2,
+    "categoria__nome": "Agendamento",
+    "solicitado_em": "2026-11-18T10:15:00.000Z",
+    "descricao": ""
+   }
+  ]
+ },
+ "/suporte/get_suportes/1/": {
+  "templates": [
+   {
+    "id": 11,
+    "titulo": "Transferir atendimento para outra defensoria",
+    "requisito": "",
+    "perguntas": [
+     {
+      "id": 1,
+      "texto": "Número do atendimento",
+      "ajuda": "Como aparece no topo da página do atendimento.",
+      "tipo": 0,
+      "alternativas": [],
+      "obrigatoria": true
+     },
+     {
+      "id": 2,
+      "texto": "Defensoria de destino",
+      "ajuda": "",
+      "tipo": 7,
+      "alternativas": [],
+      "obrigatoria": true
+     },
+     {
+      "id": 3,
+      "texto": "Motivo",
+      "ajuda": "",
+      "tipo": 4,
+      "alternativas": [
+       "Erro no agendamento",
+       "Mudança de área",
+       "Outro"
+      ],
+      "obrigatoria": true
+     },
+     {
+      "id": 4,
+      "texto": "Observações",
+      "ajuda": "",
+      "tipo": 1,
+      "alternativas": [],
+      "obrigatoria": false
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "titulo": "Excluir anotação duplicada",
+    "requisito": "Informe o número do atendimento.",
+    "perguntas": []
+   }
+  ]
+ },
+ "/suporte/get_defensorias_defensores": {
+  "defensorias": [
+   {
+    "id": 10,
+    "nome": "1ª Defensoria Pública Cível"
+   },
+   {
+    "id": 11,
+    "nome": "2ª Defensoria Pública Cível"
+   },
+   {
+    "id": 12,
+    "nome": "1ª Defensoria Pública de Família"
+   }
+  ],
+  "defensores": [
+   {
+    "id": 3,
+    "nome": "Helena Maria Prado"
+   },
+   {
+    "id": 4,
+    "nome": "Rafael Nogueira Lima"
+   }
+  ]
+ }
+}

@@ -1,0 +1,4 @@
+- [Série Oleno: som](serie-oleno-sem-sininho.md) — idas e vindas; último pedido (15/12): sem sininho e música mais animada, em arquivo à parte; não trocar som por interpretação
+- [Série Oleno: filme contínuo](serie-oleno-filme-continuo.md) — filme inteiro sem logo/vinheta entre episódios, via filme.mjs
+- [Recursos da série Oleno nesta máquina](recursos-serie-oleno-nesta-maquina.md) — onde estão a chave do ElevenLabs, as fotos e o harness
+- [Não sobrescrever vídeo entregue](nao-sobrescrever-video-entregue.md) — mudança de conteúdo vira vídeo novo com outro nome (série Oleno: projetos/oleno2-*)

@@ -1,0 +1,43 @@
+{
+  "sistema": "Polaris: sistema de gestão de pessoas (RH) da DPE-RR; também tem os módulos Patrimônio e Administração",
+  "codigo": "polaris-frontend (Next.js App Router) em ~/polaris-frontend; backend FastAPI em gitlab.rr.def.br:defensoria/polaris/backend (não usado: o contrato da API está no frontend, src/lib/api/polaris-schema.d.ts)",
+  "telas": "frontend real rodando (next dev) com a API respondida por projetos/polaris/telas/api.mjs + fixtures fictícias; ver projetos/polaris/telas/subir.sh",
+  "logos": {
+    "_nota": "Logo própria chegou em 18/12/2026 (identidade_visual.jpg, painel 1600×900): versões horizontal e símbolo, com degradê. Pedir o SVG; enquanto isso, só recortar do painel para referência. A barra lateral do código ainda usa o brasão da DPE-RR.",
+    "painel": "marca/polaris/identidade_visual.jpg"
+  },
+  "cores": {
+    "_fonte": "src/theme/tokens.ts (commit 15c65a2). Não foram passadas pela pessoa: confirmar.",
+    "brand_500_primario": "#2da160",
+    "brand_700_texto_e_links": "#108548",
+    "brand_50": "#ebfaf1",
+    "brand_300": "#63cd92",
+    "barra_lateral": "#24663b",
+    "barra_lateral_dropdown": "#0f3a25",
+    "texto": "#16201b",
+    "texto_suave": "#667068",
+    "linha": "#e3e8e4",
+    "fundo": "#f4f7f4",
+    "superficie": "#ffffff"
+  },
+  "fontes": {
+    "ui": "Public Sans (next/font)",
+    "titulos": "Source Serif 4 (next/font; fallback Georgia)",
+    "mono": "JetBrains Mono"
+  },
+  "falas_fixas": {
+    "abertura": "Polaris. O novo sistema de gestão de pessoas da Defensoria Pública.",
+    "fecho": "Polaris. Cada servidor e cada ato, num só lugar.",
+    "_status": "propostas em 30/11/2026, aguardando a pessoa"
+  },
+  "identidade_visual": {
+    "_fonte": "painel de identidade enviado no chat em 18/12/2026",
+    "assinatura": "Gestão integrada de pessoas e patrimônio",
+    "verde_petroleo": "#0B3D3A",
+    "verde_esmeralda": "#0F8A5F",
+    "grafite": "#2E3133",
+    "branco": "#FFFFFF",
+    "dourado_acento": "#D4AF37",
+    "_nota": "A paleta da marca é diferente dos tokens do código (cores). Na cena do filme: logo e cartela com a identidade; a tela do sistema com as cores do código, como ele é de verdade."
+  }
+}

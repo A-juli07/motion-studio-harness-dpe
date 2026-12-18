@@ -1,0 +1,22 @@
+:root{--fundo:#0b4d35;--fundo2:#0b784e;--grad:linear-gradient(135deg,#0b784e 0%,#0b4d35 100%);--papel:#F2EFE6;--tinta:#10261C;--acento:#BFF2D3;--acentoEsc:#2E7D57;--ouro:#F6C445;--sol:#BFF2D3;
+  --disp:Georgia,Gelasio,"Times New Roman",serif;--ui:"Segoe UI","Open Sans",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--fundo)}
+body{font-family:var(--ui);color:var(--papel);-webkit-font-smoothing:antialiased}
+#stage{position:absolute;inset:0;overflow:hidden}
+.scene{position:absolute;inset:0;overflow:hidden;display:none;background:var(--grad)}
+.selo{position:absolute;mix-blend-mode:soft-light;opacity:.4;pointer-events:none}
+.abs{position:absolute}
+.foto{position:absolute;background-size:cover;background-position:center;transform-origin:50% 40%}
+.k{font-family:var(--ui);font-weight:700;font-size:26px;letter-spacing:.22em;text-transform:uppercase;color:var(--acento)}
+.t{font-family:var(--disp);line-height:1.04;letter-spacing:-.015em}
+.t em{font-style:italic;color:var(--acento)}
+.d{font-size:33px;line-height:1.4;color:rgba(242,239,230,.92)}
+.papel{background:var(--papel);color:var(--tinta);border-radius:6px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.pill{display:inline-block;padding:12px 26px;border-radius:999px;background:var(--ouro);color:var(--fundo);font-weight:700;font-size:28px;letter-spacing:.02em;transform-origin:0 50%}
+.chip{display:inline-block;padding:12px 22px;border-radius:999px;border:2px solid rgba(191,242,211,.6);color:var(--papel);font-size:29px;margin:0 12px 14px 0;transform-origin:0 50%}
+.cap{font-size:26px;color:rgba(242,239,230,.8);letter-spacing:.01em}
+.num{font-family:var(--disp);font-variant-numeric:lining-nums tabular-nums}
+.tile{border-radius:14px;background:rgba(6,40,28,.42);border:2px solid rgba(246,196,69,.55);color:var(--papel);padding:36px 30px;transform-origin:50% 100%}
+.fade-l{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)}
+#regua{position:absolute;left:0;top:0;width:1920px;height:1080px;z-index:50;pointer-events:none}

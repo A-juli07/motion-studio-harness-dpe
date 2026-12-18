@@ -1,0 +1,26 @@
+{
+  "sistema": "DPE Play: site com os jogos educativos da DPE-RR (Em Busca dos Direitos no totem; Balcão da Defensoria e Termo da Defensoria no navegador)",
+  "codigo": "git@gitlab.rr.def.br:defensoria/quizdpe.git (SSH na porta 2211; clone local em ~/quizdpe). Django 5.2, sem frontend separado",
+  "no_ar": "branch main (9eb638d, 30/11/2026, igual à uat a1f8246 e à dev ad71642)",
+  "telas": "Django real rodando local (uv + sqlite com o conteúdo inicial do próprio repositório); ver projetos/dpe-play/telas/subir.sh",
+  "logos": {
+    "dpe_play": "marca/dpe-play/logo-dpe-play.png (static/img/logo-dpe-play.png, 488x377, com a Nicole e o controle)",
+    "em_busca_dos_direitos": "marca/dpe-play/logo-em-busca-dos-direitos.svg (lupa com a balança) e logo-em-busca-dos-direitos-nome.svg (com o nome)"
+  },
+  "cores": {
+    "_fonte": "static/css/tokens.css e static/css/pages/portal/portal.css (commit 9eb638d). Não foram passadas pela pessoa: confirmar.",
+    "verde_dpe": "#3A8057",
+    "verde_escuro": "#204931",
+    "verde_vivo": "#5EC465",
+    "verde_portal": "#0A6C45",
+    "verde_portal_escuro": "#0C2F20",
+    "amarelo": "#FFCC00",
+    "fundo": "#F2F6F3"
+  },
+  "fontes": {
+    "display": "Blinker (static/fonts, do site institucional): títulos do portal, do totem e do Termo",
+    "ui": "Inter e Fraunces (Google Fonts) no Balcão e no Termo"
+  },
+  "pronuncia": "DPE Play: 'dê-pê-é plêi' (confirmar com a pessoa)",
+  "falas_fixas": { "_status": "sem falas fixas aprovadas ainda; as do roteiro de 30/11/2026 são propostas" }
+}

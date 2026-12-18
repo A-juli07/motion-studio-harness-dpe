@@ -1,0 +1,4 @@
+# Uma fala por linha, na ordem: <arquivo> | <texto>. É daqui que sai cada wav de audio/linhas/.
+01_abertura | Nova semana. Solar de cara nova.
+02_cena | Texto da segunda fala.
+03_fim | Solar. Do cadastro à petição.

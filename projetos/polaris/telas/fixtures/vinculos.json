@@ -1,0 +1,403 @@
+{
+ "GET /rh/vinculos": {
+  "count": 484,
+  "limit": 10,
+  "offset": 0,
+  "result": [
+   {
+    "id": "ccccccc1-0000-4000-8000-000000000001",
+    "ativo": true,
+    "tipo": "EFETIVO",
+    "pessoa": {
+     "id": "ddddddd1-0000-4000-8000-000000000001",
+     "nome": "Ana Lacerda",
+     "cpf": "111.222.333-01"
+    },
+    "vinculo_vigente": {
+     "cargo": {
+      "id": "bbbbbbb1-0000-4000-8000-000000000002",
+      "nome": "Analista Jurídico"
+     },
+     "lotacao": {
+      "id": "aaaaaaa1-0000-4000-8000-000000000002",
+      "sigla": "DGP"
+     },
+     "provimento_id": "eeeeeee1-0000-4000-8000-000000000001",
+     "vinculo_lotacao_id": "fffffff1-0000-4000-8000-000000000001"
+    }
+   },
+   {
+    "id": "ccccccc1-0000-4000-8000-000000000002",
+    "ativo": true,
+    "tipo": "MEMBRO",
+    "pessoa": {
+     "id": "ddddddd1-0000-4000-8000-000000000002",
+     "nome": "Bruno Henrique Tavares",
+     "cpf": "111.222.333-02"
+    },
+    "vinculo_vigente": {
+     "cargo": {
+      "id": "bbbbbbb1-0000-4000-8000-000000000001",
+      "nome": "Defensor Público"
+     },
+     "lotacao": {
+      "id": "aaaaaaa1-0000-4000-8000-000000000003",
+      "sigla": "NDC"
+     },
+     "provimento_id": "eeeeeee1-0000-4000-8000-000000000002",
+     "vinculo_lotacao_id": "fffffff1-0000-4000-8000-000000000002"
+    }
+   },
+   {
+    "id": "ccccccc1-0000-4000-8000-000000000003",
+    "ativo": true,
+    "tipo": "COMISSIONADO",
+    "pessoa": {
+     "id": "ddddddd1-0000-4000-8000-000000000003",
+     "nome": "Camila Rocha Valente",
+     "cpf": "111.222.333-03"
+    },
+    "vinculo_vigente": {
+     "cargo": {
+      "id": "bbbbbbb1-0000-4000-8000-000000000005",
+      "nome": "Assessor Técnico"
+     },
+     "lotacao": {
+      "id": "aaaaaaa1-0000-4000-8000-000000000001",
+      "sigla": "DPG"
+     },
+     "provimento_id": "eeeeeee1-0000-4000-8000-000000000003",
+     "vinculo_lotacao_id": "fffffff1-0000-4000-8000-000000000003"
+    }
+   },
+   {
+    "id": "ccccccc1-0000-4000-8000-000000000004",
+    "ativo": true,
+    "tipo": "EFETIVO",
+    "pessoa": {
+     "id": "ddddddd1-0000-4000-8000-000000000004",
+     "nome": "Daniel Prado Siqueira",
+     "cpf": "111.222.333-04"
+    },
+    "vinculo_vigente": {
+     "cargo": {
+      "id": "bbbbbbb1-0000-4000-8000-000000000004",
+      "nome": "Analista de Tecnologia da Informação"
+     },
+     "lotacao": {
+      "id": "aaaaaaa1-0000-4000-8000-000000000005",
+      "sigla": "DTI"
+     },
+     "provimento_id": "eeeeeee1-0000-4000-8000-000000000004",
+     "vinculo_lotacao_id": "fffffff1-0000-4000-8000-000000000004"
+    }
+   },
+   {
+    "id": "ccccccc1-0000-4000-8000-000000000005",
+    "ativo": true,
+    "tipo": "MEMBRO",
+    "pessoa": {
+     "id": "ddddddd1-0000-4000-8000-000000000005",
+     "nome": "Elisa Furtado Nogueira",
+     "cpf": "111.222.333-05"
+    },
+    "vinculo_vigente": {
+     "cargo": {
+      "id": "bbbbbbb1-0000-4000-8000-000000000001",
+      "nome": "Defensor Público"
+     },
+     "lotacao": {
+      "id": "aaaaaaa1-0000-4000-8000-000000000004",
+      "sigla": "NDF"
+     },
+     "provimento_id": "eeeeeee1-0000-4000-8000-000000000005",
+     "vinculo_lotacao_id": "fffffff1-0000-4000-8000-000000000005"
+    }
+   },
+   {
+    "id": "ccccccc1-0000-4000-8000-000000000006",
+    "ativo": true,
+    "tipo": "EFETIVO",
+    "pessoa": {
+     "id": "ddddddd1-0000-4000-8000-000000000006",
+     "nome": "Fábio Costa Albuquerque",
+     "cpf": "111.222.333-06"
+    },
+    "vinculo_vigente": {
+     "cargo": {
+      "id": "bbbbbbb1-0000-4000-8000-000000000003",
+      "nome": "Técnico Administrativo"
+     },
+     "lotacao": {
+      "id": "aaaaaaa1-0000-4000-8000-000000000007",
+      "sigla": "DAF"
+     },
+     "provimento_id": "eeeeeee1-0000-4000-8000-000000000006",
+     "vinculo_lotacao_id": "fffffff1-0000-4000-8000-000000000006"
+    }
+   },
+   {
+    "id": "ccccccc1-0000-4000-8000-000000000007",
+    "ativo": true,
+    "tipo": "ESTAGIARIO",
+    "pessoa": {
+     "id": "ddddddd1-0000-4000-8000-000000000007",
+     "nome": "Gabriela Lins Barreto",
+     "cpf": "111.222.333-07"
+    },
+    "vinculo_vigente": {
+     "cargo": {
+      "id": "bbbbbbb1-0000-4000-8000-000000000007",
+      "nome": "Estagiário de Direito"
+     },
+     "lotacao": {
+      "id": "aaaaaaa1-0000-4000-8000-000000000006",
+      "sigla": "NCR"
+     },
+     "provimento_id": "eeeeeee1-0000-4000-8000-000000000007",
+     "vinculo_lotacao_id": "fffffff1-0000-4000-8000-000000000007"
+    }
+   },
+   {
+    "id": "ccccccc1-0000-4000-8000-000000000008",
+    "ativo": true,
+    "tipo": "REQUISITADO",
+    "pessoa": {
+     "id": "ddddddd1-0000-4000-8000-000000000008",
+     "nome": "Heitor Mendes Carvalho",
+     "cpf": "111.222.333-08"
+    },
+    "vinculo_vigente": {
+     "cargo": {
+      "id": "bbbbbbb1-0000-4000-8000-000000000008",
+      "nome": "Agente Administrativo (requisitado)"
+     },
+     "lotacao": {
+      "id": "aaaaaaa1-0000-4000-8000-000000000008",
+      "sigla": "NIN"
+     },
+     "provimento_id": "eeeeeee1-0000-4000-8000-000000000008",
+     "vinculo_lotacao_id": "fffffff1-0000-4000-8000-000000000008"
+    }
+   },
+   {
+    "id": "ccccccc1-0000-4000-8000-000000000009",
+    "ativo": true,
+    "tipo": "COMISSIONADO",
+    "pessoa": {
+     "id": "ddddddd1-0000-4000-8000-000000000009",
+     "nome": "Isadora Vieira Campos",
+     "cpf": "111.222.333-09"
+    },
+    "vinculo_vigente": {
+     "cargo": {
+      "id": "bbbbbbb1-0000-4000-8000-000000000006",
+      "nome": "Chefe de Divisão"
+     },
+     "lotacao": {
+      "id": "aaaaaaa1-0000-4000-8000-000000000002",
+      "sigla": "DGP"
+     },
+     "provimento_id": "eeeeeee1-0000-4000-8000-000000000009",
+     "vinculo_lotacao_id": "fffffff1-0000-4000-8000-000000000009"
+    }
+   },
+   {
+    "id": "ccccccc1-0000-4000-8000-000000000010",
+    "ativo": true,
+    "tipo": "EFETIVO",
+    "pessoa": {
+     "id": "ddddddd1-0000-4000-8000-000000000010",
+     "nome": "João Pedro Sampaio",
+     "cpf": "111.222.333-10"
+    },
+    "vinculo_vigente": {
+     "cargo": {
+      "id": "bbbbbbb1-0000-4000-8000-000000000002",
+      "nome": "Analista Jurídico"
+     },
+     "lotacao": {
+      "id": "aaaaaaa1-0000-4000-8000-000000000003",
+      "sigla": "NDC"
+     },
+     "provimento_id": "eeeeeee1-0000-4000-8000-000000000010",
+     "vinculo_lotacao_id": "fffffff1-0000-4000-8000-000000000010"
+    }
+   }
+  ]
+ },
+ "GET /rh/vinculos?limit=1": {
+  "count": 484,
+  "limit": 10,
+  "offset": 0,
+  "result": [
+   {
+    "id": "ccccccc1-0000-4000-8000-000000000001",
+    "ativo": true,
+    "tipo": "EFETIVO",
+    "pessoa": {
+     "id": "ddddddd1-0000-4000-8000-000000000001",
+     "nome": "Ana Lacerda",
+     "cpf": "111.222.333-01"
+    },
+    "vinculo_vigente": {
+     "cargo": {
+      "id": "bbbbbbb1-0000-4000-8000-000000000002",
+      "nome": "Analista Jurídico"
+     },
+     "lotacao": {
+      "id": "aaaaaaa1-0000-4000-8000-000000000002",
+      "sigla": "DGP"
+     },
+     "provimento_id": "eeeeeee1-0000-4000-8000-000000000001",
+     "vinculo_lotacao_id": "fffffff1-0000-4000-8000-000000000001"
+    }
+   }
+  ]
+ },
+ "GET /rh/vinculos?tipo=MEMBRO&limit=1": {
+  "count": 64,
+  "limit": 10,
+  "offset": 0,
+  "result": [
+   {
+    "id": "ccccccc1-0000-4000-8000-000000000002",
+    "ativo": true,
+    "tipo": "MEMBRO",
+    "pessoa": {
+     "id": "ddddddd1-0000-4000-8000-000000000002",
+     "nome": "Bruno Henrique Tavares",
+     "cpf": "111.222.333-02"
+    },
+    "vinculo_vigente": {
+     "cargo": {
+      "id": "bbbbbbb1-0000-4000-8000-000000000001",
+      "nome": "Defensor Público"
+     },
+     "lotacao": {
+      "id": "aaaaaaa1-0000-4000-8000-000000000003",
+      "sigla": "NDC"
+     },
+     "provimento_id": "eeeeeee1-0000-4000-8000-000000000002",
+     "vinculo_lotacao_id": "fffffff1-0000-4000-8000-000000000002"
+    }
+   }
+  ]
+ },
+ "GET /rh/vinculos?tipo=EFETIVO&limit=1": {
+  "count": 187,
+  "limit": 10,
+  "offset": 0,
+  "result": [
+   {
+    "id": "ccccccc1-0000-4000-8000-000000000001",
+    "ativo": true,
+    "tipo": "EFETIVO",
+    "pessoa": {
+     "id": "ddddddd1-0000-4000-8000-000000000001",
+     "nome": "Ana Lacerda",
+     "cpf": "111.222.333-01"
+    },
+    "vinculo_vigente": {
+     "cargo": {
+      "id": "bbbbbbb1-0000-4000-8000-000000000002",
+      "nome": "Analista Jurídico"
+     },
+     "lotacao": {
+      "id": "aaaaaaa1-0000-4000-8000-000000000002",
+      "sigla": "DGP"
+     },
+     "provimento_id": "eeeeeee1-0000-4000-8000-000000000001",
+     "vinculo_lotacao_id": "fffffff1-0000-4000-8000-000000000001"
+    }
+   }
+  ]
+ },
+ "GET /rh/vinculos?tipo=COMISSIONADO&limit=1": {
+  "count": 92,
+  "limit": 10,
+  "offset": 0,
+  "result": [
+   {
+    "id": "ccccccc1-0000-4000-8000-000000000003",
+    "ativo": true,
+    "tipo": "COMISSIONADO",
+    "pessoa": {
+     "id": "ddddddd1-0000-4000-8000-000000000003",
+     "nome": "Camila Rocha Valente",
+     "cpf": "111.222.333-03"
+    },
+    "vinculo_vigente": {
+     "cargo": {
+      "id": "bbbbbbb1-0000-4000-8000-000000000005",
+      "nome": "Assessor Técnico"
+     },
+     "lotacao": {
+      "id": "aaaaaaa1-0000-4000-8000-000000000001",
+      "sigla": "DPG"
+     },
+     "provimento_id": "eeeeeee1-0000-4000-8000-000000000003",
+     "vinculo_lotacao_id": "fffffff1-0000-4000-8000-000000000003"
+    }
+   }
+  ]
+ },
+ "GET /rh/vinculos?tipo=REQUISITADO&limit=1": {
+  "count": 23,
+  "limit": 10,
+  "offset": 0,
+  "result": [
+   {
+    "id": "ccccccc1-0000-4000-8000-000000000008",
+    "ativo": true,
+    "tipo": "REQUISITADO",
+    "pessoa": {
+     "id": "ddddddd1-0000-4000-8000-000000000008",
+     "nome": "Heitor Mendes Carvalho",
+     "cpf": "111.222.333-08"
+    },
+    "vinculo_vigente": {
+     "cargo": {
+      "id": "bbbbbbb1-0000-4000-8000-000000000008",
+      "nome": "Agente Administrativo (requisitado)"
+     },
+     "lotacao": {
+      "id": "aaaaaaa1-0000-4000-8000-000000000008",
+      "sigla": "NIN"
+     },
+     "provimento_id": "eeeeeee1-0000-4000-8000-000000000008",
+     "vinculo_lotacao_id": "fffffff1-0000-4000-8000-000000000008"
+    }
+   }
+  ]
+ },
+ "GET /rh/vinculos?tipo=ESTAGIARIO&limit=1": {
+  "count": 118,
+  "limit": 10,
+  "offset": 0,
+  "result": [
+   {
+    "id": "ccccccc1-0000-4000-8000-000000000007",
+    "ativo": true,
+    "tipo": "ESTAGIARIO",
+    "pessoa": {
+     "id": "ddddddd1-0000-4000-8000-000000000007",
+     "nome": "Gabriela Lins Barreto",
+     "cpf": "111.222.333-07"
+    },
+    "vinculo_vigente": {
+     "cargo": {
+      "id": "bbbbbbb1-0000-4000-8000-000000000007",
+      "nome": "Estagiário de Direito"
+     },
+     "lotacao": {
+      "id": "aaaaaaa1-0000-4000-8000-000000000006",
+      "sigla": "NCR"
+     },
+     "provimento_id": "eeeeeee1-0000-4000-8000-000000000007",
+     "vinculo_lotacao_id": "fffffff1-0000-4000-8000-000000000007"
+    }
+   }
+  ]
+ }
+}

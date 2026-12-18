@@ -1,0 +1,513 @@
+▲ Next.js 16.4.3 (Turbopack)
+- Local:         http://localhost:3010
+- Network:       http://10.255.255.254:3010
+✓ Ready in 330ms
+⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /home/anaju/motion-studio-harness/package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * /home/anaju/motion-studio-harness/projetos/atlas/src/frontend/package-lock.json
+
+✓ Running next.config.js took 21ms
+
+ GET /login 200 in 498ms (next.js: 173ms, application-code: 325ms)
+⚠ Your version of Next.js is affected by a known security vulnerability. This command is continuing after the upgrade reminder.
+Reference: https://registry.npmjs.org/-/npm/v1/security/advisories/bulk
+ GET /login 200 in 98ms (next.js: 1.1ms, application-code: 97ms)
+ GET /login 200 in 88ms (next.js: 0.9ms, application-code: 87ms)
+ GET /login 200 in 103ms (next.js: 1.5ms, application-code: 102ms)
+ GET /login 200 in 98ms (next.js: 1.6ms, application-code: 97ms)
+ GET /login 200 in 190ms (next.js: 7ms, application-code: 183ms)
+ GET / 200 in 614ms (next.js: 366ms, proxy.ts: 126ms, application-code: 123ms)
+[browser] Image with src "/icons/logo-dpe-contraste.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+ GET /compliance-pntp 200 in 342ms (next.js: 95ms, proxy.ts: 8ms, application-code: 239ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'toLocaleString')
+    at Indicador (app/patrimonio/page.tsx:20:119)
+  18 | ...urn <Link href={href} className="block rounded-xl border border-neutro-borda bg-white p-5 transition hover:border-institucional-300 hover:shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 fo...
+  19 | ...span className="text-sm font-semibold text-institucional-700">{titulo}</span>
+> 20 | ...strong className="mt-2 block text-[30px] font-semibold leading-tight tabular-nums text-institucional-900">{valor.toLocaleString("pt-BR")}</strong>
+     |                                                                                                                     ^
+  21 | ...span className="mt-1 block text-sm text-institucional-700">{descricao}</span>
+  22 | ...ink>;
+  23 | ... {
+  digest: '784056248'
+}
+⨯ TypeError: Cannot read properties of undefined (reading 'toLocaleString')
+    at Indicador (app/patrimonio/page.tsx:20:119)
+  18 | ...urn <Link href={href} className="block rounded-xl border border-neutro-borda bg-white p-5 transition hover:border-institucional-300 hover:shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 fo...
+  19 | ...span className="text-sm font-semibold text-institucional-700">{titulo}</span>
+> 20 | ...strong className="mt-2 block text-[30px] font-semibold leading-tight tabular-nums text-institucional-900">{valor.toLocaleString("pt-BR")}</strong>
+     |                                                                                                                     ^
+  21 | ...span className="mt-1 block text-sm text-institucional-700">{descricao}</span>
+  22 | ...ink>;
+  23 | ... {
+  digest: '784056248'
+}
+⨯ TypeError: Cannot read properties of undefined (reading 'toLocaleString')
+    at Indicador (app/patrimonio/page.tsx:20:119)
+  18 | ...urn <Link href={href} className="block rounded-xl border border-neutro-borda bg-white p-5 transition hover:border-institucional-300 hover:shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 fo...
+  19 | ...span className="text-sm font-semibold text-institucional-700">{titulo}</span>
+> 20 | ...strong className="mt-2 block text-[30px] font-semibold leading-tight tabular-nums text-institucional-900">{valor.toLocaleString("pt-BR")}</strong>
+     |                                                                                                                     ^
+  21 | ...span className="mt-1 block text-sm text-institucional-700">{descricao}</span>
+  22 | ...ink>;
+  23 | ... {
+  digest: '784056248'
+}
+⨯ TypeError: Cannot read properties of undefined (reading 'length')
+    at InventarioEmAndamento (features/patrimonio/dashboard/inventario-em-andamento.tsx:17:34)
+  15 |
+  16 | export default function InventarioEmAndamento({ inventarios, podeVistoriar, podeAbrirInventario }: Props) {
+> 17 |   const inventario = inventarios.length === 1 ? inventarios[0] : null;
+     |                                  ^
+  18 |   const percentual = inventario && inventario.total_bens_escopo > 0
+  19 |     ? Math.min(100, Math.max(0, Math.round(inventario.total_vistorias / inventario.total_bens_escopo * 100)))
+  20 |     : 0; {
+  digest: '3526500239'
+}
+⨯ TypeError: Cannot read properties of undefined (reading 'reduce')
+    at ResumoSituacao (features/patrimonio/dashboard/resumo-situacao.tsx:16:24)
+  14 | export default function ResumoSituacao({ resumo }: { resumo: SituacaoOperacional[] }) {
+  15 |   // O agregado do painel contém apenas Bens não baixados; o relatório mostra o acervo completo.
+> 16 |   const total = resumo.reduce((soma, item) => soma + item.quantidade, 0);
+     |                        ^
+  17 |
+  18 |   return (
+  19 |     <section aria-labelledby="titulo-situacao" className="min-w-0 rounded-xl border border-neutro-borda bg-white p-5"> {
+  digest: '2520904308'
+}
+ GET /patrimonio 200 in 651ms (next.js: 502ms, proxy.ts: 10ms, application-code: 140ms)
+ GET /compliance-pntp/avaliacao/12 200 in 922ms (next.js: 563ms, proxy.ts: 7ms, application-code: 352ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'toLocaleString')
+    at BensPage (app/patrimonio/cadastro/bens/page.tsx:88:86)
+  86 |     <FiltrosBensForm filtros={filtros} contas={contas} />
+  87 |     <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
+> 88 |       <p className="text-sm text-neutro-secundario">Todas as unidades · {dados.total.toLocaleString("pt-BR")} Bens encontrados</p>
+     |                                                                                     ^
+  89 |       <div className="flex flex-wrap items-center gap-2">
+  90 |         <button type="button" disabled title="Exportação indisponível até a definição das permissões de acesso." className="inline-flex min-h-10 items-center gap-2 rounded-lg px-3 text-sm font-medium text-institucional-700 opacity...
+  91 |           <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="h-4 w-4"><path d="M12 3v12m-4-4 4 4 4-4M4 17v3h16v-3"/></svg> {
+  digest: '544758140'
+}
+ GET /patrimonio/cadastro/bens 200 in 278ms (next.js: 198ms, proxy.ts: 7ms, application-code: 73ms)
+ GET /radar-contratacoes/processo-sei 200 in 109ms (next.js: 46ms, proxy.ts: 5ms, application-code: 58ms)
+ GET /api/backend/radar-contratacoes/sei/sessao 200 in 650ms (next.js: 622ms, application-code: 28ms)
+ GET /api/backend/radar-contratacoes/sei/sessao 200 in 581ms (next.js: 551ms, application-code: 29ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'length')
+    at ImoveisPage (app/patrimonio/cadastro/imoveis/page.tsx:48:53)
+  46 |   if (dados.total > 0 && pagina > dados.total_paginas) redirect(urlPagina(dados.total_paginas, filtros));
+  47 |   const podeGerir = usuario.perfis.some((perfil) => perfil === "ADMINISTRADOR" || perfil === "CHEFE_PATRIMONIO");
+> 48 |   const semCoordenadas = dados.total - dados.pontos.length;
+     |                                                     ^
+  49 |   const primeiro = dados.total === 0 ? 0 : (dados.pagina - 1) * dados.por_pagina + 1;
+  50 |   const ultimo = Math.min(dados.pagina * dados.por_pagina, dados.total);
+  51 | {
+  digest: '995533036'
+}
+ GET /patrimonio/cadastro/imoveis 200 in 1077ms (next.js: 994ms, proxy.ts: 7ms, application-code: 76ms)
+ GET /api/backend/radar-contratacoes/processos-sei/andamentos?numero=001234%2F2026 200 in 51ms (next.js: 39ms, application-code: 12ms)
+ GET /api/backend/radar-contratacoes/processos-sei/documentos?numero=001234%2F2026&modalidade=pregao 200 in 8ms (next.js: 1.6ms, application-code: 6ms)
+ GET /radar-contratacoes/processo-sei 200 in 65ms (next.js: 6ms, proxy.ts: 7ms, application-code: 52ms)
+ GET /api/backend/radar-contratacoes/sei/sessao 200 in 30ms (next.js: 23ms, application-code: 7ms)
+ GET /api/backend/radar-contratacoes/sei/sessao 200 in 7ms (next.js: 0.9ms, application-code: 6ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'toLocaleString')
+    at InventariosPage (app/patrimonio/inventario/page.tsx:56:148)
+  54 | ...ame="min-h-10 rounded-lg bg-institucional-700 px-5 text-sm font-medium text-white hover:bg-institucional-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-institucional-500">Aplicar filtros</button>
+  55 | ...
+> 56 | ...-wrap items-center justify-between gap-2 text-sm text-neutro-secundario"><p>Todas as unidades · {resultado.total.toLocaleString("pt-BR")} inventários encontrados</p><p>Mostrando {inicio}–{fim} de {resultado.total.toLocaleString...
+     |                                                                                                                    ^
+  57 | ...? <p role="status" className="mt-3 rounded-xl border border-neutro-borda bg-white p-6 text-sm text-neutro-secundario">{ano || status ? "Nenhum inventário encontrado com os filtros aplicados." : "Nenhum inventário cadastrado até...
+  58 | ...-w-[650px] text-sm">
+  59 | ...y">Inventários, página {resultado.pagina} de {resultado.total_paginas}</caption> {
+  digest: '477107984'
+}
+ GET /patrimonio/inventario 200 in 393ms (next.js: 309ms, proxy.ts: 6ms, application-code: 78ms)
+ GET /api/backend/radar-contratacoes/processos-sei/documentos?numero=001234%2F2026&modalidade=pregao 200 in 31ms (next.js: 21ms, application-code: 10ms)
+ GET /api/backend/radar-contratacoes/processos-sei/andamentos?numero=001234%2F2026 200 in 9ms (next.js: 0.8ms, application-code: 8ms)
+ GET /contratos/termos-cooperacao 200 in 221ms (next.js: 49ms, proxy.ts: 6ms, application-code: 166ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'length')
+    at InventarioDetalhePage (app/patrimonio/inventario/[id]/page.tsx:34:75)
+  32 |     <section aria-labelledby="escopo-inventario" className="mt-6 rounded-xl border border-neutro-borda bg-white p-5">
+  33 |       <h2 id="escopo-inventario" className="text-lg font-semibold text-institucional-900">Escopo e responsabilidade</h2>
+> 34 |       <p className="mt-1 text-sm text-neutro-secundario">{resumo.unidades.length} {resumo.unidades.length === 1 ? "Unidade incluída" : "Unidades incluídas"}{inventario.comissao_responsavel ? ` · Comissão: ${inventario.comissao_res...
+     |                                                                           ^
+  35 |       <ul className="mt-4 grid gap-2 sm:grid-cols-2">{resumo.unidades.map((unidade) => <li key={unidade.id} className="rounded-lg bg-institucional-50 px-3 py-2 text-sm text-institucional-900">{unidade.nome} · {unidade.municipio_no...
+  36 |     </section>
+  37 |     <section aria-label="Andamento do Inventário" className="mt-5 grid gap-3 sm:grid-cols-2"> {
+  digest: '3734564912'
+}
+ GET /patrimonio/inventario/7 200 in 774ms (next.js: 652ms, proxy.ts: 7ms, application-code: 114ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'toLocaleString')
+    at ConferenciasPage (app/patrimonio/inventario/[id]/conferencias/page.tsx:55:69)
+  53 |     ].map(([rotulo, valor]) => <div key={rotulo} className="rounded-xl border border-neutro-borda bg-white p-4"><p className="text-2xl font-semibold tabular-nums text-institucional-900">{Number(valor).toLocaleString("pt-BR")}</p><...
+  54 |     <form action={`/patrimonio/inventario/${id}/conferencias`} method="get" className="mt-5 flex flex-wrap items-end gap-3 rounded-xl border border-neutro-borda bg-white p-4"><label className="min-w-60 flex-1 text-sm font-medium t...
+> 55 |     <p className="mt-3 text-sm text-neutro-secundario">{dados.total.toLocaleString("pt-BR")} Conferências encontradas</p>
+     |                                                                     ^
+  56 |     {dados.itens.length === 0 ? <p role="status" className="mt-3 rounded-xl border border-neutro-borda bg-white p-5 text-sm text-neutro-secundario">Nenhuma Conferência encontrada. {resumo.total_conferencias === 0 && aberto ? "Gere...
+  57 |     {dados.total_paginas > 1 && <nav aria-label="Paginação de Conferências" className="mt-5 flex flex-wrap items-center justify-end gap-3 text-sm">{pagina > 1 && <Link href={urlPagina(id, pagina - 1, categoria, busca)} className="...
+  58 |   </div>; {
+  digest: '505279052'
+}
+ GET /patrimonio/inventario/7/conferencias 200 in 806ms (next.js: 709ms, proxy.ts: 8ms, application-code: 88ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'toLocaleString')
+    at DepreciacaoPage (app/patrimonio/depreciacao/page.tsx:119:71)
+  117 |       </form>
+  118 |
+> 119 |       <p className="mt-5 text-sm text-institucional-700">{dados.total.toLocaleString("pt-BR")} Bens encontrados</p>
+      |                                                                       ^
+  120 |       {dados.itens.length === 0 ? (
+  121 |         <p className="mt-3 rounded-xl bg-institucional-100/60 p-5 text-sm text-institucional-700">Nenhum Bem encontrado{busca ? " para a busca informada" : ""}.</p>
+  122 |       ) : ( {
+  digest: '919264784'
+}
+ GET /patrimonio/depreciacao 200 in 284ms (next.js: 196ms, proxy.ts: 7ms, application-code: 81ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'reduce')
+    at AlmoxarifadoPainelPage (app/patrimonio/almoxarifado/page.tsx:18:49)
+  16 |   const [resumo, usuario] = await Promise.all([obterResumoAlmoxarifado(DIAS), obterUsuarioAtual()]);
+  17 |   const podeMovimentar = podeMovimentarEstoque(usuario.perfis);
+> 18 |   const consumoTotal = resumo.consumo_por_conta.reduce((soma, conta) => soma + conta.quantidade_saida, 0);
+     |                                                 ^
+  19 |
+  20 |   return <div>
+  21 |     <CabecalhoPagina {
+  digest: '4024148242'
+}
+ GET /patrimonio/almoxarifado 200 in 259ms (next.js: 180ms, proxy.ts: 7ms, application-code: 73ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'length')
+    at MateriaisPage (app/patrimonio/almoxarifado/materiais/page.tsx:45:12)
+  43 |     {saldo && <p className="mt-4 text-sm text-neutro-secundario" role="status">O filtro de saldo se aplica aos materiais desta página ({itens.length} de {dados.itens.length}); a busca percorre o catálogo inteiro.</p>}
+  44 |
+> 45 |     {itens.length === 0
+     |            ^
+  46 |       ? <EstadoVazio titulo={filtros.busca || saldo ? "Nenhum material encontrado com os filtros aplicados." : "Nenhum material cadastrado."} />
+  47 |       : <TabelaRolavel rotulo="Materiais de Consumo" className={`mt-5 ${cartao}`}>
+  48 |         <table className="w-full min-w-[860px] text-sm"> {
+  digest: '1603164635'
+}
+ GET /patrimonio/almoxarifado/materiais 200 in 290ms (next.js: 198ms, proxy.ts: 9ms, application-code: 83ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'length')
+    at MovimentacoesPage (app/patrimonio/almoxarifado/movimentacoes/page.tsx:41:18)
+  39 |     </p>}
+  40 |
+> 41 |     {dados.itens.length === 0
+     |                  ^
+  42 |       ? <EstadoVazio titulo={filtros.busca || filtros.tipo ? "Nenhuma movimentação encontrada com os filtros aplicados." : "Nenhuma movimentação registrada."} />
+  43 |       : <div className={`mt-3 overflow-x-auto ${cartao}`}>
+  44 |         <table className="w-full min-w-[920px] text-sm"> {
+  digest: '3259869997'
+}
+ GET /patrimonio/almoxarifado/movimentacoes 200 in 228ms (next.js: 154ms, proxy.ts: 6ms, application-code: 67ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'reduce')
+    at RelatorioConsumoAlmoxarifadoPage (app/patrimonio/almoxarifado/relatorio/page.tsx:24:38)
+  22 |     listarCategoriasAlmoxarifado(),
+  23 |   ]);
+> 24 |   const totalSaida = relatorio.itens.reduce((soma, item) => soma + item.quantidade_saida, 0);
+     |                                      ^
+  25 |   const algumFiltro = Boolean(searchParams.data_inicio || searchParams.data_fim || searchParams.categoria);
+  26 |
+  27 |   return <div> {
+  digest: '1473852343'
+}
+ GET /patrimonio/almoxarifado/relatorio 200 in 222ms (next.js: 144ms, proxy.ts: 6ms, application-code: 71ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'reduce')
+    at SolicitacaoPainelPage (app/patrimonio/solicitacao/page.tsx:26:43)
+  24 |   ]);
+  25 |   const podeDecidir = podeDecidirSolicitacao(usuario.perfis);
+> 26 |   const totalPorTipo = pendentes.por_tipo.reduce((soma, linha) => soma + linha.quantidade, 0);
+     |                                           ^
+  27 |   const concluidas = historico.itens.filter((s) => s.status === "CONCLUIDA").length;
+  28 |
+  29 |   return <div> {
+  digest: '50756818'
+}
+ GET /patrimonio/solicitacao 200 in 264ms (next.js: 181ms, proxy.ts: 6ms, application-code: 77ms)
+ GET /patrimonio/solicitacao/novo 200 in 271ms (next.js: 180ms, proxy.ts: 6ms, application-code: 84ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'toLocaleString')
+    at PaginaListaSolicitacoes (features/solicitacoes/pagina-lista.tsx:38:83)
+  36 |     <SolicitacoesTabs atual={caminho} contagens={dados.contagens} />
+  37 |     <FiltrosSolicitacoes caminho={caminho} valores={filtros} />
+> 38 |     <p className="mt-5 text-sm text-neutro-secundario" role="status">{dados.total.toLocaleString("pt-BR")} {dados.total === 1 ? "solicitação encontrada" : "solicitações encontradas"}</p>
+     |                                                                                   ^
+  39 |     <ListaSolicitacoes caminho={caminho} dados={dados} filtros={filtros} responsaveis={responsaveis}
+  40 |       podeDecidir={podeDecidirSolicitacao(usuario.perfis)} coluna={coluna} vazio={vazio} />
+  41 |   </div>; {
+  digest: '68664035'
+}
+ GET /patrimonio/solicitacao/historico 200 in 319ms (next.js: 221ms, proxy.ts: 9ms, application-code: 88ms)
+ GET /transparencia 200 in 60ms (next.js: 7ms, application-code: 52ms)
+ GET /transparencia/licitacoes 200 in 100ms (next.js: 6ms, application-code: 94ms)
+ GET /transparencia/contratos 200 in 110ms (next.js: 6ms, application-code: 104ms)
+ GET /transparencia/empenhos 200 in 60ms (next.js: 7ms, application-code: 53ms)
+ GET /radar-contratacoes 200 in 319ms (next.js: 198ms, proxy.ts: 9ms, application-code: 112ms)
+ GET /radar-contratacoes/itens 200 in 302ms (next.js: 168ms, proxy.ts: 7ms, application-code: 127ms)
+ GET /radar-contratacoes/unidades 200 in 247ms (next.js: 177ms, proxy.ts: 6ms, application-code: 64ms)
+ GET /radar-contratacoes/calendario 200 in 236ms (next.js: 152ms, proxy.ts: 6ms, application-code: 78ms)
+ GET /radar-contratacoes/prorrogacoes 200 in 303ms (next.js: 185ms, proxy.ts: 7ms, application-code: 111ms)
+ GET /radar-contratacoes/alertas 200 in 247ms (next.js: 170ms, proxy.ts: 7ms, application-code: 70ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'vigentes')
+    at ContratosDashboardPage (app/contratos/page.tsx:51:63)
+  49 |
+  50 |     <section aria-label="Indicadores de Contratos" className="mt-6 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+> 51 |       <Indicador titulo="Contratos vigentes" valor={contagens.vigentes.toLocaleString("pt-BR")} descricao="Em execução" href="/contratos/lista?situacao=vigentes" />
+     |                                                               ^
+  52 |       <Indicador titulo="Atas" valor={painel.atas_cadastradas.toLocaleString("pt-BR")} descricao="Atas cadastradas" href="/contratos/atas" />
+  53 |       <Indicador titulo="Empenhos" valor={painel.empenhos_cadastrados.toLocaleString("pt-BR")} descricao="Registros de Empenho" href="/contratos/empenhos" />
+  54 |       <Indicador titulo="Valor empenhado" valor={moedaCompacta(valorEmpenhado)} valorCompleto={moeda(valorEmpenhado)} descricao="Soma dos Empenhos registrados" href="/contratos/empenhos" /> {
+  digest: '2254471562'
+}
+ GET /contratos 200 in 288ms (next.js: 199ms, proxy.ts: 7ms, application-code: 82ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'toLocaleString')
+    at ListaContratosPage (app/contratos/lista/page.tsx:44:87)
+  42 |     <ContratosTabs atual="/contratos/lista" />
+  43 |     <FiltrosContratos opcoes={opcoes} valores={filtros} situacao={situacao} contagens={resultado.contagens}/>
+> 44 |     <p className="mt-5 text-sm text-neutro-secundario" role="status">{resultado.total.toLocaleString("pt-BR")} {resultado.total === 1 ? "Contrato encontrado" : "Contratos encontrados"}</p>
+     |                                                                                       ^
+  45 |     {resultado.itens.length === 0 ? <div className="mt-4 rounded-xl border border-dashed border-institucional-300 bg-institucional-50 p-10 text-center text-sm text-institucional-700">Nenhum Contrato encontrado.</div> :
+  46 |       <div className="mt-4 grid gap-4 lg:grid-cols-2">{resultado.itens.map((contrato) => <article key={contrato.id} className="flex flex-col rounded-xl border border-neutro-borda bg-white p-5 transition hover:border-institucional-...
+  47 |         <div className="flex items-start justify-between gap-4"> {
+  digest: '2399833995'
+}
+ GET /contratos/lista?situacao=vigentes 200 in 260ms (next.js: 176ms, proxy.ts: 8ms, application-code: 77ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'some')
+    at ContratoDetalhePage (app/contratos/[id]/page.tsx:68:43)
+  66 |   if (!contrato) notFound();
+  67 |   const perfilGlobal = usuario.perfis.some((perfil) => perfil === "ADMINISTRADOR" || perfil === "GESTOR_CONTRATOS");
+> 68 |   const designado = contrato.responsaveis.some((responsavel) => responsavel.login_ad_a_confirmar?.trim().toLocaleLowerCase("pt-BR") === usuario.login_ad.trim().toLocaleLowerCase("pt-BR"));
+     |                                           ^
+  69 |   const podeEditar = perfilGlobal || designado;
+  70 |
+  71 |   let competencias: CompetenciaFiscalizacao[] = []; {
+  digest: '2762588263'
+}
+ GET /contratos/41?aba=financeiro 200 in 701ms (next.js: 613ms, proxy.ts: 6ms, application-code: 82ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'some')
+    at ContratoDetalhePage (app/contratos/[id]/page.tsx:68:43)
+  66 |   if (!contrato) notFound();
+  67 |   const perfilGlobal = usuario.perfis.some((perfil) => perfil === "ADMINISTRADOR" || perfil === "GESTOR_CONTRATOS");
+> 68 |   const designado = contrato.responsaveis.some((responsavel) => responsavel.login_ad_a_confirmar?.trim().toLocaleLowerCase("pt-BR") === usuario.login_ad.trim().toLocaleLowerCase("pt-BR"));
+     |                                           ^
+  69 |   const podeEditar = perfilGlobal || designado;
+  70 |
+  71 |   let competencias: CompetenciaFiscalizacao[] = []; {
+  digest: '2762588263'
+}
+ GET /contratos/41?aba=fiscalizacao 200 in 114ms (next.js: 36ms, proxy.ts: 8ms, application-code: 70ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'some')
+    at ContratoDetalhePage (app/contratos/[id]/page.tsx:68:43)
+  66 |   if (!contrato) notFound();
+  67 |   const perfilGlobal = usuario.perfis.some((perfil) => perfil === "ADMINISTRADOR" || perfil === "GESTOR_CONTRATOS");
+> 68 |   const designado = contrato.responsaveis.some((responsavel) => responsavel.login_ad_a_confirmar?.trim().toLocaleLowerCase("pt-BR") === usuario.login_ad.trim().toLocaleLowerCase("pt-BR"));
+     |                                           ^
+  69 |   const podeEditar = perfilGlobal || designado;
+  70 |
+  71 |   let competencias: CompetenciaFiscalizacao[] = []; {
+  digest: '2762588263'
+}
+ GET /contratos/41?aba=eventos 200 in 102ms (next.js: 30ms, proxy.ts: 6ms, application-code: 66ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'vigentes')
+    at ConveniosPage (app/convenios/lista/page.tsx:52:40)
+  50 |   const { contagens } = dados;
+  51 |   const chips: Array<[Situacao, string, number]> = [
+> 52 |     ["vigentes", "Vigentes", contagens.vigentes],
+     |                                        ^
+  53 |     ["vencendo", `Vencendo em ${contagens.vencendo_em_dias} dias`, contagens.vencendo],
+  54 |     ["incompletos", "Cadastro incompleto", contagens.incompletos],
+  55 |     ["encerrados", "Encerrados", contagens.encerrados], {
+  digest: '281620638'
+}
+ GET /convenios/lista 200 in 271ms (next.js: 205ms, proxy.ts: 6ms, application-code: 60ms)
+ GET /radar-contratacoes 200 in 124ms (next.js: 20ms, proxy.ts: 7ms, application-code: 98ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'length')
+    at DetalheConvenio (app/convenios/[id]/page.tsx:50:63)
+  48 |           <div className="sm:col-span-2"><Campo rotulo="Objeto"><p className="whitespace-pre-wrap">{convenio.objeto}</p></Campo></div>
+  49 |           <Campo rotulo="Vigência">{textoVigencia(convenio)}</Campo>
+> 50 |           <Campo rotulo="Público-alvo">{convenio.publico_alvo.length ? convenio.publico_alvo.map(rotuloPublico).join(", ") : "Não informado"}</Campo>
+     |                                                              ^
+  51 |           <div className="sm:col-span-2"><Campo rotulo="Condições de desconto"><p className="whitespace-pre-wrap">{convenio.condicoes_desconto || "Não informado"}</p></Campo></div>
+  52 |           <div className="sm:col-span-2"><Campo rotulo="Contato da entidade parceira">
+  53 |             {contatos.length === 0 ? "Não informado" : <ul className="space-y-0.5"> {
+  digest: '912951941'
+}
+ GET /convenios/7 200 in 675ms (next.js: 582ms, proxy.ts: 6ms, application-code: 88ms)
+ GET /radar-contratacoes 200 in 113ms (next.js: 17ms, proxy.ts: 6ms, application-code: 90ms)
+ GET /radar-contratacoes/itens 200 in 163ms (next.js: 23ms, proxy.ts: 8ms, application-code: 132ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'toLocaleString')
+    at BaixasContabeisPage (app/contabilidade/baixas/page.tsx:38:77)
+  36 |
+  37 |       <section aria-label="Resumo das Baixas Contábeis" className="mt-6 grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+> 38 |         <Indicador titulo="Pendentes de lançamento" valor={resumo.pendentes.toLocaleString("pt-BR")} descricao="Aguardando lançamento no FIPLAN" href="/contabilidade/baixas" />
+     |                                                                            ^
+  39 |         <Indicador titulo="Valor a lançar" valor={formatarMoeda(resumo.valor_pendente)} descricao="Soma do valor contábil líquido pendente" href="/contabilidade/baixas" />
+  40 |         <Indicador titulo="Concluídas" valor={resumo.concluidas_recentes.toLocaleString("pt-BR")} descricao={`Lançadas nos últimos ${resumo.dias_recentes} dias`} href="/contabilidade/baixas?status=CONCLUIDA" />
+  41 |       </section> {
+  digest: '484464681'
+}
+ GET /contabilidade/baixas 200 in 290ms (next.js: 197ms, proxy.ts: 6ms, application-code: 87ms)
+ GET /radar-contratacoes/unidades 200 in 96ms (next.js: 19ms, proxy.ts: 7ms, application-code: 71ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'map')
+    at ConveniosPainelPage (app/convenios/page.tsx:52:58)
+  50 |   const [resumo, usuario] = await Promise.all([obterResumoConvenios(), obterUsuarioAtual()]);
+  51 |   const podeGerir = podeGerirConvenios(usuario.perfis);
+> 52 |   const maiorCobertura = Math.max(1, ...resumo.cobertura.map((linha) => linha.vigentes));
+     |                                                          ^
+  53 |
+  54 |   return <div>
+  55 |     <CabecalhoPagina {
+  digest: '286456812'
+}
+ GET /convenios 200 in 224ms (next.js: 154ms, proxy.ts: 6ms, application-code: 64ms)
+ GET /radar-contratacoes/calendario 200 in 95ms (next.js: 19ms, proxy.ts: 6ms, application-code: 70ms)
+ GET /radar-contratacoes/prorrogacoes 200 in 125ms (next.js: 20ms, proxy.ts: 7ms, application-code: 99ms)
+ GET /radar-contratacoes/alertas 200 in 73ms (next.js: 17ms, proxy.ts: 6ms, application-code: 51ms)
+ GET /transparencia 200 in 29ms (next.js: 1.0ms, application-code: 28ms)
+ GET /transparencia/licitacoes 200 in 71ms (next.js: 1.0ms, application-code: 70ms)
+ GET /transparencia/contratos 200 in 131ms (next.js: 1.2ms, application-code: 130ms)
+ GET /contratos 200 in 263ms (next.js: 17ms, proxy.ts: 7ms, application-code: 239ms)
+ GET /transparencia/empenhos 200 in 55ms (next.js: 1.0ms, application-code: 54ms)
+ GET /contratos/lista?situacao=vigentes 200 in 222ms (next.js: 21ms, proxy.ts: 7ms, application-code: 194ms)
+ GET /contratos/41?aba=financeiro 200 in 182ms (next.js: 46ms, proxy.ts: 9ms, application-code: 127ms)
+ GET /contratos/41?aba=fiscalizacao 200 in 137ms (next.js: 29ms, proxy.ts: 6ms, application-code: 102ms)
+ GET /contratos/41?aba=eventos 200 in 150ms (next.js: 32ms, proxy.ts: 7ms, application-code: 112ms)
+ GET /convenios/lista 200 in 194ms (next.js: 32ms, proxy.ts: 6ms, application-code: 156ms)
+ GET /convenios/7 200 in 174ms (next.js: 45ms, proxy.ts: 7ms, application-code: 122ms)
+ GET /transparencia 200 in 46ms (next.js: 1.2ms, application-code: 45ms)
+ GET /contabilidade/baixas 200 in 143ms (next.js: 30ms, proxy.ts: 9ms, application-code: 103ms)
+ GET /transparencia/licitacoes 200 in 109ms (next.js: 1.3ms, application-code: 108ms)
+ GET /patrimonio 200 in 192ms (next.js: 45ms, proxy.ts: 7ms, application-code: 140ms)
+ GET /transparencia/contratos 200 in 105ms (next.js: 0.7ms, application-code: 105ms)
+ GET /convenios 200 in 144ms (next.js: 11ms, proxy.ts: 8ms, application-code: 124ms)
+ GET /transparencia/empenhos 200 in 60ms (next.js: 1.0ms, application-code: 59ms)
+ GET /patrimonio/cadastro/bens 200 in 339ms (next.js: 40ms, proxy.ts: 6ms, application-code: 292ms)
+ GET /radar-contratacoes 200 in 119ms (next.js: 14ms, proxy.ts: 6ms, application-code: 98ms)
+ GET /radar-contratacoes 200 in 109ms (next.js: 4ms, proxy.ts: 7ms, application-code: 98ms)
+ GET /patrimonio/cadastro/imoveis 200 in 222ms (next.js: 36ms, proxy.ts: 6ms, application-code: 180ms)
+ GET /radar-contratacoes/itens 200 in 136ms (next.js: 15ms, proxy.ts: 6ms, application-code: 116ms)
+ GET /radar-contratacoes/unidades 200 in 129ms (next.js: 26ms, proxy.ts: 11ms, application-code: 92ms)
+ GET /patrimonio/inventario 200 in 150ms (next.js: 41ms, proxy.ts: 7ms, application-code: 102ms)
+ GET /radar-contratacoes/calendario 200 in 93ms (next.js: 5ms, proxy.ts: 7ms, application-code: 82ms)
+ GET /radar-contratacoes/prorrogacoes 200 in 132ms (next.js: 5ms, proxy.ts: 7ms, application-code: 120ms)
+ GET /patrimonio/inventario/7 200 in 212ms (next.js: 73ms, proxy.ts: 6ms, application-code: 133ms)
+ GET /radar-contratacoes/alertas 200 in 73ms (next.js: 7ms, proxy.ts: 7ms, application-code: 59ms)
+ GET /contratos 200 in 212ms (next.js: 5ms, proxy.ts: 7ms, application-code: 200ms)
+ GET /patrimonio/inventario/7/conferencias 200 in 212ms (next.js: 56ms, proxy.ts: 7ms, application-code: 150ms)
+ GET /patrimonio/depreciacao 200 in 167ms (next.js: 30ms, proxy.ts: 6ms, application-code: 131ms)
+ GET /patrimonio/relatorios 200 in 1040ms (next.js: 806ms, proxy.ts: 7ms, application-code: 227ms)
+ GET /patrimonio/cadastro/localizacoes 200 in 336ms (next.js: 193ms, proxy.ts: 8ms, application-code: 135ms)
+ GET /api/backend/cadastro/unidades-consulta?pagina=1&por_pagina=10 200 in 53ms (next.js: 34ms, application-code: 19ms)
+ GET /api/backend/cadastro/responsaveis-consulta?pagina=1&por_pagina=10 200 in 8ms (next.js: 0.9ms, application-code: 7ms)
+ GET /api/backend/cadastro/unidades-consulta?pagina=1&por_pagina=10 200 in 9ms (next.js: 1.1ms, application-code: 8ms)
+ GET /api/backend/cadastro/responsaveis-consulta?pagina=1&por_pagina=10 200 in 8ms (next.js: 0.8ms, application-code: 7ms)
+ GET /patrimonio/cadastro/localizacoes/5 200 in 709ms (next.js: 577ms, proxy.ts: 7ms, application-code: 125ms)
+ GET /patrimonio/almoxarifado 200 in 169ms (next.js: 30ms, proxy.ts: 7ms, application-code: 132ms)
+ GET /patrimonio/almoxarifado/materiais 200 in 171ms (next.js: 21ms, proxy.ts: 13ms, application-code: 138ms)
+ GET /contratos/41?aba=eventos 200 in 169ms (next.js: 46ms, proxy.ts: 7ms, application-code: 116ms)
+ GET /patrimonio/almoxarifado/movimentacoes 200 in 184ms (next.js: 42ms, proxy.ts: 7ms, application-code: 135ms)
+ GET /contratos/41 200 in 193ms (next.js: 35ms, proxy.ts: 8ms, application-code: 150ms)
+ GET /patrimonio/almoxarifado/relatorio 200 in 141ms (next.js: 32ms, proxy.ts: 6ms, application-code: 102ms)
+ GET /contabilidade/baixas 200 in 107ms (next.js: 15ms, proxy.ts: 7ms, application-code: 85ms)
+ GET /patrimonio/solicitacao 200 in 188ms (next.js: 23ms, proxy.ts: 7ms, application-code: 158ms)
+ GET /contratos 200 in 231ms (next.js: 14ms, proxy.ts: 7ms, application-code: 209ms)
+ GET /patrimonio/solicitacao/novo 200 in 115ms (next.js: 24ms, proxy.ts: 6ms, application-code: 84ms)
+ GET /contratos/lista?situacao=vigentes 200 in 200ms (next.js: 14ms, proxy.ts: 6ms, application-code: 179ms)
+ GET /patrimonio/solicitacao/historico 200 in 152ms (next.js: 22ms, proxy.ts: 7ms, application-code: 123ms)
+ GET /patrimonio/solicitacao/pendentes 200 in 358ms (next.js: 232ms, proxy.ts: 7ms, application-code: 118ms)
+ GET /contratos/lista?situacao=vigentes 200 in 184ms (next.js: 13ms, proxy.ts: 6ms, application-code: 166ms)
+ GET /contratos/41?aba=financeiro 200 in 171ms (next.js: 45ms, proxy.ts: 7ms, application-code: 119ms)
+ GET /contratos/41?aba=fiscalizacao 200 in 184ms (next.js: 42ms, proxy.ts: 7ms, application-code: 136ms)
+ GET /patrimonio/cadastro/localizacoes 200 in 151ms (next.js: 29ms, proxy.ts: 7ms, application-code: 115ms)
+ GET /api/backend/cadastro/unidades-consulta?pagina=1&por_pagina=10 200 in 48ms (next.js: 32ms, application-code: 16ms)
+ GET /api/backend/cadastro/responsaveis-consulta?pagina=1&por_pagina=10 200 in 8ms (next.js: 1.1ms, application-code: 7ms)
+ GET /api/backend/cadastro/unidades-consulta?pagina=1&por_pagina=10 200 in 9ms (next.js: 1.0ms, application-code: 8ms)
+ GET /api/backend/cadastro/responsaveis-consulta?pagina=1&por_pagina=10 200 in 9ms (next.js: 0.9ms, application-code: 8ms)
+ GET /contratos/41?aba=eventos 200 in 161ms (next.js: 36ms, proxy.ts: 7ms, application-code: 119ms)
+ GET /convenios/lista 200 in 189ms (next.js: 19ms, proxy.ts: 7ms, application-code: 164ms)
+ GET /convenios/7 200 in 172ms (next.js: 50ms, proxy.ts: 7ms, application-code: 115ms)
+ GET /convenios 200 in 137ms (next.js: 21ms, proxy.ts: 7ms, application-code: 109ms)
+ GET /contabilidade/baixas 200 in 117ms (next.js: 16ms, proxy.ts: 7ms, application-code: 94ms)
+ GET /patrimonio/cadastro/imoveis 200 in 179ms (next.js: 20ms, proxy.ts: 8ms, application-code: 152ms)
+ GET /patrimonio/solicitacao/novo 200 in 101ms (next.js: 15ms, proxy.ts: 7ms, application-code: 79ms)
+ GET /patrimonio/solicitacao/novo 200 in 92ms (next.js: 4ms, proxy.ts: 7ms, application-code: 81ms)
+ GET /contratos 200 in 257ms (next.js: 17ms, proxy.ts: 7ms, application-code: 233ms)
+ GET /contratos/lista?situacao=vigentes 200 in 195ms (next.js: 4ms, proxy.ts: 6ms, application-code: 185ms)
+ GET /contratos/41?aba=financeiro 200 in 172ms (next.js: 38ms, proxy.ts: 7ms, application-code: 126ms)
+ GET /contratos/41?aba=fiscalizacao 200 in 155ms (next.js: 39ms, proxy.ts: 6ms, application-code: 110ms)
+ GET /contratos/41?aba=eventos 200 in 178ms (next.js: 43ms, proxy.ts: 7ms, application-code: 128ms)
+ GET /convenios 200 in 122ms (next.js: 7ms, proxy.ts: 7ms, application-code: 108ms)
+ GET /convenios/lista 200 in 157ms (next.js: 5ms, proxy.ts: 7ms, application-code: 145ms)
+ GET /convenios/7 200 in 153ms (next.js: 37ms, proxy.ts: 6ms, application-code: 110ms)
+ GET /contabilidade/baixas 200 in 129ms (next.js: 8ms, proxy.ts: 8ms, application-code: 113ms)
+ GET /patrimonio/solicitacao/novo 200 in 107ms (next.js: 5ms, proxy.ts: 8ms, application-code: 94ms)
+ GET /patrimonio/solicitacao 200 in 173ms (next.js: 19ms, proxy.ts: 7ms, application-code: 148ms)
+ GET /patrimonio/solicitacao/historico 200 in 169ms (next.js: 15ms, proxy.ts: 7ms, application-code: 148ms)
+ GET /patrimonio/solicitacao/historico 200 in 158ms (next.js: 5ms, proxy.ts: 6ms, application-code: 147ms)
+ GET /patrimonio/relatorios 200 in 169ms (next.js: 39ms, proxy.ts: 8ms, application-code: 122ms)
+ GET /patrimonio/cadastro/bens 200 in 276ms (next.js: 17ms, proxy.ts: 9ms, application-code: 250ms)
+ GET /patrimonio/depreciacao 200 in 157ms (next.js: 20ms, proxy.ts: 8ms, application-code: 129ms)
+ GET /patrimonio/cadastro/localizacoes/5 200 in 189ms (next.js: 56ms, proxy.ts: 7ms, application-code: 126ms)
+ GET /patrimonio/almoxarifado 200 in 135ms (next.js: 19ms, proxy.ts: 8ms, application-code: 108ms)
+ GET /patrimonio/almoxarifado/materiais 200 in 195ms (next.js: 16ms, proxy.ts: 10ms, application-code: 170ms)
+ GET /patrimonio/almoxarifado/movimentacoes 200 in 159ms (next.js: 18ms, proxy.ts: 8ms, application-code: 134ms)
+ GET /patrimonio/almoxarifado/relatorio 200 in 124ms (next.js: 17ms, proxy.ts: 7ms, application-code: 99ms)
+ GET /patrimonio/solicitacao 200 in 153ms (next.js: 5ms, proxy.ts: 8ms, application-code: 141ms)
+ GET /patrimonio/solicitacao/historico 200 in 152ms (next.js: 5ms, proxy.ts: 7ms, application-code: 141ms)
+ GET /patrimonio/inventario 200 in 115ms (next.js: 26ms, proxy.ts: 6ms, application-code: 82ms)
+ GET /patrimonio/cadastro/localizacoes 200 in 123ms (next.js: 9ms, proxy.ts: 8ms, application-code: 107ms)
+ GET /api/backend/cadastro/unidades-consulta?pagina=1&por_pagina=10 200 in 54ms (next.js: 36ms, application-code: 18ms)
+ GET /api/backend/cadastro/responsaveis-consulta?pagina=1&por_pagina=10 200 in 8ms (next.js: 1.1ms, application-code: 7ms)
+ GET /api/backend/cadastro/unidades-consulta?pagina=1&por_pagina=10 200 in 8ms (next.js: 1.0ms, application-code: 7ms)
+ GET /api/backend/cadastro/responsaveis-consulta?pagina=1&por_pagina=10 200 in 6ms (next.js: 0.6ms, application-code: 5ms)
+ GET /patrimonio/relatorios 200 in 123ms (next.js: 5ms, proxy.ts: 6ms, application-code: 112ms)
+ GET /patrimonio 200 in 152ms (next.js: 35ms, proxy.ts: 7ms, application-code: 111ms)
+ GET /patrimonio/cadastro/bens 200 in 265ms (next.js: 6ms, proxy.ts: 7ms, application-code: 251ms)
+ GET /patrimonio/cadastro/imoveis 200 in 173ms (next.js: 9ms, proxy.ts: 6ms, application-code: 157ms)
+ GET /patrimonio/inventario/7 200 in 172ms (next.js: 55ms, proxy.ts: 7ms, application-code: 109ms)
+ GET /patrimonio/inventario/7/conferencias 200 in 243ms (next.js: 60ms, proxy.ts: 8ms, application-code: 176ms)
+ GET /patrimonio/depreciacao 200 in 181ms (next.js: 9ms, proxy.ts: 6ms, application-code: 166ms)
+ GET /patrimonio/relatorios 200 in 132ms (next.js: 6ms, proxy.ts: 8ms, application-code: 118ms)
+ GET /patrimonio/cadastro/localizacoes/5 200 in 202ms (next.js: 49ms, proxy.ts: 8ms, application-code: 146ms)
+ GET /patrimonio/almoxarifado 200 in 145ms (next.js: 10ms, proxy.ts: 8ms, application-code: 127ms)
+ GET /patrimonio/almoxarifado/materiais 200 in 193ms (next.js: 10ms, proxy.ts: 8ms, application-code: 174ms)
+ GET /patrimonio/almoxarifado/movimentacoes 200 in 141ms (next.js: 6ms, proxy.ts: 7ms, application-code: 127ms)
+ GET /patrimonio/almoxarifado/relatorio 200 in 106ms (next.js: 5ms, proxy.ts: 6ms, application-code: 95ms)
+ GET /patrimonio/solicitacao/novo 200 in 94ms (next.js: 7ms, proxy.ts: 7ms, application-code: 80ms)
+ GET /patrimonio/solicitacao 200 in 136ms (next.js: 5ms, proxy.ts: 6ms, application-code: 124ms)
+ GET /patrimonio/solicitacao/historico 200 in 180ms (next.js: 5ms, proxy.ts: 8ms, application-code: 168ms)
+ GET /patrimonio 200 in 137ms (next.js: 8ms, proxy.ts: 7ms, application-code: 122ms)
+ GET /patrimonio/cadastro/bens 200 in 285ms (next.js: 6ms, proxy.ts: 7ms, application-code: 271ms)
+ GET /patrimonio/inventario/7 200 in 154ms (next.js: 39ms, proxy.ts: 7ms, application-code: 109ms)
+ GET /patrimonio/inventario/7/conferencias 200 in 216ms (next.js: 44ms, proxy.ts: 8ms, application-code: 165ms)
+ GET /patrimonio/depreciacao 200 in 190ms (next.js: 14ms, proxy.ts: 11ms, application-code: 165ms)
+ GET /patrimonio/cadastro/localizacoes/5 200 in 160ms (next.js: 40ms, proxy.ts: 7ms, application-code: 113ms)
+ GET /patrimonio/almoxarifado 200 in 118ms (next.js: 8ms, proxy.ts: 7ms, application-code: 103ms)
+ GET /patrimonio/almoxarifado/materiais 200 in 142ms (next.js: 6ms, proxy.ts: 7ms, application-code: 129ms)
+ GET /patrimonio/almoxarifado/movimentacoes 200 in 139ms (next.js: 5ms, proxy.ts: 7ms, application-code: 127ms)
+ GET /patrimonio/almoxarifado/relatorio 200 in 107ms (next.js: 5ms, proxy.ts: 8ms, application-code: 95ms)
+ GET /patrimonio/cadastro/imoveis 200 in 153ms (next.js: 8ms, proxy.ts: 6ms, application-code: 138ms)
+ GET /patrimonio/relatorios 200 in 120ms (next.js: 6ms, proxy.ts: 7ms, application-code: 106ms)
+ GET /patrimonio/solicitacao/novo 200 in 89ms (next.js: 5ms, proxy.ts: 6ms, application-code: 79ms)
+ GET /patrimonio/solicitacao/novo 200 in 86ms (next.js: 4ms, proxy.ts: 7ms, application-code: 75ms)
+ GET /patrimonio/solicitacao 200 in 142ms (next.js: 4ms, proxy.ts: 7ms, application-code: 131ms)
+ GET /patrimonio/solicitacao/historico 200 in 146ms (next.js: 5ms, proxy.ts: 6ms, application-code: 135ms)
+ GET /patrimonio 200 in 120ms (next.js: 7ms, proxy.ts: 7ms, application-code: 106ms)
+ GET /patrimonio/solicitacao/novo 200 in 81ms (next.js: 4ms, proxy.ts: 6ms, application-code: 71ms)
+ GET /patrimonio/cadastro/imoveis 200 in 150ms (next.js: 5ms, proxy.ts: 6ms, application-code: 138ms)
+ GET /patrimonio/almoxarifado 200 in 122ms (next.js: 4ms, proxy.ts: 8ms, application-code: 109ms)
+ GET /patrimonio/solicitacao 200 in 148ms (next.js: 5ms, proxy.ts: 7ms, application-code: 136ms)
+ GET /patrimonio/inventario/7/conferencias 200 in 299ms (next.js: 46ms, proxy.ts: 7ms, application-code: 246ms)
+ GET /patrimonio 200 in 156ms (next.js: 13ms, proxy.ts: 8ms, application-code: 135ms)
+ GET /patrimonio/cadastro/bens 200 in 334ms (next.js: 10ms, proxy.ts: 10ms, application-code: 314ms)
+ GET /patrimonio/cadastro/imoveis 200 in 174ms (next.js: 7ms, proxy.ts: 7ms, application-code: 160ms)
+ GET /patrimonio/inventario/7/conferencias 200 in 222ms (next.js: 42ms, proxy.ts: 7ms, application-code: 173ms)
+ GET /patrimonio/relatorios 200 in 143ms (next.js: 8ms, proxy.ts: 7ms, application-code: 128ms)
+ GET /patrimonio/cadastro/localizacoes/5 200 in 186ms (next.js: 43ms, proxy.ts: 7ms, application-code: 136ms)
+ GET /patrimonio/almoxarifado 200 in 137ms (next.js: 7ms, proxy.ts: 7ms, application-code: 123ms)
+ GET /patrimonio/almoxarifado/materiais 200 in 145ms (next.js: 7ms, proxy.ts: 7ms, application-code: 132ms)
+ GET /patrimonio/almoxarifado/relatorio 200 in 121ms (next.js: 6ms, proxy.ts: 7ms, application-code: 109ms)
+ GET /patrimonio/solicitacao/novo 200 in 91ms (next.js: 5ms, proxy.ts: 7ms, application-code: 80ms)
+ GET /patrimonio/solicitacao 200 in 159ms (next.js: 5ms, proxy.ts: 7ms, application-code: 147ms)
+ GET /patrimonio/solicitacao/historico 200 in 157ms (next.js: 5ms, proxy.ts: 8ms, application-code: 144ms)
+ GET /patrimonio/inventario/7/conferencias 200 in 220ms (next.js: 45ms, proxy.ts: 8ms, application-code: 168ms)
+ GET / 200 in 519ms (next.js: 410ms, proxy.ts: 8ms, application-code: 101ms)
+[?25h

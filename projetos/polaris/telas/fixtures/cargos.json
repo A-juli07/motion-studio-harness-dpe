@@ -1,0 +1,164 @@
+{
+ "GET /rh/cargos": {
+  "count": 21,
+  "limit": 10,
+  "offset": 0,
+  "result": [
+   {
+    "id": "bbbbbbb1-0000-4000-8000-000000000002",
+    "nome": "Analista Jurídico",
+    "tipo": "EFETIVO",
+    "codigo": "AJ-01",
+    "escolaridade_minima": "SUPERIOR",
+    "carga_horaria_semanal": 40,
+    "carreira": "Apoio Técnico",
+    "area_de_formacao": "Direito",
+    "ativo": true,
+    "vagas_total": 60,
+    "vagas_providas": 52,
+    "vagas_livres": 8,
+    "publicacao": {
+     "id": "99999990-0000-4000-8000-000000000011",
+     "numero": "012",
+     "ano": 2019,
+     "tipo": "LEI"
+    }
+   },
+   {
+    "id": "bbbbbbb1-0000-4000-8000-000000000004",
+    "nome": "Analista de Tecnologia da Informação",
+    "tipo": "EFETIVO",
+    "codigo": "AT-02",
+    "escolaridade_minima": "SUPERIOR",
+    "carga_horaria_semanal": 40,
+    "carreira": "Apoio Técnico",
+    "area_de_formacao": "Tecnologia da Informação",
+    "ativo": true,
+    "vagas_total": 15,
+    "vagas_providas": 11,
+    "vagas_livres": 4,
+    "publicacao": {
+     "id": "99999990-0000-4000-8000-000000000011",
+     "numero": "012",
+     "ano": 2019,
+     "tipo": "LEI"
+    }
+   },
+   {
+    "id": "bbbbbbb1-0000-4000-8000-000000000005",
+    "nome": "Assessor Técnico",
+    "tipo": "COMISSAO",
+    "codigo": "CC-04",
+    "escolaridade_minima": "SUPERIOR",
+    "carga_horaria_semanal": 40,
+    "carreira": null,
+    "area_de_formacao": null,
+    "ativo": true,
+    "vagas_total": 40,
+    "vagas_providas": 33,
+    "vagas_livres": 7,
+    "publicacao": {
+     "id": "99999990-0000-4000-8000-000000000012",
+     "numero": "031",
+     "ano": 2022,
+     "tipo": "LEI"
+    }
+   },
+   {
+    "id": "bbbbbbb1-0000-4000-8000-000000000006",
+    "nome": "Chefe de Divisão",
+    "tipo": "COMISSAO",
+    "codigo": "CC-03",
+    "escolaridade_minima": "SUPERIOR",
+    "carga_horaria_semanal": 40,
+    "carreira": null,
+    "area_de_formacao": null,
+    "ativo": true,
+    "vagas_total": 18,
+    "vagas_providas": 16,
+    "vagas_livres": 2,
+    "publicacao": {
+     "id": "99999990-0000-4000-8000-000000000012",
+     "numero": "031",
+     "ano": 2022,
+     "tipo": "LEI"
+    }
+   },
+   {
+    "id": "bbbbbbb1-0000-4000-8000-000000000001",
+    "nome": "Defensor Público",
+    "tipo": "MEMBRO",
+    "codigo": "DP-01",
+    "escolaridade_minima": "SUPERIOR",
+    "carga_horaria_semanal": 40,
+    "carreira": "Defensoria Pública",
+    "area_de_formacao": "Direito",
+    "ativo": true,
+    "vagas_total": 80,
+    "vagas_providas": 64,
+    "vagas_livres": 16,
+    "publicacao": {
+     "id": "99999990-0000-4000-8000-000000000013",
+     "numero": "053",
+     "ano": 2001,
+     "tipo": "LEI"
+    }
+   },
+   {
+    "id": "bbbbbbb1-0000-4000-8000-000000000009",
+    "nome": "Coordenador de Núcleo",
+    "tipo": "FUNCAO_CONFIANCA",
+    "codigo": "FC-02",
+    "escolaridade_minima": "SUPERIOR",
+    "carga_horaria_semanal": 40,
+    "carreira": null,
+    "area_de_formacao": null,
+    "ativo": true,
+    "vagas_total": 12,
+    "vagas_providas": 10,
+    "vagas_livres": 2,
+    "publicacao": {
+     "id": "99999990-0000-4000-8000-000000000012",
+     "numero": "031",
+     "ano": 2022,
+     "tipo": "LEI"
+    }
+   },
+   {
+    "id": "bbbbbbb1-0000-4000-8000-000000000003",
+    "nome": "Técnico Administrativo",
+    "tipo": "EFETIVO",
+    "codigo": "TA-03",
+    "escolaridade_minima": "MEDIO",
+    "carga_horaria_semanal": 40,
+    "carreira": "Apoio Administrativo",
+    "area_de_formacao": null,
+    "ativo": true,
+    "vagas_total": 90,
+    "vagas_providas": 81,
+    "vagas_livres": 9,
+    "publicacao": {
+     "id": "99999990-0000-4000-8000-000000000011",
+     "numero": "012",
+     "ano": 2019,
+     "tipo": "LEI"
+    }
+   },
+   {
+    "id": "bbbbbbb1-0000-4000-8000-000000000008",
+    "nome": "Agente Administrativo (requisitado)",
+    "tipo": "REQUISITADO",
+    "codigo": null,
+    "escolaridade_minima": "MEDIO",
+    "carga_horaria_semanal": 40,
+    "carreira": null,
+    "area_de_formacao": null,
+    "ativo": true,
+    "vagas_total": null,
+    "vagas_providas": null,
+    "vagas_livres": null,
+    "publicacao": null
+   }
+  ]
+ }
+}

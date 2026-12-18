@@ -1,0 +1,16 @@
+# Uma fala por linha, na ordem: <arquivo> | <texto>. É daqui que sai cada wav de audio/linhas/.
+01_abertura | DPE Play: aprenda brincando como a Defensoria pode ajudar você.
+02_portal | Na página inicial estão os três jogos. São grátis, sem cadastro, e você joga no totem dos eventos ou no navegador.
+03_nicole | No totem, quem recebe você é a Defensora Nicole. Ela comemora cada acerto e explica cada resposta.
+04_gestos | Não precisa tocar em nada: aponte o dedo para a câmera e segure a mão sobre a opção até o círculo encher.
+05_quiz | No Quiz da Defensoria, você responde verdadeiro ou falso e descobre onde procurar ajuda. Acertou? A Nicole explica o porquê.
+06_ligar | Em Quem Pode Me Ajudar?, você liga cada problema ao serviço certo. Remédio pelo SUS? Saúde Pública.
+07_caca | E na Caça aos Direitos, você encontra pessoas no cenário e ajuda cada uma com a sua dúvida.
+08_balcao | No navegador, o Balcão da Defensoria coloca você no atendimento inicial, num plantão de quatro dias. É também o jeito de o servidor novo conhecer como a Defensoria funciona.
+09_marta | A Defensora Marta apresenta o painel do dia, as missões e a fila de quem espera.
+10_ouvir | Você escuta a pessoa, faz até três perguntas e marca na ficha do SOLAR o que decide o caso.
+11_cuidado | Mas cuidado: pergunta que julga custa confiança.
+12_carimbo | Depois, carimbe a providência com um clique ou com as teclas de um a cinco. O jogo mostra se você acertou e explica por quê.
+13_termo | No Termo da Defensoria, a ficha traz uma pista e você tem seis tentativas para descobrir a palavra, no teclado ou na tela do celular.
+14_saiba | Acertou? O "Você sabia?" explica o termo. Tem um desafio por dia, igual para todos, e o treino à vontade.
+15_fecho | DPE Play. Conhecer seus direitos também é brincadeira.

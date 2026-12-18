@@ -1,0 +1,5323 @@
+{
+ "/pntp/painel/resumo": {
+  "avaliacao": {
+   "id": 12,
+   "finalizada_em": "2026-11-10T10:12:00-04:00",
+   "validada_em": "2026-11-11T15:40:00-04:00"
+  },
+  "indice_ponderado": "89.30",
+  "nivel_transparencia": "Ouro",
+  "essenciais_100pct": true,
+  "criterios_total": 71,
+  "criterios_nao_conformes": 15,
+  "itens_atendem": 118,
+  "itens_nao_atendem": 19,
+  "itens_total": 137,
+  "dimensoes": [
+   {
+    "dimensao": "Informações Prioritárias",
+    "criterios": 4,
+    "itens_atendem": 4,
+    "itens_total": 4,
+    "percentual": "100.00",
+    "score_ponderado": "100.00"
+   },
+   {
+    "dimensao": "Informações Institucionais",
+    "criterios": 8,
+    "itens_atendem": 11,
+    "itens_total": 12,
+    "percentual": "91.67",
+    "score_ponderado": "94.44"
+   },
+   {
+    "dimensao": "Despesa",
+    "criterios": 6,
+    "itens_atendem": 17,
+    "itens_total": 21,
+    "percentual": "80.95",
+    "score_ponderado": "84.38"
+   },
+   {
+    "dimensao": "Convênios e Transferências",
+    "criterios": 3,
+    "itens_atendem": 8,
+    "itens_total": 8,
+    "percentual": "100.00",
+    "score_ponderado": "100.00"
+   },
+   {
+    "dimensao": "Recursos Humanos",
+    "criterios": 7,
+    "itens_atendem": 15,
+    "itens_total": 18,
+    "percentual": "83.33",
+    "score_ponderado": "89.83"
+   },
+   {
+    "dimensao": "Diárias",
+    "criterios": 2,
+    "itens_atendem": 5,
+    "itens_total": 6,
+    "percentual": "83.33",
+    "score_ponderado": "83.33"
+   },
+   {
+    "dimensao": "Licitações",
+    "criterios": 8,
+    "itens_atendem": 13,
+    "itens_total": 16,
+    "percentual": "81.25",
+    "score_ponderado": "86.79"
+   },
+   {
+    "dimensao": "Contratos",
+    "criterios": 4,
+    "itens_atendem": 11,
+    "itens_total": 12,
+    "percentual": "91.67",
+    "score_ponderado": "93.02"
+   },
+   {
+    "dimensao": "Planejamento e Prestação de Contas",
+    "criterios": 5,
+    "itens_atendem": 8,
+    "itens_total": 10,
+    "percentual": "80.00",
+    "score_ponderado": "82.35"
+   },
+   {
+    "dimensao": "Serviço de Informação ao Cidadão",
+    "criterios": 8,
+    "itens_atendem": 8,
+    "itens_total": 11,
+    "percentual": "72.73",
+    "score_ponderado": "78.79"
+   },
+   {
+    "dimensao": "Acessibilidade",
+    "criterios": 5,
+    "itens_atendem": 5,
+    "itens_total": 5,
+    "percentual": "100.00",
+    "score_ponderado": "100.00"
+   },
+   {
+    "dimensao": "Ouvidoria",
+    "criterios": 3,
+    "itens_atendem": 4,
+    "itens_total": 4,
+    "percentual": "100.00",
+    "score_ponderado": "100.00"
+   },
+   {
+    "dimensao": "LGPD e Governo Digital",
+    "criterios": 4,
+    "itens_atendem": 3,
+    "itens_total": 4,
+    "percentual": "75.00",
+    "score_ponderado": "80.00"
+   },
+   {
+    "dimensao": "Atividades Finalísticas",
+    "criterios": 4,
+    "itens_atendem": 6,
+    "itens_total": 6,
+    "percentual": "100.00",
+    "score_ponderado": "100.00"
+   }
+  ]
+ },
+ "/pntp/criterios": [
+  {
+   "id": "1.1",
+   "dimensao": "Informações Prioritárias",
+   "descricao": "Possui sítio oficial próprio na internet?",
+   "classificacao": "Essencial",
+   "peso_criterio": "2.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": true,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 6,
+     "unidade": "Diretoria de Tecnologia da Informação",
+     "funcao": "Tecnologia da informação",
+     "atribuicoes": "Mantém o portal da transparência, acessibilidade e serviços digitais."
+    }
+   ]
+  },
+  {
+   "id": "1.2",
+   "dimensao": "Informações Prioritárias",
+   "descricao": "Possui portal da transparência próprio ou compartilhado na internet?",
+   "classificacao": "Essencial",
+   "peso_criterio": "2.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 6,
+     "unidade": "Diretoria de Tecnologia da Informação",
+     "funcao": "Tecnologia da informação",
+     "atribuicoes": "Mantém o portal da transparência, acessibilidade e serviços digitais."
+    }
+   ]
+  },
+  {
+   "id": "1.3",
+   "dimensao": "Informações Prioritárias",
+   "descricao": "O acesso ao portal da transparência está visível na capa do site?",
+   "classificacao": "Essencial",
+   "peso_criterio": "2.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 5,
+     "unidade": "Assessoria de Comunicação",
+     "funcao": "Comunicação institucional",
+     "atribuicoes": "Mantém o sítio institucional, redes sociais e materiais informativos."
+    }
+   ]
+  },
+  {
+   "id": "1.4",
+   "dimensao": "Informações Prioritárias",
+   "descricao": "O site e o portal de transparência contêm ferramenta de pesquisa de conteúdo que permita o acesso à informação?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 6,
+     "unidade": "Diretoria de Tecnologia da Informação",
+     "funcao": "Tecnologia da informação",
+     "atribuicoes": "Mantém o portal da transparência, acessibilidade e serviços digitais."
+    }
+   ]
+  },
+  {
+   "id": "2.1",
+   "dimensao": "Informações Institucionais",
+   "descricao": "Divulga a sua estrutura organizacional e a norma que a institui ou altera?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 8,
+     "unidade": "Gabinete da Defensoria Pública-Geral",
+     "funcao": "Gabinete",
+     "atribuicoes": "Publica atos normativos, estrutura e planejamento estratégico."
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "dimensao": "Informações Institucionais",
+   "descricao": "Divulga as competências e atribuições do órgão?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 8,
+     "unidade": "Gabinete da Defensoria Pública-Geral",
+     "funcao": "Gabinete",
+     "atribuicoes": "Publica atos normativos, estrutura e planejamento estratégico."
+    }
+   ]
+  },
+  {
+   "id": "2.3",
+   "dimensao": "Informações Institucionais",
+   "descricao": "Identifica o nome dos atuais responsáveis pela gestão do órgão?",
+   "classificacao": "Essencial",
+   "peso_criterio": "2.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 8,
+     "unidade": "Gabinete da Defensoria Pública-Geral",
+     "funcao": "Gabinete",
+     "atribuicoes": "Publica atos normativos, estrutura e planejamento estratégico."
+    }
+   ]
+  },
+  {
+   "id": "2.4",
+   "dimensao": "Informações Institucionais",
+   "descricao": "Divulga os endereços, telefones e e-mails institucionais atuais?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 5,
+     "unidade": "Assessoria de Comunicação",
+     "funcao": "Comunicação institucional",
+     "atribuicoes": "Mantém o sítio institucional, redes sociais e materiais informativos."
+    }
+   ]
+  },
+  {
+   "id": "2.5",
+   "dimensao": "Informações Institucionais",
+   "descricao": "Divulga o horário de atendimento?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 5,
+     "unidade": "Assessoria de Comunicação",
+     "funcao": "Comunicação institucional",
+     "atribuicoes": "Mantém o sítio institucional, redes sociais e materiais informativos."
+    }
+   ]
+  },
+  {
+   "id": "2.6",
+   "dimensao": "Informações Institucionais",
+   "descricao": "Divulga os atos normativos próprios?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Série Histórica",
+    "Filtros de Pesquisa"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 8,
+     "unidade": "Gabinete da Defensoria Pública-Geral",
+     "funcao": "Gabinete",
+     "atribuicoes": "Publica atos normativos, estrutura e planejamento estratégico."
+    }
+   ]
+  },
+  {
+   "id": "2.7",
+   "dimensao": "Informações Institucionais",
+   "descricao": "Divulga as perguntas e respostas mais frequentes sobre as atividades do órgão?",
+   "classificacao": "Recomendada",
+   "peso_criterio": "1.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 4,
+     "unidade": "Ouvidoria-Geral",
+     "funcao": "Ouvidoria e SIC",
+     "atribuicoes": "Atende pedidos de acesso à informação e manifestações."
+    }
+   ]
+  },
+  {
+   "id": "2.8",
+   "dimensao": "Informações Institucionais",
+   "descricao": "Participa de redes sociais e apresenta, no sítio institucional, link de acesso ao seu perfil?",
+   "classificacao": "Recomendada",
+   "peso_criterio": "1.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 5,
+     "unidade": "Assessoria de Comunicação",
+     "funcao": "Comunicação institucional",
+     "atribuicoes": "Mantém o sítio institucional, redes sociais e materiais informativos."
+    }
+   ]
+  },
+  {
+   "id": "3.1",
+   "dimensao": "Despesa",
+   "descricao": "Divulga o total das despesas empenhadas, liquidadas e pagas?",
+   "classificacao": "Essencial",
+   "peso_criterio": "2.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade",
+    "Série Histórica",
+    "Gravação de Relatórios",
+    "Filtros de Pesquisa"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 1,
+     "unidade": "Diretoria de Planejamento e Orçamento",
+     "funcao": "Gestão orçamentária e financeira",
+     "atribuicoes": "Publica a execução orçamentária, balanços e relatórios fiscais."
+    }
+   ]
+  },
+  {
+   "id": "3.2",
+   "dimensao": "Despesa",
+   "descricao": "Divulga as despesas por classificação orçamentária?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade",
+    "Série Histórica",
+    "Gravação de Relatórios"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 1,
+     "unidade": "Diretoria de Planejamento e Orçamento",
+     "funcao": "Gestão orçamentária e financeira",
+     "atribuicoes": "Publica a execução orçamentária, balanços e relatórios fiscais."
+    }
+   ]
+  },
+  {
+   "id": "3.3",
+   "dimensao": "Despesa",
+   "descricao": "Possibilita a consulta de empenhos com o credor, o bem ou serviço e o procedimento licitatório de origem?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade",
+    "Série Histórica",
+    "Gravação de Relatórios",
+    "Filtros de Pesquisa"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 1,
+     "unidade": "Diretoria de Planejamento e Orçamento",
+     "funcao": "Gestão orçamentária e financeira",
+     "atribuicoes": "Publica a execução orçamentária, balanços e relatórios fiscais."
+    }
+   ]
+  },
+  {
+   "id": "3.4",
+   "dimensao": "Despesa",
+   "descricao": "Publica a relação das aquisições de bens, com preço unitário, quantidade, fornecedor e valor total?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade",
+    "Gravação de Relatórios"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 2,
+     "unidade": "Coordenação de Licitações e Contratos",
+     "funcao": "Compras e contratações",
+     "atribuicoes": "Publica licitações, dispensas, atas e contratos com aditivos."
+    }
+   ]
+  },
+  {
+   "id": "3.5",
+   "dimensao": "Despesa",
+   "descricao": "Publica informações sobre despesas de patrocínio?",
+   "classificacao": "Recomendada",
+   "peso_criterio": "1.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Série Histórica"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 5,
+     "unidade": "Assessoria de Comunicação",
+     "funcao": "Comunicação institucional",
+     "atribuicoes": "Mantém o sítio institucional, redes sociais e materiais informativos."
+    }
+   ]
+  },
+  {
+   "id": "3.6",
+   "dimensao": "Despesa",
+   "descricao": "Publica informações detalhadas sobre a execução dos contratos de publicidade?",
+   "classificacao": "Recomendada",
+   "peso_criterio": "1.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 5,
+     "unidade": "Assessoria de Comunicação",
+     "funcao": "Comunicação institucional",
+     "atribuicoes": "Mantém o sítio institucional, redes sociais e materiais informativos."
+    }
+   ]
+  },
+  {
+   "id": "4.1",
+   "dimensao": "Convênios e Transferências",
+   "descricao": "Divulga as transferências recebidas a partir da informação da receita?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade",
+    "Série Histórica"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 1,
+     "unidade": "Diretoria de Planejamento e Orçamento",
+     "funcao": "Gestão orçamentária e financeira",
+     "atribuicoes": "Publica a execução orçamentária, balanços e relatórios fiscais."
+    }
+   ]
+  },
+  {
+   "id": "4.2",
+   "dimensao": "Convênios e Transferências",
+   "descricao": "Divulga as transferências realizadas a partir da informação da despesa?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade",
+    "Série Histórica"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 1,
+     "unidade": "Diretoria de Planejamento e Orçamento",
+     "funcao": "Gestão orçamentária e financeira",
+     "atribuicoes": "Publica a execução orçamentária, balanços e relatórios fiscais."
+    }
+   ]
+  },
+  {
+   "id": "4.3",
+   "dimensao": "Convênios e Transferências",
+   "descricao": "Divulga os acordos firmados sem transferência de recursos, com partes, objeto e obrigações?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 8,
+     "unidade": "Gabinete da Defensoria Pública-Geral",
+     "funcao": "Gabinete",
+     "atribuicoes": "Publica atos normativos, estrutura e planejamento estratégico."
+    }
+   ]
+  },
+  {
+   "id": "5.1",
+   "dimensao": "Recursos Humanos",
+   "descricao": "Divulga a relação nominal de servidores e membros, com cargos, lotações e datas de admissão ou exoneração?",
+   "classificacao": "Essencial",
+   "peso_criterio": "2.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade",
+    "Série Histórica",
+    "Gravação de Relatórios",
+    "Filtros de Pesquisa"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 3,
+     "unidade": "Diretoria de Gestão de Pessoas",
+     "funcao": "Gestão de pessoas",
+     "atribuicoes": "Publica quadro de pessoal, remuneração, estagiários e concursos."
+    }
+   ]
+  },
+  {
+   "id": "5.2",
+   "dimensao": "Recursos Humanos",
+   "descricao": "Divulga a remuneração nominal de cada servidor e membro?",
+   "classificacao": "Essencial",
+   "peso_criterio": "2.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade",
+    "Série Histórica",
+    "Gravação de Relatórios",
+    "Filtros de Pesquisa"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 3,
+     "unidade": "Diretoria de Gestão de Pessoas",
+     "funcao": "Gestão de pessoas",
+     "atribuicoes": "Publica quadro de pessoal, remuneração, estagiários e concursos."
+    }
+   ]
+  },
+  {
+   "id": "5.3",
+   "dimensao": "Recursos Humanos",
+   "descricao": "Divulga tabela com o padrão remuneratório dos cargos e funções?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 3,
+     "unidade": "Diretoria de Gestão de Pessoas",
+     "funcao": "Gestão de pessoas",
+     "atribuicoes": "Publica quadro de pessoal, remuneração, estagiários e concursos."
+    }
+   ]
+  },
+  {
+   "id": "5.4",
+   "dimensao": "Recursos Humanos",
+   "descricao": "Divulga a lista de seus estagiários?",
+   "classificacao": "Recomendada",
+   "peso_criterio": "1.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 3,
+     "unidade": "Diretoria de Gestão de Pessoas",
+     "funcao": "Gestão de pessoas",
+     "atribuicoes": "Publica quadro de pessoal, remuneração, estagiários e concursos."
+    }
+   ]
+  },
+  {
+   "id": "5.5",
+   "dimensao": "Recursos Humanos",
+   "descricao": "Publica a lista dos terceirizados que prestam serviços ao órgão?",
+   "classificacao": "Recomendada",
+   "peso_criterio": "1.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 2,
+     "unidade": "Coordenação de Licitações e Contratos",
+     "funcao": "Compras e contratações",
+     "atribuicoes": "Publica licitações, dispensas, atas e contratos com aditivos."
+    }
+   ]
+  },
+  {
+   "id": "5.6",
+   "dimensao": "Recursos Humanos",
+   "descricao": "Divulga a íntegra dos editais de concursos e seleções públicas?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Série Histórica"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 3,
+     "unidade": "Diretoria de Gestão de Pessoas",
+     "funcao": "Gestão de pessoas",
+     "atribuicoes": "Publica quadro de pessoal, remuneração, estagiários e concursos."
+    }
+   ]
+  },
+  {
+   "id": "5.7",
+   "dimensao": "Recursos Humanos",
+   "descricao": "Divulga os demais atos dos concursos públicos e processos seletivos?",
+   "classificacao": "Recomendada",
+   "peso_criterio": "1.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 3,
+     "unidade": "Diretoria de Gestão de Pessoas",
+     "funcao": "Gestão de pessoas",
+     "atribuicoes": "Publica quadro de pessoal, remuneração, estagiários e concursos."
+    }
+   ]
+  },
+  {
+   "id": "6.1",
+   "dimensao": "Diárias",
+   "descricao": "Divulga beneficiário, valor, número de diárias, período, motivo e destino de cada afastamento?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade",
+    "Série Histórica",
+    "Gravação de Relatórios",
+    "Filtros de Pesquisa"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 1,
+     "unidade": "Diretoria de Planejamento e Orçamento",
+     "funcao": "Gestão orçamentária e financeira",
+     "atribuicoes": "Publica a execução orçamentária, balanços e relatórios fiscais."
+    }
+   ]
+  },
+  {
+   "id": "6.2",
+   "dimensao": "Diárias",
+   "descricao": "Divulga a tabela de valores das diárias dentro e fora do Estado?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 1,
+     "unidade": "Diretoria de Planejamento e Orçamento",
+     "funcao": "Gestão orçamentária e financeira",
+     "atribuicoes": "Publica a execução orçamentária, balanços e relatórios fiscais."
+    }
+   ]
+  },
+  {
+   "id": "7.1",
+   "dimensao": "Licitações",
+   "descricao": "Divulga a relação das licitações em ordem sequencial?",
+   "classificacao": "Essencial",
+   "peso_criterio": "2.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade",
+    "Série Histórica",
+    "Gravação de Relatórios",
+    "Filtros de Pesquisa"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 2,
+     "unidade": "Coordenação de Licitações e Contratos",
+     "funcao": "Compras e contratações",
+     "atribuicoes": "Publica licitações, dispensas, atas e contratos com aditivos."
+    }
+   ]
+  },
+  {
+   "id": "7.2",
+   "dimensao": "Licitações",
+   "descricao": "Divulga a íntegra dos editais de licitação?",
+   "classificacao": "Essencial",
+   "peso_criterio": "2.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 2,
+     "unidade": "Coordenação de Licitações e Contratos",
+     "funcao": "Compras e contratações",
+     "atribuicoes": "Publica licitações, dispensas, atas e contratos com aditivos."
+    }
+   ]
+  },
+  {
+   "id": "7.3",
+   "dimensao": "Licitações",
+   "descricao": "Divulga a íntegra dos demais documentos das fases interna e externa das licitações?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 2,
+     "unidade": "Coordenação de Licitações e Contratos",
+     "funcao": "Compras e contratações",
+     "atribuicoes": "Publica licitações, dispensas, atas e contratos com aditivos."
+    }
+   ]
+  },
+  {
+   "id": "7.4",
+   "dimensao": "Licitações",
+   "descricao": "Divulga a íntegra dos processos de dispensa e inexigibilidade?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade",
+    "Série Histórica"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 2,
+     "unidade": "Coordenação de Licitações e Contratos",
+     "funcao": "Compras e contratações",
+     "atribuicoes": "Publica licitações, dispensas, atas e contratos com aditivos."
+    }
+   ]
+  },
+  {
+   "id": "7.5",
+   "dimensao": "Licitações",
+   "descricao": "Divulga a íntegra das atas de adesão ao Sistema de Registro de Preços?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 2,
+     "unidade": "Coordenação de Licitações e Contratos",
+     "funcao": "Compras e contratações",
+     "atribuicoes": "Publica licitações, dispensas, atas e contratos com aditivos."
+    }
+   ]
+  },
+  {
+   "id": "7.6",
+   "dimensao": "Licitações",
+   "descricao": "Divulga o plano de contratações anual?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 2,
+     "unidade": "Coordenação de Licitações e Contratos",
+     "funcao": "Compras e contratações",
+     "atribuicoes": "Publica licitações, dispensas, atas e contratos com aditivos."
+    }
+   ]
+  },
+  {
+   "id": "7.7",
+   "dimensao": "Licitações",
+   "descricao": "Divulga a relação de licitantes e contratados sancionados administrativamente?",
+   "classificacao": "Recomendada",
+   "peso_criterio": "1.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 2,
+     "unidade": "Coordenação de Licitações e Contratos",
+     "funcao": "Compras e contratações",
+     "atribuicoes": "Publica licitações, dispensas, atas e contratos com aditivos."
+    }
+   ]
+  },
+  {
+   "id": "7.8",
+   "dimensao": "Licitações",
+   "descricao": "Divulga o regulamento interno de licitações e contratos?",
+   "classificacao": "Recomendada",
+   "peso_criterio": "1.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 2,
+     "unidade": "Coordenação de Licitações e Contratos",
+     "funcao": "Compras e contratações",
+     "atribuicoes": "Publica licitações, dispensas, atas e contratos com aditivos."
+    }
+   ]
+  },
+  {
+   "id": "8.1",
+   "dimensao": "Contratos",
+   "descricao": "Divulga a relação dos contratos celebrados em ordem sequencial?",
+   "classificacao": "Essencial",
+   "peso_criterio": "2.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade",
+    "Série Histórica",
+    "Gravação de Relatórios",
+    "Filtros de Pesquisa"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 2,
+     "unidade": "Coordenação de Licitações e Contratos",
+     "funcao": "Compras e contratações",
+     "atribuicoes": "Publica licitações, dispensas, atas e contratos com aditivos."
+    }
+   ]
+  },
+  {
+   "id": "8.2",
+   "dimensao": "Contratos",
+   "descricao": "Divulga o inteiro teor dos contratos e dos respectivos termos aditivos?",
+   "classificacao": "Essencial",
+   "peso_criterio": "2.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 2,
+     "unidade": "Coordenação de Licitações e Contratos",
+     "funcao": "Compras e contratações",
+     "atribuicoes": "Publica licitações, dispensas, atas e contratos com aditivos."
+    }
+   ]
+  },
+  {
+   "id": "8.3",
+   "dimensao": "Contratos",
+   "descricao": "Divulga a relação dos fiscais de cada contrato vigente e encerrado?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 2,
+     "unidade": "Coordenação de Licitações e Contratos",
+     "funcao": "Compras e contratações",
+     "atribuicoes": "Publica licitações, dispensas, atas e contratos com aditivos."
+    }
+   ]
+  },
+  {
+   "id": "8.4",
+   "dimensao": "Contratos",
+   "descricao": "Divulga a ordem cronológica dos pagamentos e as justificativas de eventual alteração?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade",
+    "Série Histórica"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 1,
+     "unidade": "Diretoria de Planejamento e Orçamento",
+     "funcao": "Gestão orçamentária e financeira",
+     "atribuicoes": "Publica a execução orçamentária, balanços e relatórios fiscais."
+    }
+   ]
+  },
+  {
+   "id": "9.1",
+   "dimensao": "Planejamento e Prestação de Contas",
+   "descricao": "Publica a prestação de contas do ano anterior (balanço geral)?",
+   "classificacao": "Essencial",
+   "peso_criterio": "2.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Série Histórica"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 7,
+     "unidade": "Controladoria Interna",
+     "funcao": "Controle interno",
+     "atribuicoes": "Acompanha a prestação de contas e as decisões do Tribunal de Contas."
+    }
+   ]
+  },
+  {
+   "id": "9.2",
+   "dimensao": "Planejamento e Prestação de Contas",
+   "descricao": "Divulga o relatório de gestão ou de atividades?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Série Histórica"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 7,
+     "unidade": "Controladoria Interna",
+     "funcao": "Controle interno",
+     "atribuicoes": "Acompanha a prestação de contas e as decisões do Tribunal de Contas."
+    }
+   ]
+  },
+  {
+   "id": "9.3",
+   "dimensao": "Planejamento e Prestação de Contas",
+   "descricao": "Divulga a íntegra da decisão do Tribunal de Contas sobre as contas do órgão?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Série Histórica"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 7,
+     "unidade": "Controladoria Interna",
+     "funcao": "Controle interno",
+     "atribuicoes": "Acompanha a prestação de contas e as decisões do Tribunal de Contas."
+    }
+   ]
+  },
+  {
+   "id": "9.4",
+   "dimensao": "Planejamento e Prestação de Contas",
+   "descricao": "Divulga o Relatório de Gestão Fiscal (RGF)?",
+   "classificacao": "Essencial",
+   "peso_criterio": "2.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade",
+    "Série Histórica"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 1,
+     "unidade": "Diretoria de Planejamento e Orçamento",
+     "funcao": "Gestão orçamentária e financeira",
+     "atribuicoes": "Publica a execução orçamentária, balanços e relatórios fiscais."
+    }
+   ]
+  },
+  {
+   "id": "9.5",
+   "dimensao": "Planejamento e Prestação de Contas",
+   "descricao": "Divulga o planejamento estratégico institucional?",
+   "classificacao": "Recomendada",
+   "peso_criterio": "1.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 8,
+     "unidade": "Gabinete da Defensoria Pública-Geral",
+     "funcao": "Gabinete",
+     "atribuicoes": "Publica atos normativos, estrutura e planejamento estratégico."
+    }
+   ]
+  },
+  {
+   "id": "10.1",
+   "dimensao": "Serviço de Informação ao Cidadão",
+   "descricao": "Existe o Serviço de Informação ao Cidadão (SIC) no sítio institucional?",
+   "classificacao": "Essencial",
+   "peso_criterio": "2.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 4,
+     "unidade": "Ouvidoria-Geral",
+     "funcao": "Ouvidoria e SIC",
+     "atribuicoes": "Atende pedidos de acesso à informação e manifestações."
+    }
+   ]
+  },
+  {
+   "id": "10.2",
+   "dimensao": "Serviço de Informação ao Cidadão",
+   "descricao": "Indica a unidade responsável pelo SIC?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 4,
+     "unidade": "Ouvidoria-Geral",
+     "funcao": "Ouvidoria e SIC",
+     "atribuicoes": "Atende pedidos de acesso à informação e manifestações."
+    }
+   ]
+  },
+  {
+   "id": "10.3",
+   "dimensao": "Serviço de Informação ao Cidadão",
+   "descricao": "Indica o endereço, o telefone e o horário de funcionamento do SIC?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 4,
+     "unidade": "Ouvidoria-Geral",
+     "funcao": "Ouvidoria e SIC",
+     "atribuicoes": "Atende pedidos de acesso à informação e manifestações."
+    }
+   ]
+  },
+  {
+   "id": "10.4",
+   "dimensao": "Serviço de Informação ao Cidadão",
+   "descricao": "Permite o envio de pedidos de informação de forma eletrônica (e-SIC)?",
+   "classificacao": "Essencial",
+   "peso_criterio": "2.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 4,
+     "unidade": "Ouvidoria-Geral",
+     "funcao": "Ouvidoria e SIC",
+     "atribuicoes": "Atende pedidos de acesso à informação e manifestações."
+    },
+    {
+     "id": 6,
+     "unidade": "Diretoria de Tecnologia da Informação",
+     "funcao": "Tecnologia da informação",
+     "atribuicoes": "Mantém o portal da transparência, acessibilidade e serviços digitais."
+    }
+   ]
+  },
+  {
+   "id": "10.5",
+   "dimensao": "Serviço de Informação ao Cidadão",
+   "descricao": "Permite o acompanhamento dos pedidos de informação?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 4,
+     "unidade": "Ouvidoria-Geral",
+     "funcao": "Ouvidoria e SIC",
+     "atribuicoes": "Atende pedidos de acesso à informação e manifestações."
+    }
+   ]
+  },
+  {
+   "id": "10.6",
+   "dimensao": "Serviço de Informação ao Cidadão",
+   "descricao": "Divulga o instrumento normativo próprio que regulamenta a LAI?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 8,
+     "unidade": "Gabinete da Defensoria Pública-Geral",
+     "funcao": "Gabinete",
+     "atribuicoes": "Publica atos normativos, estrutura e planejamento estratégico."
+    }
+   ]
+  },
+  {
+   "id": "10.7",
+   "dimensao": "Serviço de Informação ao Cidadão",
+   "descricao": "Divulga o relatório estatístico anual dos pedidos de acesso à informação?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade",
+    "Série Histórica"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 4,
+     "unidade": "Ouvidoria-Geral",
+     "funcao": "Ouvidoria e SIC",
+     "atribuicoes": "Atende pedidos de acesso à informação e manifestações."
+    }
+   ]
+  },
+  {
+   "id": "10.8",
+   "dimensao": "Serviço de Informação ao Cidadão",
+   "descricao": "Divulga a lista de documentos classificados em cada grau de sigilo?",
+   "classificacao": "Recomendada",
+   "peso_criterio": "1.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 4,
+     "unidade": "Ouvidoria-Geral",
+     "funcao": "Ouvidoria e SIC",
+     "atribuicoes": "Atende pedidos de acesso à informação e manifestações."
+    }
+   ]
+  },
+  {
+   "id": "11.1",
+   "dimensao": "Acessibilidade",
+   "descricao": "O site e o portal contêm o símbolo de acessibilidade em destaque?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 6,
+     "unidade": "Diretoria de Tecnologia da Informação",
+     "funcao": "Tecnologia da informação",
+     "atribuicoes": "Mantém o portal da transparência, acessibilidade e serviços digitais."
+    }
+   ]
+  },
+  {
+   "id": "11.2",
+   "dimensao": "Acessibilidade",
+   "descricao": "O site e o portal exibem o caminho das páginas percorridas pelo usuário?",
+   "classificacao": "Recomendada",
+   "peso_criterio": "1.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 6,
+     "unidade": "Diretoria de Tecnologia da Informação",
+     "funcao": "Tecnologia da informação",
+     "atribuicoes": "Mantém o portal da transparência, acessibilidade e serviços digitais."
+    }
+   ]
+  },
+  {
+   "id": "11.3",
+   "dimensao": "Acessibilidade",
+   "descricao": "O site e o portal contêm opção de alto contraste?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 6,
+     "unidade": "Diretoria de Tecnologia da Informação",
+     "funcao": "Tecnologia da informação",
+     "atribuicoes": "Mantém o portal da transparência, acessibilidade e serviços digitais."
+    }
+   ]
+  },
+  {
+   "id": "11.4",
+   "dimensao": "Acessibilidade",
+   "descricao": "O site e o portal contêm ferramenta de redimensionamento de texto?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 6,
+     "unidade": "Diretoria de Tecnologia da Informação",
+     "funcao": "Tecnologia da informação",
+     "atribuicoes": "Mantém o portal da transparência, acessibilidade e serviços digitais."
+    }
+   ]
+  },
+  {
+   "id": "11.5",
+   "dimensao": "Acessibilidade",
+   "descricao": "O site e o portal contêm mapa do site?",
+   "classificacao": "Recomendada",
+   "peso_criterio": "1.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 6,
+     "unidade": "Diretoria de Tecnologia da Informação",
+     "funcao": "Tecnologia da informação",
+     "atribuicoes": "Mantém o portal da transparência, acessibilidade e serviços digitais."
+    }
+   ]
+  },
+  {
+   "id": "12.1",
+   "dimensao": "Ouvidoria",
+   "descricao": "Há informações sobre o atendimento presencial da Ouvidoria (endereço, telefone e horário)?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 4,
+     "unidade": "Ouvidoria-Geral",
+     "funcao": "Ouvidoria e SIC",
+     "atribuicoes": "Atende pedidos de acesso à informação e manifestações."
+    }
+   ]
+  },
+  {
+   "id": "12.2",
+   "dimensao": "Ouvidoria",
+   "descricao": "Há canal eletrônico de acesso à Ouvidoria?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 4,
+     "unidade": "Ouvidoria-Geral",
+     "funcao": "Ouvidoria e SIC",
+     "atribuicoes": "Atende pedidos de acesso à informação e manifestações."
+    }
+   ]
+  },
+  {
+   "id": "12.3",
+   "dimensao": "Ouvidoria",
+   "descricao": "Divulga a Carta de Serviços ao Usuário?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 4,
+     "unidade": "Ouvidoria-Geral",
+     "funcao": "Ouvidoria e SIC",
+     "atribuicoes": "Atende pedidos de acesso à informação e manifestações."
+    },
+    {
+     "id": 5,
+     "unidade": "Assessoria de Comunicação",
+     "funcao": "Comunicação institucional",
+     "atribuicoes": "Mantém o sítio institucional, redes sociais e materiais informativos."
+    }
+   ]
+  },
+  {
+   "id": "13.1",
+   "dimensao": "LGPD e Governo Digital",
+   "descricao": "Identifica o encarregado pelo tratamento de dados pessoais e divulga o seu contato?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 6,
+     "unidade": "Diretoria de Tecnologia da Informação",
+     "funcao": "Tecnologia da informação",
+     "atribuicoes": "Mantém o portal da transparência, acessibilidade e serviços digitais."
+    }
+   ]
+  },
+  {
+   "id": "13.2",
+   "dimensao": "LGPD e Governo Digital",
+   "descricao": "Publica a política de privacidade e proteção de dados?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 6,
+     "unidade": "Diretoria de Tecnologia da Informação",
+     "funcao": "Tecnologia da informação",
+     "atribuicoes": "Mantém o portal da transparência, acessibilidade e serviços digitais."
+    }
+   ]
+  },
+  {
+   "id": "13.3",
+   "dimensao": "LGPD e Governo Digital",
+   "descricao": "Permite a demanda e o acesso a serviços públicos por meio digital?",
+   "classificacao": "Recomendada",
+   "peso_criterio": "1.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 6,
+     "unidade": "Diretoria de Tecnologia da Informação",
+     "funcao": "Tecnologia da informação",
+     "atribuicoes": "Mantém o portal da transparência, acessibilidade e serviços digitais."
+    }
+   ]
+  },
+  {
+   "id": "13.4",
+   "dimensao": "LGPD e Governo Digital",
+   "descricao": "Regulamenta a Lei nº 14.129/2021 (Governo Digital) e publica a regulamentação?",
+   "classificacao": "Recomendada",
+   "peso_criterio": "1.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 8,
+     "unidade": "Gabinete da Defensoria Pública-Geral",
+     "funcao": "Gabinete",
+     "atribuicoes": "Publica atos normativos, estrutura e planejamento estratégico."
+    }
+   ]
+  },
+  {
+   "id": "14.1",
+   "dimensao": "Atividades Finalísticas",
+   "descricao": "Divulga os serviços prestados, com os requisitos e documentos necessários para o atendimento?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 5,
+     "unidade": "Assessoria de Comunicação",
+     "funcao": "Comunicação institucional",
+     "atribuicoes": "Mantém o sítio institucional, redes sociais e materiais informativos."
+    }
+   ]
+  },
+  {
+   "id": "14.2",
+   "dimensao": "Atividades Finalísticas",
+   "descricao": "Divulga materiais informativos, cartilhas e boletins sobre direitos?",
+   "classificacao": "Recomendada",
+   "peso_criterio": "1.0",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 5,
+     "unidade": "Assessoria de Comunicação",
+     "funcao": "Comunicação institucional",
+     "atribuicoes": "Mantém o sítio institucional, redes sociais e materiais informativos."
+    }
+   ]
+  },
+  {
+   "id": "14.3",
+   "dimensao": "Atividades Finalísticas",
+   "descricao": "Divulga a relação dos núcleos e unidades de atendimento, com endereços?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 5,
+     "unidade": "Assessoria de Comunicação",
+     "funcao": "Comunicação institucional",
+     "atribuicoes": "Mantém o sítio institucional, redes sociais e materiais informativos."
+    }
+   ]
+  },
+  {
+   "id": "14.4",
+   "dimensao": "Atividades Finalísticas",
+   "descricao": "Divulga a escala de plantão?",
+   "classificacao": "Obrigatória",
+   "peso_criterio": "1.5",
+   "peso_dimensao": "1.0",
+   "itens_aplicaveis": [
+    "Atualidade"
+   ],
+   "prejudicial": false,
+   "estrategia_disponibilidade": "links_e_termos",
+   "ciclo": "2026",
+   "texto_cartilha": null,
+   "responsabilidades": [
+    {
+     "id": 8,
+     "unidade": "Gabinete da Defensoria Pública-Geral",
+     "funcao": "Gabinete",
+     "atribuicoes": "Publica atos normativos, estrutura e planejamento estratégico."
+    }
+   ]
+  }
+ ],
+ "/pntp/execucoes/paginadas": {
+  "itens": [
+   {
+    "id": 14,
+    "solicitada_em": "2026-11-27T08:40:00-04:00",
+    "iniciada_em": "2026-11-27T08:41:00-04:00",
+    "finalizada_em": null,
+    "status": "em_andamento",
+    "indice_transparencia": null,
+    "nivel_transparencia": null,
+    "total_criterios_avaliados": 44,
+    "total_atendidos": 41,
+    "validada_em": null,
+    "validado_por_nome": null,
+    "evidencias_bytes": 96000000,
+    "total_nao_verificados": 0,
+    "cancelamento_solicitado": false
+   },
+   {
+    "id": 13,
+    "solicitada_em": "2026-11-24T09:00:00-04:00",
+    "iniciada_em": "2026-11-24T09:02:00-04:00",
+    "finalizada_em": "2026-11-24T10:47:00-04:00",
+    "status": "concluida",
+    "indice_transparencia": "90.47",
+    "nivel_transparencia": "Ouro",
+    "total_criterios_avaliados": 71,
+    "total_atendidos": 64,
+    "validada_em": null,
+    "validado_por_nome": null,
+    "evidencias_bytes": 231000000,
+    "total_nao_verificados": 0,
+    "cancelamento_solicitado": false
+   },
+   {
+    "id": 12,
+    "solicitada_em": "2026-11-10T08:29:00-04:00",
+    "iniciada_em": "2026-11-10T08:30:00-04:00",
+    "finalizada_em": "2026-11-10T10:12:00-04:00",
+    "status": "concluida",
+    "indice_transparencia": "89.30",
+    "nivel_transparencia": "Ouro",
+    "total_criterios_avaliados": 71,
+    "total_atendidos": 63,
+    "validada_em": "2026-11-11T15:40:00-04:00",
+    "validado_por_nome": "Helena Marques Taveira",
+    "evidencias_bytes": 224000000,
+    "total_nao_verificados": 0,
+    "cancelamento_solicitado": false
+   },
+   {
+    "id": 11,
+    "solicitada_em": "2026-10-27T08:58:00-04:00",
+    "iniciada_em": "2026-10-27T09:00:00-04:00",
+    "finalizada_em": "2026-10-27T10:39:00-04:00",
+    "status": "concluida",
+    "indice_transparencia": "82.37",
+    "nivel_transparencia": "Prata",
+    "total_criterios_avaliados": 71,
+    "total_atendidos": 63,
+    "validada_em": "2026-10-28T11:05:00-04:00",
+    "validado_por_nome": "Helena Marques Taveira",
+    "evidencias_bytes": 218000000,
+    "total_nao_verificados": 1,
+    "cancelamento_solicitado": false
+   },
+   {
+    "id": 10,
+    "solicitada_em": "2026-10-20T14:10:00-04:00",
+    "iniciada_em": "2026-10-20T14:11:00-04:00",
+    "finalizada_em": "2026-10-20T14:38:00-04:00",
+    "status": "cancelada",
+    "indice_transparencia": null,
+    "nivel_transparencia": null,
+    "total_criterios_avaliados": 12,
+    "total_atendidos": 11,
+    "validada_em": null,
+    "validado_por_nome": null,
+    "evidencias_bytes": 31000000,
+    "total_nao_verificados": 0,
+    "cancelamento_solicitado": false
+   },
+   {
+    "id": 9,
+    "solicitada_em": "2026-10-13T09:05:00-04:00",
+    "iniciada_em": "2026-10-13T09:06:00-04:00",
+    "finalizada_em": "2026-10-13T10:51:00-04:00",
+    "status": "concluida",
+    "indice_transparencia": "79.15",
+    "nivel_transparencia": "Prata",
+    "total_criterios_avaliados": 71,
+    "total_atendidos": 61,
+    "validada_em": "2026-10-14T16:20:00-04:00",
+    "validado_por_nome": "Rodrigo Albuquerque Lins",
+    "evidencias_bytes": 0,
+    "total_nao_verificados": 0,
+    "cancelamento_solicitado": false
+   },
+   {
+    "id": 8,
+    "solicitada_em": "2026-09-29T08:45:00-04:00",
+    "iniciada_em": "2026-09-29T08:46:00-04:00",
+    "finalizada_em": "2026-09-29T10:30:00-04:00",
+    "status": "concluida",
+    "indice_transparencia": "76.48",
+    "nivel_transparencia": "Prata",
+    "total_criterios_avaliados": 71,
+    "total_atendidos": 59,
+    "validada_em": "2026-09-30T10:12:00-04:00",
+    "validado_por_nome": "Rodrigo Albuquerque Lins",
+    "evidencias_bytes": 0,
+    "total_nao_verificados": 0,
+    "cancelamento_solicitado": false
+   },
+   {
+    "id": 7,
+    "solicitada_em": "2026-09-22T09:00:00-04:00",
+    "iniciada_em": "2026-09-22T09:01:00-04:00",
+    "finalizada_em": "2026-09-22T09:44:00-04:00",
+    "status": "erro",
+    "indice_transparencia": null,
+    "nivel_transparencia": null,
+    "total_criterios_avaliados": 23,
+    "total_atendidos": 20,
+    "validada_em": null,
+    "validado_por_nome": null,
+    "evidencias_bytes": 0,
+    "total_nao_verificados": 0,
+    "cancelamento_solicitado": false
+   },
+   {
+    "id": 6,
+    "solicitada_em": "2026-09-15T09:10:00-04:00",
+    "iniciada_em": "2026-09-15T09:11:00-04:00",
+    "finalizada_em": "2026-09-15T11:02:00-04:00",
+    "status": "concluida",
+    "indice_transparencia": "71.92",
+    "nivel_transparencia": "Intermediário",
+    "total_criterios_avaliados": 71,
+    "total_atendidos": 56,
+    "validada_em": "2026-09-16T14:48:00-04:00",
+    "validado_por_nome": "Helena Marques Taveira",
+    "evidencias_bytes": 0,
+    "total_nao_verificados": 2,
+    "cancelamento_solicitado": false
+   },
+   {
+    "id": 5,
+    "solicitada_em": "2026-09-01T08:50:00-04:00",
+    "iniciada_em": "2026-09-01T08:52:00-04:00",
+    "finalizada_em": "2026-09-01T10:40:00-04:00",
+    "status": "concluida",
+    "indice_transparencia": "68.30",
+    "nivel_transparencia": "Intermediário",
+    "total_criterios_avaliados": 71,
+    "total_atendidos": 54,
+    "validada_em": "2026-09-02T09:30:00-04:00",
+    "validado_por_nome": "Helena Marques Taveira",
+    "evidencias_bytes": 0,
+    "total_nao_verificados": 0,
+    "cancelamento_solicitado": false
+   }
+  ],
+  "pagina": 1,
+  "por_pagina": 10,
+  "total": 14,
+  "total_paginas": 2,
+  "indicadores": {
+   "total": 14,
+   "media_indice_concluidas": "74.18",
+   "concluidas_indice_zero": 0,
+   "ultima_concluida": {
+    "id": 13,
+    "iniciada_em": "2026-11-24T09:02:00-04:00",
+    "indice_transparencia": "90.47"
+   },
+   "em_andamento": {
+    "id": 14,
+    "status": "em_andamento",
+    "solicitada_em": "2026-11-27T08:40:00-04:00",
+    "iniciada_em": "2026-11-27T08:41:00-04:00",
+    "total_criterios_avaliados": 44,
+    "cancelamento_solicitado": false,
+    "worker_sem_sinal_ha_segundos": null
+   }
+  }
+ },
+ "/pntp/execucoes/14/progresso": {
+  "status": "em_andamento",
+  "total_criterios_avaliados": 44,
+  "cancelamento_solicitado": false,
+  "worker_sem_sinal_ha_segundos": null,
+  "diagnostico": {
+   "ultimo_sinal_ha_segundos": 8,
+   "ultimo_criterio_id": "9.2",
+   "ultimo_criterio_ha_segundos": 41,
+   "decorrido_segundos": 1140,
+   "total_nao_verificados": 0
+  }
+ },
+ "/pntp/execucoes/12": {
+  "id": 12,
+  "solicitada_em": "2026-11-10T08:29:00-04:00",
+  "iniciada_em": "2026-11-10T08:30:00-04:00",
+  "finalizada_em": "2026-11-10T10:12:00-04:00",
+  "status": "concluida",
+  "indice_transparencia": "89.30",
+  "nivel_transparencia": "Ouro",
+  "resultados": [
+   {
+    "criterio_id": "1.1",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T08:30:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "1.2",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T08:31:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "1.3",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T08:32:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "1.4",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T08:34:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "2.1",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T08:35:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "2.2",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T08:37:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "2.3",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T08:38:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "2.4",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T08:39:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "2.5",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T08:41:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "2.6",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": true,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": {
+     "explicacao": "Os filtros de pesquisa funcionaram na consulta."
+    },
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-10T08:42:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "2.7",
+    "disponibilidade_atendida": false,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "Não foi encontrada a seção de perguntas frequentes no sítio institucional."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T08:44:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "2.8",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T08:45:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "3.1",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": true,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": {
+     "explicacao": "Os filtros de pesquisa funcionaram na consulta."
+    },
+    "gravacao_atendida": true,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": {
+     "explicacao": "O relatório pode ser baixado em PDF e planilha."
+    },
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-10T08:46:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "3.2",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": false,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": {
+     "explicacao": "O relatório por classificação orçamentária não oferece download em planilha."
+    },
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-10T08:48:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "3.3",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": false,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": {
+     "explicacao": "A consulta de empenhos não permite filtrar por credor."
+    },
+    "gravacao_atendida": true,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": {
+     "explicacao": "O relatório pode ser baixado em PDF e planilha."
+    },
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-10T08:49:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "3.4",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": true,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": {
+     "explicacao": "O relatório pode ser baixado em PDF e planilha."
+    },
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T08:51:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "3.5",
+    "disponibilidade_atendida": false,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "Não foi encontrada página ou relatório com as despesas de patrocínio."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": false,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Item não verificado porque a Disponibilidade não foi atendida."
+    },
+    "avaliado_em": "2026-11-10T08:52:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "3.6",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T08:53:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": "corrigido"
+   },
+   {
+    "criterio_id": "4.1",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-10T08:55:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "4.2",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-10T08:56:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "4.3",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T08:58:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "5.1",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": true,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": {
+     "explicacao": "Os filtros de pesquisa funcionaram na consulta."
+    },
+    "gravacao_atendida": true,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": {
+     "explicacao": "O relatório pode ser baixado em PDF e planilha."
+    },
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-10T08:59:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "5.2",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": true,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": {
+     "explicacao": "Os filtros de pesquisa funcionaram na consulta."
+    },
+    "gravacao_atendida": true,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": {
+     "explicacao": "O relatório pode ser baixado em PDF e planilha."
+    },
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-10T09:00:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "5.3",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:02:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "5.4",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": false,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "A lista de estagiários mais recente é de agosto de 2026.",
+     "dias_desde_a_informacao": 97,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:03:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "5.5",
+    "disponibilidade_atendida": false,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A lista de terceirizados publicada não traz a empresa contratante de cada posto."
+    },
+    "atualidade_atendida": false,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Item não verificado porque a Disponibilidade não foi atendida.",
+     "dias_desde_a_informacao": 97,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:05:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "5.6",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-10T09:06:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "5.7",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:08:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "6.1",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": false,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": {
+     "explicacao": "A consulta de diárias não permite filtrar por período."
+    },
+    "gravacao_atendida": true,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": {
+     "explicacao": "O relatório pode ser baixado em PDF e planilha."
+    },
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-10T09:09:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "6.2",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:10:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "7.1",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": true,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": {
+     "explicacao": "Os filtros de pesquisa funcionaram na consulta."
+    },
+    "gravacao_atendida": true,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": {
+     "explicacao": "O relatório pode ser baixado em PDF e planilha."
+    },
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-10T09:12:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "7.2",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:13:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "7.3",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:15:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "7.4",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": false,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Os processos de dispensa só estão disponíveis a partir de 2025."
+    },
+    "avaliado_em": "2026-11-10T09:16:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "7.5",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:17:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "7.6",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:19:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "7.7",
+    "disponibilidade_atendida": false,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "Não foi encontrada a relação de licitantes e contratados sancionados."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:20:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "7.8",
+    "disponibilidade_atendida": false,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "O regulamento interno de licitações não está publicado no portal."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:22:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "8.1",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": true,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": {
+     "explicacao": "Os filtros de pesquisa funcionaram na consulta."
+    },
+    "gravacao_atendida": true,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": {
+     "explicacao": "O relatório pode ser baixado em PDF e planilha."
+    },
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-10T09:23:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "8.2",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:24:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "8.3",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:26:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "8.4",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": false,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "A ordem cronológica de pagamentos só está disponível a partir de 2025."
+    },
+    "avaliado_em": "2026-11-10T09:27:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "9.1",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-10T09:29:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "9.2",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-10T09:30:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "9.3",
+    "disponibilidade_atendida": false,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A página de prestação de contas não traz a decisão do Tribunal de Contas sobre o exercício de 2025."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": false,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Item não verificado porque a Disponibilidade não foi atendida."
+    },
+    "avaliado_em": "2026-11-10T09:31:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": "regrediu"
+   },
+   {
+    "criterio_id": "9.4",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-10T09:33:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "9.5",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:34:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "10.1",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:36:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "10.2",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:37:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "10.3",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:39:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "10.4",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:40:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "10.5",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:41:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "10.6",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:43:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "10.7",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": false,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "O relatório estatístico mais recente é de 2024.",
+     "dias_desde_a_informacao": 97,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-10T09:44:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "10.8",
+    "disponibilidade_atendida": false,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "Não foi encontrada a lista de documentos classificados por grau de sigilo."
+    },
+    "atualidade_atendida": false,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Item não verificado porque a Disponibilidade não foi atendida.",
+     "dias_desde_a_informacao": 97,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:46:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "11.1",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:47:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "11.2",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:48:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "11.3",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:50:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "11.4",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:51:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "11.5",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:53:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": "corrigido"
+   },
+   {
+    "criterio_id": "12.1",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:54:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "12.2",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:55:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "12.3",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:57:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": "corrigido"
+   },
+   {
+    "criterio_id": "13.1",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T09:58:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "13.2",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T10:00:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "13.3",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T10:01:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "13.4",
+    "disponibilidade_atendida": false,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "Não foi encontrada a norma própria que regulamenta a Lei do Governo Digital."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T10:02:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "14.1",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T10:04:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "14.2",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T10:05:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "14.3",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T10:07:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "14.4",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-10T10:08:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   }
+  ],
+  "validada_em": "2026-11-11T15:40:00-04:00",
+  "validado_por_nome": "Helena Marques Taveira",
+  "observacao_validacao": "Conferida com os setores responsáveis.",
+  "evidencias_bytes": 224000000,
+  "total_nao_verificados": 0,
+  "cancelamento_solicitado": false,
+  "custo_ia": {
+   "custo_usd": "1.8420",
+   "pareceres": 38,
+   "tokens_entrada": 412380,
+   "tokens_saida": 36910,
+   "teto_chamadas": 120
+  },
+  "publicada_no_painel": true,
+  "worker_sem_sinal_ha_segundos": null
+ },
+ "/pntp/execucoes/14": {
+  "id": 14,
+  "solicitada_em": "2026-11-27T08:40:00-04:00",
+  "iniciada_em": "2026-11-27T08:41:00-04:00",
+  "finalizada_em": null,
+  "status": "em_andamento",
+  "indice_transparencia": null,
+  "nivel_transparencia": null,
+  "resultados": [
+   {
+    "criterio_id": "1.1",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:41:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "1.2",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:41:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "1.3",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:41:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "1.4",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:42:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "2.1",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:42:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "2.2",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:43:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "2.3",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:43:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "2.4",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:44:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "2.5",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:44:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "2.6",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": true,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": {
+     "explicacao": "Os filtros de pesquisa funcionaram na consulta."
+    },
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-27T08:44:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "2.7",
+    "disponibilidade_atendida": false,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "Não foi encontrada a seção de perguntas frequentes no sítio institucional."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:45:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "2.8",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:45:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "3.1",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": true,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": {
+     "explicacao": "Os filtros de pesquisa funcionaram na consulta."
+    },
+    "gravacao_atendida": true,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": {
+     "explicacao": "O relatório pode ser baixado em PDF e planilha."
+    },
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-27T08:46:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "3.2",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": true,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": {
+     "explicacao": "O relatório pode ser baixado em PDF e planilha."
+    },
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-27T08:46:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "3.3",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": true,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": {
+     "explicacao": "Os filtros de pesquisa funcionaram na consulta."
+    },
+    "gravacao_atendida": true,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": {
+     "explicacao": "O relatório pode ser baixado em PDF e planilha."
+    },
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-27T08:47:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "3.4",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": true,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": {
+     "explicacao": "O relatório pode ser baixado em PDF e planilha."
+    },
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:47:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "3.5",
+    "disponibilidade_atendida": false,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "Não foi encontrada página ou relatório com as despesas de patrocínio."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": false,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Item não verificado porque a Disponibilidade não foi atendida."
+    },
+    "avaliado_em": "2026-11-27T08:47:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "3.6",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:48:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "4.1",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-27T08:48:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "4.2",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-27T08:49:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "4.3",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:49:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "5.1",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": true,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": {
+     "explicacao": "Os filtros de pesquisa funcionaram na consulta."
+    },
+    "gravacao_atendida": true,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": {
+     "explicacao": "O relatório pode ser baixado em PDF e planilha."
+    },
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-27T08:50:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "5.2",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": true,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": {
+     "explicacao": "Os filtros de pesquisa funcionaram na consulta."
+    },
+    "gravacao_atendida": true,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": {
+     "explicacao": "O relatório pode ser baixado em PDF e planilha."
+    },
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-27T08:50:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "5.3",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:50:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "5.4",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:51:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "5.5",
+    "disponibilidade_atendida": false,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A lista de terceirizados publicada não traz a empresa contratante de cada posto."
+    },
+    "atualidade_atendida": false,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Item não verificado porque a Disponibilidade não foi atendida.",
+     "dias_desde_a_informacao": 97,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:51:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "5.6",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-27T08:52:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "5.7",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:52:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "6.1",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": true,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": {
+     "explicacao": "Os filtros de pesquisa funcionaram na consulta."
+    },
+    "gravacao_atendida": true,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": {
+     "explicacao": "O relatório pode ser baixado em PDF e planilha."
+    },
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-27T08:53:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "6.2",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:53:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "7.1",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": true,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": {
+     "explicacao": "Os filtros de pesquisa funcionaram na consulta."
+    },
+    "gravacao_atendida": true,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": {
+     "explicacao": "O relatório pode ser baixado em PDF e planilha."
+    },
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-27T08:54:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "7.2",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:54:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "7.3",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:54:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "7.4",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-27T08:55:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "7.5",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:55:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "7.6",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:56:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "7.7",
+    "disponibilidade_atendida": false,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "Não foi encontrada a relação de licitantes e contratados sancionados."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:56:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "7.8",
+    "disponibilidade_atendida": false,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "O regulamento interno de licitações não está publicado no portal."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:57:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "8.1",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": true,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": {
+     "explicacao": "Os filtros de pesquisa funcionaram na consulta."
+    },
+    "gravacao_atendida": true,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": {
+     "explicacao": "O relatório pode ser baixado em PDF e planilha."
+    },
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-27T08:57:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "8.2",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:57:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "8.3",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": null,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": null,
+    "avaliado_em": "2026-11-27T08:58:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "8.4",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": true,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": {
+     "explicacao": "Publicação dentro do prazo previsto.",
+     "dias_desde_a_informacao": 12,
+     "dias_tolerancia": 30
+    },
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-27T08:58:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "9.1",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-27T08:59:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   },
+   {
+    "criterio_id": "9.2",
+    "disponibilidade_atendida": true,
+    "verificacao_falhou": false,
+    "evidencia": {
+     "status_http": 200,
+     "explicacao": "A informação exigida foi encontrada na página avaliada."
+    },
+    "atualidade_atendida": null,
+    "atualidade_verificacao_falhou": false,
+    "evidencia_atualidade": null,
+    "filtros_atendido": null,
+    "filtros_verificacao_falhou": false,
+    "evidencia_filtros": null,
+    "gravacao_atendida": null,
+    "gravacao_verificacao_falhou": false,
+    "evidencia_gravacao": null,
+    "serie_historica_atendida": true,
+    "serie_historica_verificacao_falhou": false,
+    "evidencia_serie_historica": {
+     "explicacao": "Há registros dos exercícios anteriores exigidos."
+    },
+    "avaliado_em": "2026-11-27T08:59:00-04:00",
+    "tentativas": 1,
+    "screenshot_path": null,
+    "screenshots": null,
+    "mudanca_desde_ultima": null
+   }
+  ],
+  "validada_em": null,
+  "validado_por_nome": null,
+  "observacao_validacao": null,
+  "evidencias_bytes": 96000000,
+  "total_nao_verificados": 0,
+  "cancelamento_solicitado": false,
+  "custo_ia": null,
+  "publicada_no_painel": false,
+  "worker_sem_sinal_ha_segundos": null
+ }
+}

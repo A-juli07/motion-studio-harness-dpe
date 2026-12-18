@@ -1,0 +1,9 @@
+# Episódio 0 — Abertura. Uma fala por linha: <arquivo> | <texto>.
+01_gancho | Quatro anos. Quatro orçamentos. Uma Defensoria maior.
+02_apresentacao | Em janeiro de 2023, o defensor público Oleno Inácio de Matos assumiu a Defensoria Pública do Estado de Roraima como Defensor Público-Geral.
+03_trajetoria | [PREENCHER com a ASCOM]
+04_primeiro_ato | O primeiro ato da gestão veio logo nos primeiros dias. A Portaria Conjunta número um, de 2023, padronizou os atendimentos na capital e no interior: vinte atendimentos iniciais e vinte retornos por semana.
+05_objetivo | O objetivo era claro: reduzir o tempo de espera e ampliar o acesso à assistência jurídica gratuita.
+06_o_que_vem | Nos próximos minutos, você acompanha, ano a ano, o que foi feito: as leis, os novos prédios, os convênios, os projetos sociais e a atuação nacional à frente do Condege.
+07_comparacao | E, no fim, a comparação entre 2023 e 2026.
+08_transicao | Começando pelo primeiro ano.

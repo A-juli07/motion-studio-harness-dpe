@@ -1,0 +1,280 @@
+{
+ "/contratos/termos-cooperacao": {
+  "itens": [
+   {
+    "id": 101,
+    "tipo_termo": "Termo de Cooperação Técnica",
+    "numero_ano": "12/2024",
+    "numero_processo_sei": "004127/2024",
+    "numero_documento_sei": "0714318",
+    "processo_externo": null,
+    "objeto": "Atendimento jurídico itinerante nas vicinais e comunidades indígenas do município",
+    "data_assinatura": "2024-03-15",
+    "data_inicio_vigencia": "2024-03-15",
+    "data_fim_vigencia": null,
+    "vigencia_indeterminada": true,
+    "prorrogacao_automatica": false,
+    "clausula_vigencia": null,
+    "observacoes": null,
+    "dados_conferidos": true,
+    "observacao_conferencia": null,
+    "situacao": "INDETERMINADA",
+    "vigente": true,
+    "dias_para_vencer": null,
+    "participes": [
+     {
+      "id": 210,
+      "nome": "Município de Caracaraí",
+      "cnpj": null,
+      "papel": null
+     }
+    ],
+    "responsaveis": [],
+    "criado_em": "2026-11-03T10:00:00-04:00",
+    "atualizado_em": null
+   },
+   {
+    "id": 102,
+    "tipo_termo": "Acordo de Cooperação Técnica",
+    "numero_ano": "3/2025",
+    "numero_processo_sei": "000918/2025",
+    "numero_documento_sei": "0724328",
+    "processo_externo": null,
+    "objeto": "Estágio de estudantes de Direito no núcleo de atendimento ao público",
+    "data_assinatura": "2024-12-02",
+    "data_inicio_vigencia": "2024-12-02",
+    "data_fim_vigencia": "2027-12-01",
+    "vigencia_indeterminada": false,
+    "prorrogacao_automatica": false,
+    "clausula_vigencia": null,
+    "observacoes": null,
+    "dados_conferidos": true,
+    "observacao_conferencia": null,
+    "situacao": "VIGENTE",
+    "vigente": true,
+    "dias_para_vencer": 366,
+    "participes": [
+     {
+      "id": 220,
+      "nome": "Universidade Federal de Roraima",
+      "cnpj": null,
+      "papel": null
+     }
+    ],
+    "responsaveis": [],
+    "criado_em": "2026-11-03T10:00:00-04:00",
+    "atualizado_em": null
+   },
+   {
+    "id": 103,
+    "tipo_termo": "Termo de Cessão de Uso",
+    "numero_ano": "7/2023",
+    "numero_processo_sei": "002305/2023",
+    "numero_documento_sei": "0734338",
+    "processo_externo": null,
+    "objeto": "Cessão de sala no prédio da prefeitura para o posto avançado de atendimento",
+    "data_assinatura": "2023-05-02",
+    "data_inicio_vigencia": "2023-05-02",
+    "data_fim_vigencia": "2028-05-01",
+    "vigencia_indeterminada": false,
+    "prorrogacao_automatica": false,
+    "clausula_vigencia": null,
+    "observacoes": null,
+    "dados_conferidos": false,
+    "observacao_conferencia": null,
+    "situacao": "VIGENTE",
+    "vigente": true,
+    "dias_para_vencer": 518,
+    "participes": [
+     {
+      "id": 230,
+      "nome": "Município de Rorainópolis",
+      "cnpj": null,
+      "papel": null
+     }
+    ],
+    "responsaveis": [],
+    "criado_em": "2026-11-03T10:00:00-04:00",
+    "atualizado_em": null
+   },
+   {
+    "id": 104,
+    "tipo_termo": "Termo de Convênio",
+    "numero_ano": "21/2024",
+    "numero_processo_sei": "006640/2024",
+    "numero_documento_sei": "0744348",
+    "processo_externo": null,
+    "objeto": "Intercâmbio de dados processuais para agendamento de audiências de custódia",
+    "data_assinatura": "2024-08-19",
+    "data_inicio_vigencia": "2024-08-19",
+    "data_fim_vigencia": "2029-08-18",
+    "vigencia_indeterminada": false,
+    "prorrogacao_automatica": false,
+    "clausula_vigencia": null,
+    "observacoes": null,
+    "dados_conferidos": true,
+    "observacao_conferencia": null,
+    "situacao": "VIGENTE",
+    "vigente": true,
+    "dias_para_vencer": 992,
+    "participes": [
+     {
+      "id": 240,
+      "nome": "Tribunal de Justiça do Estado de Roraima",
+      "cnpj": null,
+      "papel": null
+     }
+    ],
+    "responsaveis": [],
+    "criado_em": "2026-11-03T10:00:00-04:00",
+    "atualizado_em": null
+   },
+   {
+    "id": 105,
+    "tipo_termo": "Acordo de Cooperação Técnica",
+    "numero_ano": "15/2025",
+    "numero_processo_sei": "003372/2025",
+    "numero_documento_sei": "0754358",
+    "processo_externo": null,
+    "objeto": "Mutirão de regularização de documentos civis em parceria com os CRAS",
+    "data_assinatura": "2025-06-09",
+    "data_inicio_vigencia": "2025-06-09",
+    "data_fim_vigencia": "2027-06-08",
+    "vigencia_indeterminada": false,
+    "prorrogacao_automatica": false,
+    "clausula_vigencia": null,
+    "observacoes": null,
+    "dados_conferidos": true,
+    "observacao_conferencia": null,
+    "situacao": "VIGENTE",
+    "vigente": true,
+    "dias_para_vencer": 190,
+    "participes": [
+     {
+      "id": 250,
+      "nome": "Município de Mucajaí",
+      "cnpj": null,
+      "papel": null
+     },
+     {
+      "id": 251,
+      "nome": "Município de Iracema",
+      "cnpj": null,
+      "papel": null
+     }
+    ],
+    "responsaveis": [],
+    "criado_em": "2026-11-03T10:00:00-04:00",
+    "atualizado_em": null
+   },
+   {
+    "id": 106,
+    "tipo_termo": "Termo de Parceria",
+    "numero_ano": "2/2025",
+    "numero_processo_sei": "000781/2024",
+    "numero_documento_sei": "0764368",
+    "processo_externo": null,
+    "objeto": "Oficinas de educação em direitos para mulheres em situação de violência",
+    "data_assinatura": "2025-01-21",
+    "data_inicio_vigencia": "2025-01-21",
+    "data_fim_vigencia": "2027-01-20",
+    "vigencia_indeterminada": false,
+    "prorrogacao_automatica": false,
+    "clausula_vigencia": null,
+    "observacoes": null,
+    "dados_conferidos": false,
+    "observacao_conferencia": null,
+    "situacao": "VIGENTE",
+    "vigente": true,
+    "dias_para_vencer": 51,
+    "participes": [
+     {
+      "id": 260,
+      "nome": "Município de Pacaraima",
+      "cnpj": null,
+      "papel": null
+     }
+    ],
+    "responsaveis": [],
+    "criado_em": "2026-11-03T10:00:00-04:00",
+    "atualizado_em": null
+   },
+   {
+    "id": 107,
+    "tipo_termo": "Termo de Cessão de Uso",
+    "numero_ano": "18/2025",
+    "numero_processo_sei": "005219/2025",
+    "numero_documento_sei": "0774378",
+    "processo_externo": null,
+    "objeto": "Uso compartilhado de veículo para o atendimento na zona rural",
+    "data_assinatura": "2025-10-01",
+    "data_inicio_vigencia": "2025-10-01",
+    "data_fim_vigencia": "2028-09-30",
+    "vigencia_indeterminada": false,
+    "prorrogacao_automatica": false,
+    "clausula_vigencia": null,
+    "observacoes": null,
+    "dados_conferidos": true,
+    "observacao_conferencia": null,
+    "situacao": "VIGENTE",
+    "vigente": true,
+    "dias_para_vencer": 670,
+    "participes": [
+     {
+      "id": 270,
+      "nome": "Município de Alto Alegre",
+      "cnpj": null,
+      "papel": null
+     }
+    ],
+    "responsaveis": [],
+    "criado_em": "2026-11-03T10:00:00-04:00",
+    "atualizado_em": null
+   },
+   {
+    "id": 108,
+    "tipo_termo": "Termo de Cooperação Técnica",
+    "numero_ano": "9/2026",
+    "numero_processo_sei": "001954/2026",
+    "numero_documento_sei": "0784388",
+    "processo_externo": null,
+    "objeto": "Capacitação conjunta de servidores em mediação e conciliação",
+    "data_assinatura": "2026-04-06",
+    "data_inicio_vigencia": "2026-04-06",
+    "data_fim_vigencia": "2029-04-05",
+    "vigencia_indeterminada": false,
+    "prorrogacao_automatica": false,
+    "clausula_vigencia": null,
+    "observacoes": null,
+    "dados_conferidos": false,
+    "observacao_conferencia": null,
+    "situacao": "VIGENTE",
+    "vigente": true,
+    "dias_para_vencer": 857,
+    "participes": [
+     {
+      "id": 280,
+      "nome": "Instituto Federal de Roraima",
+      "cnpj": null,
+      "papel": null
+     }
+    ],
+    "responsaveis": [],
+    "criado_em": "2026-11-03T10:00:00-04:00",
+    "atualizado_em": null
+   }
+  ],
+  "total": 8,
+  "pagina": 1,
+  "por_pagina": 20,
+  "total_paginas": 1,
+  "contagens": {
+   "todos": 14,
+   "vigentes": 8,
+   "vencidos": 6,
+   "vencendo": 1,
+   "a_conferir": 3,
+   "vencendo_em_dias": 60
+  }
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "/atendimento/261124000123/atender/get/": [
+  {
+   "id": 9001,
+   "numero": "261124000123",
+   "tipo": [
+    1,
+    "Inicial"
+   ],
+   "ativo": true,
+   "processo": false,
+   "realizado": true,
+   "data_atendimento": "2026-11-10T09:12:00.000Z",
+   "data_agendamento": "2026-11-10T09:00:00.000Z",
+   "data_cadastro": "2026-11-03T14:20:00.000Z",
+   "defensoria": "1ª Defensoria Pública Cível",
+   "defensor": "Dra. Helena Maria Prado",
+   "nucleo": null,
+   "forma_atendimento": "Presencial",
+   "area": "Família",
+   "qualificacao": "Pensão alimentícia",
+   "assuntos": [],
+   "filhos": [],
+   "historico": "Assistida orientada sobre a ação de alimentos. Trazer certidão de nascimento da filha e comprovante de renda.",
+   "historico_recepcao": "",
+   "documentos": [],
+   "atendido_por": "Dra. Helena Maria Prado"
+  },
+  {
+   "id": 9002,
+   "numero": "261124000140",
+   "tipo": [
+    2,
+    "Retorno"
+   ],
+   "ativo": true,
+   "processo": false,
+   "realizado": false,
+   "data_atendimento": null,
+   "data_agendamento": "2026-11-24T09:30:00.000Z",
+   "data_cadastro": "2026-11-10T09:40:00.000Z",
+   "defensoria": "1ª Defensoria Pública Cível",
+   "defensor": "Dra. Helena Maria Prado",
+   "nucleo": null,
+   "forma_atendimento": "Presencial",
+   "area": "Família",
+   "qualificacao": "Pensão alimentícia",
+   "assuntos": [],
+   "filhos": [],
+   "historico": "",
+   "documentos": []
+  }
+ ],
+ "/atendimento/261124000123/acesso/": {
+  "publico": false,
+  "solicitacoes": [],
+  "concessoes": [
+   {
+    "id": 1
+   }
+  ]
+ },
+ "/api/v1/atendimentos/261124000123/formularios": {
+  "formularios": []
+ },
+ "/api/v2/atendimentos/261124000123": {
+  "numero": "261124000123",
+  "area": 1,
+  "qualificacao": 1
+ },
+ "/atendimento/261124000123/comunidade/listar/": [],
+ "/api/v1/atendimentos/tipos-coletividade.json": {
+  "results": []
+ },
+ "/api/v1/defensores.json": {
+  "results": []
+ },
+ "/atendimento/formas/listar/defensor/": [],
+ "/estado/listar/": [],
+ "/atendimento/261124000123/etiquetas/json/get/": {
+  "etiquetas": [],
+  "vinculadas": []
+ }
+}

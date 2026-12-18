@@ -1,0 +1,5 @@
+retry: 3600000
+
+event: estado
+data: {"aparelho":"Android · Chrome","codigo":"4821","confirmado":false,"concluido":false,"pendentes":[]}
+

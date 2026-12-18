@@ -1,0 +1,420 @@
+▲ Next.js 16.3.5 (Turbopack)
+- Local:         http://localhost:3020
+- Network:       http://10.255.255.254:3020
+✓ Ready in 355ms
+✓ Running next.config.mjs took 26ms
+- Experiments (use with caution):
+  ✓ authInterrupts
+  · optimizePackageImports
+
+○ Compiling /auth/login ...
+ GET /auth/login 200 in 7.6s (next.js: 7.0s, proxy.ts: 151ms, application-code: 440ms)
+ GET /auth/login 200 in 68ms (next.js: 9ms, proxy.ts: 5ms, application-code: 54ms)
+ GET /auth/login 200 in 70ms (next.js: 4ms, proxy.ts: 6ms, application-code: 60ms)
+[browser] Image with src "/_next/static/media/logotipo-dpe-rr.1807xzexjri1r.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+⨯ TypeError: Cannot read properties of undefined (reading 'length')
+    at DataTable (src/components/ds/data-table.tsx:585:40)
+  583 |         </Box>
+  584 |
+> 585 |         {"rows" in props && props.rows.length === 0 && (
+      |                                        ^
+  586 |           <Text px="20px" py="28px" textAlign="center" fontSize="13px" color="fg.muted">
+  587 |             {props.emptyLabel ?? "Nenhum registro."}
+  588 |           </Text> {
+  digest: '1257499975'
+}
+ GET /rh/vinculos 200 in 1398ms (next.js: 1014ms, proxy.ts: 12ms, application-code: 372ms)
+[browser] TypeError: Cannot read properties of undefined (reading 'length')
+    at DataTable (src/components/ds/data-table.tsx:585:40)
+  583 |         </Box>
+  584 |
+> 585 |         {"rows" in props && props.rows.length === 0 && (
+      |                                        ^
+  586 |           <Text px="20px" py="28px" textAlign="center" fontSize="13px" color="fg.muted">
+  587 |             {props.emptyLabel ?? "Nenhum registro."}
+  588 |           </Text> (src/app/error.tsx:17:13)
+[browser] TypeError: Cannot read properties of undefined (reading 'length')
+    at DataTable (src/components/ds/data-table.tsx:585:40)
+  583 |         </Box>
+  584 |
+> 585 |         {"rows" in props && props.rows.length === 0 && (
+      |                                        ^
+  586 |           <Text px="20px" py="28px" textAlign="center" fontSize="13px" color="fg.muted">
+  587 |             {props.emptyLabel ?? "Nenhum registro."}
+  588 |           </Text> (src/app/error.tsx:17:13)
+ GET /rh/vinculos 200 in 247ms (next.js: 12ms, proxy.ts: 6ms, application-code: 229ms)
+{ detail: 'Não informada' }
+⨯ Error [FetchError]: Erro ao buscar os dados
+    at lancarErroDaResposta (src/lib/fetch.ts:67:17)
+    at fetchComSessao (src/lib/fetch-server.ts:266:31)
+    at async consultarDeficienciaDoServidor (src/app/(private)/rh/vinculos/_lib/pessoa-server.ts:46:20)
+    at async DeficienciaDaPessoa (src/app/(private)/rh/vinculos/[vinculo_id]/_components/deficiencia-da-pessoa.tsx:24:9)
+  65 |  */
+  66 | export async function lancarErroDaResposta(response: Response): Promise<never> {
+> 67 |   const error = new FetchError("Erro ao buscar os dados");
+     |                 ^
+  68 |   error.code = response.status;
+  69 |   const contentType = response.headers.get("content-type");
+  70 |   try { {
+  code: 404,
+  info: { detail: 'Não informada' },
+  digest: '2655390200'
+}
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001 200 in 1856ms (next.js: 1356ms, proxy.ts: 6ms, application-code: 494ms)
+[browser] FetchError: Erro ao buscar os dados
+    at lancarErroDaResposta (src/lib/fetch.ts:67:17)
+    at fetchComSessao (src/lib/fetch-server.ts:266:31)
+    at  consultarDeficienciaDoServidor (src/app/(private)/rh/vinculos/_lib/pessoa-server.ts:46:20)
+    at  DeficienciaDaPessoa (src/app/(private)/rh/vinculos/[vinculo_id]/_components/deficiencia-da-pessoa.tsx:24:9)
+  65 |  */
+  66 | export async function lancarErroDaResposta(response: Response): Promise<never> {
+> 67 |   const error = new FetchError("Erro ao buscar os dados");
+     |                 ^
+  68 |   error.code = response.status;
+  69 |   const contentType = response.headers.get("content-type");
+  70 |   try { (src/app/error.tsx:17:13)
+[browser] FetchError: Erro ao buscar os dados
+    at lancarErroDaResposta (src/lib/fetch.ts:67:17)
+    at fetchComSessao (src/lib/fetch-server.ts:266:31)
+    at  consultarDeficienciaDoServidor (src/app/(private)/rh/vinculos/_lib/pessoa-server.ts:46:20)
+    at  DeficienciaDaPessoa (src/app/(private)/rh/vinculos/[vinculo_id]/_components/deficiencia-da-pessoa.tsx:24:9)
+  65 |  */
+  66 | export async function lancarErroDaResposta(response: Response): Promise<never> {
+> 67 |   const error = new FetchError("Erro ao buscar os dados");
+     |                 ^
+  68 |   error.code = response.status;
+  69 |   const contentType = response.headers.get("content-type");
+  70 |   try { (src/app/error.tsx:17:13)
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001 200 in 412ms (next.js: 34ms, proxy.ts: 5ms, application-code: 373ms)
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001 200 in 381ms (next.js: 20ms, proxy.ts: 5ms, application-code: 356ms)
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001 200 in 327ms (next.js: 19ms, proxy.ts: 5ms, application-code: 303ms)
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001 200 in 339ms (next.js: 20ms, proxy.ts: 5ms, application-code: 314ms)
+ GET /rh/vinculos/novo 200 in 972ms (next.js: 804ms, proxy.ts: 6ms, application-code: 162ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'length')
+    at DataTable (src/components/ds/data-table.tsx:585:40)
+  583 |         </Box>
+  584 |
+> 585 |         {"rows" in props && props.rows.length === 0 && (
+      |                                        ^
+  586 |           <Text px="20px" py="28px" textAlign="center" fontSize="13px" color="fg.muted">
+  587 |             {props.emptyLabel ?? "Nenhum registro."}
+  588 |           </Text> {
+  digest: '2058406403'
+}
+ GET /rh/cargos 200 in 679ms (next.js: 477ms, proxy.ts: 6ms, application-code: 196ms)
+[browser] TypeError: Cannot read properties of undefined (reading 'length')
+    at DataTable (src/components/ds/data-table.tsx:585:40)
+  583 |         </Box>
+  584 |
+> 585 |         {"rows" in props && props.rows.length === 0 && (
+      |                                        ^
+  586 |           <Text px="20px" py="28px" textAlign="center" fontSize="13px" color="fg.muted">
+  587 |             {props.emptyLabel ?? "Nenhum registro."}
+  588 |           </Text> (src/app/error.tsx:17:13)
+[browser] TypeError: Cannot read properties of undefined (reading 'length')
+    at DataTable (src/components/ds/data-table.tsx:585:40)
+  583 |         </Box>
+  584 |
+> 585 |         {"rows" in props && props.rows.length === 0 && (
+      |                                        ^
+  586 |           <Text px="20px" py="28px" textAlign="center" fontSize="13px" color="fg.muted">
+  587 |             {props.emptyLabel ?? "Nenhum registro."}
+  588 |           </Text> (src/app/error.tsx:17:13)
+ GET /rh/cargos/novo 200 in 826ms (next.js: 634ms, proxy.ts: 5ms, application-code: 186ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'length')
+    at DataTable (src/components/ds/data-table.tsx:585:40)
+  583 |         </Box>
+  584 |
+> 585 |         {"rows" in props && props.rows.length === 0 && (
+      |                                        ^
+  586 |           <Text px="20px" py="28px" textAlign="center" fontSize="13px" color="fg.muted">
+  587 |             {props.emptyLabel ?? "Nenhum registro."}
+  588 |           </Text> {
+  digest: '4116284691'
+}
+⨯ TypeError: Cannot read properties of undefined (reading 'length')
+    at ChipsDeTipoUnidade (src/app/(private)/rh/unidades/_components/chips-de-tipo-unidade.tsx:14:13)
+  12 | export async function ChipsDeTipoUnidade() {
+  13 |   const { data: tipos } = await listarTiposDeUnidadeAtivos();
+> 14 |   if (tipos.length === 0) return null;
+     |             ^
+  15 |
+  16 |   const opcoes: ChipOption[] = [
+  17 |     { value: "todos", label: "Todos os tipos" }, {
+  digest: '1633535306'
+}
+⨯ TypeError: Cannot read properties of undefined (reading 'length')
+    at ChipsDeComarca (src/app/(private)/rh/unidades/_components/chips-de-comarca.tsx:15:16)
+  13 | export async function ChipsDeComarca() {
+  14 |   const { data: comarcas } = await listarComarcas();
+> 15 |   if (comarcas.length === 0) return null;
+     |                ^
+  16 |
+  17 |   const opcoes: ChipOption[] = [
+  18 |     { value: "todos", label: "Todas as comarcas" }, {
+  digest: '737488292'
+}
+ GET /rh/unidades 200 in 577ms (next.js: 411ms, proxy.ts: 5ms, application-code: 161ms)
+[browser] TypeError: Cannot read properties of undefined (reading 'length')
+    at ChipsDeTipoUnidade (src/app/(private)/rh/unidades/_components/chips-de-tipo-unidade.tsx:14:13)
+  12 | export async function ChipsDeTipoUnidade() {
+  13 |   const { data: tipos } = await listarTiposDeUnidadeAtivos();
+> 14 |   if (tipos.length === 0) return null;
+     |             ^
+  15 |
+  16 |   const opcoes: ChipOption[] = [
+  17 |     { value: "todos", label: "Todos os tipos" }, (src/app/error.tsx:17:13)
+[browser] TypeError: Cannot read properties of undefined (reading 'length')
+    at ChipsDeTipoUnidade (src/app/(private)/rh/unidades/_components/chips-de-tipo-unidade.tsx:14:13)
+  12 | export async function ChipsDeTipoUnidade() {
+  13 |   const { data: tipos } = await listarTiposDeUnidadeAtivos();
+> 14 |   if (tipos.length === 0) return null;
+     |             ^
+  15 |
+  16 |   const opcoes: ChipOption[] = [
+  17 |     { value: "todos", label: "Todos os tipos" }, (src/app/error.tsx:17:13)
+⨯ TypeError: pagina.data is not iterable
+    at listarTodasAsUnidadesOrganizacionais (src/app/(private)/rh/unidades/_lib/unidade-server.ts:85:34)
+    at async orForbidden (src/lib/fetch-server.ts:199:12)
+    at async ArvoreDeUnidadesPage (src/app/(private)/rh/unidades/arvore/page.tsx:20:20)
+  83 |   const porId = new Map<string, Unidade>();
+  84 |   for (const pagina of [primeira, ...demais]) {
+> 85 |     for (const unidade of pagina.data) porId.set(unidade.id, unidade);
+     |                                  ^
+  86 |   }
+  87 |   return [...porId.values()];
+  88 | } {
+  digest: '208075044'
+}
+ GET /rh/unidades/arvore 200 in 550ms (next.js: 424ms, proxy.ts: 4ms, application-code: 122ms)
+[browser] TypeError: pagina.data is not iterable
+    at listarTodasAsUnidadesOrganizacionais (src/app/(private)/rh/unidades/_lib/unidade-server.ts:85:34)
+    at  orForbidden (src/lib/fetch-server.ts:199:12)
+    at  ArvoreDeUnidadesPage (src/app/(private)/rh/unidades/arvore/page.tsx:20:20)
+  83 |   const porId = new Map<string, Unidade>();
+  84 |   for (const pagina of [primeira, ...demais]) {
+> 85 |     for (const unidade of pagina.data) porId.set(unidade.id, unidade);
+     |                                  ^
+  86 |   }
+  87 |   return [...porId.values()];
+  88 | } (src/app/error.tsx:17:13)
+[browser] TypeError: pagina.data is not iterable
+    at listarTodasAsUnidadesOrganizacionais (src/app/(private)/rh/unidades/_lib/unidade-server.ts:85:34)
+    at  orForbidden (src/lib/fetch-server.ts:199:12)
+    at  ArvoreDeUnidadesPage (src/app/(private)/rh/unidades/arvore/page.tsx:20:20)
+  83 |   const porId = new Map<string, Unidade>();
+  84 |   for (const pagina of [primeira, ...demais]) {
+> 85 |     for (const unidade of pagina.data) porId.set(unidade.id, unidade);
+     |                                  ^
+  86 |   }
+  87 |   return [...porId.values()];
+  88 | } (src/app/error.tsx:17:13)
+⨯ TypeError: Cannot read properties of undefined (reading 'length')
+    at DataTable (src/components/ds/data-table.tsx:585:40)
+  583 |         </Box>
+  584 |
+> 585 |         {"rows" in props && props.rows.length === 0 && (
+      |                                        ^
+  586 |           <Text px="20px" py="28px" textAlign="center" fontSize="13px" color="fg.muted">
+  587 |             {props.emptyLabel ?? "Nenhum registro."}
+  588 |           </Text> {
+  digest: '2444968697'
+}
+ GET /rh/desligamentos 200 in 817ms (next.js: 657ms, proxy.ts: 5ms, application-code: 156ms)
+[browser] TypeError: Cannot read properties of undefined (reading 'length')
+    at DataTable (src/components/ds/data-table.tsx:585:40)
+  583 |         </Box>
+  584 |
+> 585 |         {"rows" in props && props.rows.length === 0 && (
+      |                                        ^
+  586 |           <Text px="20px" py="28px" textAlign="center" fontSize="13px" color="fg.muted">
+  587 |             {props.emptyLabel ?? "Nenhum registro."}
+  588 |           </Text> (src/app/error.tsx:17:13)
+[browser] TypeError: Cannot read properties of undefined (reading 'length')
+    at DataTable (src/components/ds/data-table.tsx:585:40)
+  583 |         </Box>
+  584 |
+> 585 |         {"rows" in props && props.rows.length === 0 && (
+      |                                        ^
+  586 |           <Text px="20px" py="28px" textAlign="center" fontSize="13px" color="fg.muted">
+  587 |             {props.emptyLabel ?? "Nenhum registro."}
+  588 |           </Text> (src/app/error.tsx:17:13)
+⨯ TypeError: Cannot read properties of undefined (reading 'length')
+    at DataTable (src/components/ds/data-table.tsx:585:40)
+  583 |         </Box>
+  584 |
+> 585 |         {"rows" in props && props.rows.length === 0 && (
+      |                                        ^
+  586 |           <Text px="20px" py="28px" textAlign="center" fontSize="13px" color="fg.muted">
+  587 |             {props.emptyLabel ?? "Nenhum registro."}
+  588 |           </Text> {
+  digest: '3669479283'
+}
+ GET /rh/publicacoes 200 in 488ms (next.js: 362ms, proxy.ts: 5ms, application-code: 121ms)
+[browser] TypeError: Cannot read properties of undefined (reading 'length')
+    at DataTable (src/components/ds/data-table.tsx:585:40)
+  583 |         </Box>
+  584 |
+> 585 |         {"rows" in props && props.rows.length === 0 && (
+      |                                        ^
+  586 |           <Text px="20px" py="28px" textAlign="center" fontSize="13px" color="fg.muted">
+  587 |             {props.emptyLabel ?? "Nenhum registro."}
+  588 |           </Text> (src/app/error.tsx:17:13)
+[browser] TypeError: Cannot read properties of undefined (reading 'length')
+    at DataTable (src/components/ds/data-table.tsx:585:40)
+  583 |         </Box>
+  584 |
+> 585 |         {"rows" in props && props.rows.length === 0 && (
+      |                                        ^
+  586 |           <Text px="20px" py="28px" textAlign="center" fontSize="13px" color="fg.muted">
+  587 |             {props.emptyLabel ?? "Nenhum registro."}
+  588 |           </Text> (src/app/error.tsx:17:13)
+ GET /rh/publicacoes/novo 200 in 867ms (next.js: 693ms, proxy.ts: 5ms, application-code: 168ms)
+⨯ TypeError: Cannot read properties of undefined (reading '0')
+    at ListagemLotacoes (src/app/(private)/rh/vinculos/[vinculo_id]/lotacoes/_components/listagem-lotacoes.tsx:38:36)
+  36 |   // Só o último vínculo de lotação é corrigível (UC-RH-021): o de maior data de
+  37 |   // início, que a ordem decrescente põe na primeira linha da primeira página.
+> 38 |   const ultimo = page === 1 ? itens[0] : undefined;
+     |                                    ^
+  39 |   const correcao = ultimo
+  40 |     ? {
+  41 |         vinculo: ultimo, {
+  digest: '2184333490'
+}
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001/lotacoes 200 in 934ms (next.js: 790ms, proxy.ts: 4ms, application-code: 139ms)
+[browser] TypeError: Cannot read properties of undefined (reading '0')
+    at ListagemLotacoes (src/app/(private)/rh/vinculos/[vinculo_id]/lotacoes/_components/listagem-lotacoes.tsx:38:36)
+  36 |   // Só o último vínculo de lotação é corrigível (UC-RH-021): o de maior data de
+  37 |   // início, que a ordem decrescente põe na primeira linha da primeira página.
+> 38 |   const ultimo = page === 1 ? itens[0] : undefined;
+     |                                    ^
+  39 |   const correcao = ultimo
+  40 |     ? {
+  41 |         vinculo: ultimo, (src/app/error.tsx:17:13)
+[browser] TypeError: Cannot read properties of undefined (reading '0')
+    at ListagemLotacoes (src/app/(private)/rh/vinculos/[vinculo_id]/lotacoes/_components/listagem-lotacoes.tsx:38:36)
+  36 |   // Só o último vínculo de lotação é corrigível (UC-RH-021): o de maior data de
+  37 |   // início, que a ordem decrescente põe na primeira linha da primeira página.
+> 38 |   const ultimo = page === 1 ? itens[0] : undefined;
+     |                                    ^
+  39 |   const correcao = ultimo
+  40 |     ? {
+  41 |         vinculo: ultimo, (src/app/error.tsx:17:13)
+⨯ TypeError: Cannot read properties of undefined (reading 'length')
+    at DataTable (src/components/ds/data-table.tsx:585:40)
+  583 |         </Box>
+  584 |
+> 585 |         {"rows" in props && props.rows.length === 0 && (
+      |                                        ^
+  586 |           <Text px="20px" py="28px" textAlign="center" fontSize="13px" color="fg.muted">
+  587 |             {props.emptyLabel ?? "Nenhum registro."}
+  588 |           </Text> {
+  digest: '3177216193'
+}
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001/provimentos 200 in 1232ms (next.js: 1076ms, proxy.ts: 4ms, application-code: 151ms)
+[browser] TypeError: Cannot read properties of undefined (reading 'length')
+    at DataTable (src/components/ds/data-table.tsx:585:40)
+  583 |         </Box>
+  584 |
+> 585 |         {"rows" in props && props.rows.length === 0 && (
+      |                                        ^
+  586 |           <Text px="20px" py="28px" textAlign="center" fontSize="13px" color="fg.muted">
+  587 |             {props.emptyLabel ?? "Nenhum registro."}
+  588 |           </Text> (src/app/error.tsx:17:13)
+[browser] TypeError: Cannot read properties of undefined (reading 'length')
+    at DataTable (src/components/ds/data-table.tsx:585:40)
+  583 |         </Box>
+  584 |
+> 585 |         {"rows" in props && props.rows.length === 0 && (
+      |                                        ^
+  586 |           <Text px="20px" py="28px" textAlign="center" fontSize="13px" color="fg.muted">
+  587 |             {props.emptyLabel ?? "Nenhum registro."}
+  588 |           </Text> (src/app/error.tsx:17:13)
+ GET /rh/cargos 200 in 320ms (next.js: 6ms, proxy.ts: 4ms, application-code: 310ms)
+ GET /rh/unidades 200 in 168ms (next.js: 5ms, proxy.ts: 5ms, application-code: 159ms)
+ GET /rh/unidades/arvore 200 in 167ms (next.js: 3ms, proxy.ts: 4ms, application-code: 159ms)
+ GET /rh/desligamentos 200 in 147ms (next.js: 4ms, proxy.ts: 3ms, application-code: 140ms)
+ GET /rh/publicacoes 200 in 136ms (next.js: 3ms, proxy.ts: 4ms, application-code: 128ms)
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001/lotacoes 200 in 267ms (next.js: 44ms, proxy.ts: 10ms, application-code: 213ms)
+ GET /rh/desligamentos 200 in 170ms (next.js: 3ms, proxy.ts: 4ms, application-code: 163ms)
+ GET /rh/vinculos/novo 200 in 142ms (next.js: 8ms, proxy.ts: 6ms, application-code: 128ms)
+ GET /rh/vinculos/novo 200 in 116ms (next.js: 3ms, proxy.ts: 4ms, application-code: 109ms)
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001 200 in 394ms (next.js: 34ms, proxy.ts: 6ms, application-code: 355ms)
+ GET /rh/vinculos 200 in 341ms (next.js: 9ms, proxy.ts: 10ms, application-code: 322ms)
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001 200 in 329ms (next.js: 29ms, proxy.ts: 4ms, application-code: 296ms)
+ GET /rh/vinculos 200 in 193ms (next.js: 5ms, proxy.ts: 6ms, application-code: 183ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'nome')
+    at DetalheUnidade (src/app/(private)/rh/unidades/[unidade_id]/_components/detalhe-unidade.tsx:118:46)
+  116 |                 tone={ativo ? "success" : "neutral"}
+  117 |               />
+> 118 |               <TipoBadge label={tipo_unidade.nome} />
+      |                                              ^
+  119 |             </Flex>
+  120 |           </Box>
+  121 |           {comandoDeRenomear && <Box flex="none">{comandoDeRenomear}</Box>} {
+  digest: '1912265107'
+}
+ GET /rh/unidades/aaaaaaa1-0000-4000-8000-000000000002 200 in 2.1s (next.js: 1904ms, proxy.ts: 7ms, application-code: 162ms)
+[browser] TypeError: Cannot read properties of undefined (reading 'nome')
+    at DetalheUnidade (src/app/(private)/rh/unidades/[unidade_id]/_components/detalhe-unidade.tsx:118:46)
+  116 |                 tone={ativo ? "success" : "neutral"}
+  117 |               />
+> 118 |               <TipoBadge label={tipo_unidade.nome} />
+      |                                              ^
+  119 |             </Flex>
+  120 |           </Box>
+  121 |           {comandoDeRenomear && <Box flex="none">{comandoDeRenomear}</Box>} (src/app/error.tsx:17:13)
+[browser] TypeError: Cannot read properties of undefined (reading 'nome')
+    at DetalheUnidade (src/app/(private)/rh/unidades/[unidade_id]/_components/detalhe-unidade.tsx:118:46)
+  116 |                 tone={ativo ? "success" : "neutral"}
+  117 |               />
+> 118 |               <TipoBadge label={tipo_unidade.nome} />
+      |                                              ^
+  119 |             </Flex>
+  120 |           </Box>
+  121 |           {comandoDeRenomear && <Box flex="none">{comandoDeRenomear}</Box>} (src/app/error.tsx:17:13)
+ GET /rh/unidades/arvore 200 in 220ms (next.js: 31ms, proxy.ts: 7ms, application-code: 182ms)
+ GET /rh/unidades/arvore 200 in 168ms (next.js: 3ms, proxy.ts: 4ms, application-code: 161ms)
+ GET /rh/unidades/arvore 200 in 175ms (next.js: 5ms, proxy.ts: 6ms, application-code: 163ms)
+ GET /rh/unidades/arvore 200 in 132ms (next.js: 4ms, proxy.ts: 5ms, application-code: 124ms)
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001 200 in 398ms (next.js: 40ms, proxy.ts: 4ms, application-code: 353ms)
+ GET /rh/unidades/arvore 200 in 178ms (next.js: 5ms, proxy.ts: 5ms, application-code: 169ms)
+ GET /rh/unidades/arvore 200 in 133ms (next.js: 3ms, proxy.ts: 3ms, application-code: 128ms)
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001 200 in 462ms (next.js: 29ms, proxy.ts: 5ms, application-code: 429ms)
+ GET /rh/vinculos 200 in 180ms (next.js: 12ms, proxy.ts: 5ms, application-code: 164ms)
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001 200 in 322ms (next.js: 24ms, proxy.ts: 5ms, application-code: 293ms)
+ GET /rh/vinculos 200 in 150ms (next.js: 3ms, proxy.ts: 4ms, application-code: 143ms)
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001 200 in 441ms (next.js: 29ms, proxy.ts: 5ms, application-code: 407ms)
+ GET /rh/cargos 200 in 208ms (next.js: 18ms, proxy.ts: 5ms, application-code: 186ms)
+ GET /rh/unidades 200 in 201ms (next.js: 20ms, proxy.ts: 4ms, application-code: 178ms)
+ GET /rh/desligamentos 200 in 136ms (next.js: 21ms, proxy.ts: 4ms, application-code: 111ms)
+ GET /rh/publicacoes 200 in 190ms (next.js: 14ms, proxy.ts: 4ms, application-code: 172ms)
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001 200 in 335ms (next.js: 26ms, proxy.ts: 4ms, application-code: 305ms)
+ GET /rh/desligamentos 200 in 136ms (next.js: 4ms, proxy.ts: 3ms, application-code: 129ms)
+ GET /rh/vinculos/novo 200 in 125ms (next.js: 18ms, proxy.ts: 4ms, application-code: 103ms)
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001 200 in 387ms (next.js: 31ms, proxy.ts: 5ms, application-code: 352ms)
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001 200 in 440ms (next.js: 33ms, proxy.ts: 5ms, application-code: 403ms)
+ GET /auth/login 200 in 116ms (next.js: 12ms, proxy.ts: 7ms, application-code: 97ms)
+[browser] Image with src "/_next/static/media/logotipo-dpe-rr.1807xzexjri1r.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+ GET /rh/vinculos 200 in 298ms (next.js: 4ms, proxy.ts: 5ms, application-code: 289ms)
+ GET /rh/vinculos/novo 200 in 179ms (next.js: 5ms, proxy.ts: 6ms, application-code: 168ms)
+ GET /rh/vinculos/novo 200 in 217ms (next.js: 4ms, proxy.ts: 5ms, application-code: 208ms)
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001 200 in 520ms (next.js: 38ms, proxy.ts: 6ms, application-code: 477ms)
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001 200 in 557ms (next.js: 43ms, proxy.ts: 6ms, application-code: 508ms)
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001 200 in 328ms (next.js: 24ms, proxy.ts: 4ms, application-code: 299ms)
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001 200 in 351ms (next.js: 24ms, proxy.ts: 4ms, application-code: 322ms)
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001 200 in 315ms (next.js: 25ms, proxy.ts: 4ms, application-code: 286ms)
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001 200 in 536ms (next.js: 52ms, proxy.ts: 7ms, application-code: 478ms)
+ GET /rh/cargos 200 in 169ms (next.js: 4ms, proxy.ts: 4ms, application-code: 162ms)
+ GET /rh/unidades 200 in 177ms (next.js: 4ms, proxy.ts: 4ms, application-code: 168ms)
+ GET /rh/unidades/arvore 200 in 146ms (next.js: 5ms, proxy.ts: 4ms, application-code: 137ms)
+ GET /rh/desligamentos 200 in 120ms (next.js: 3ms, proxy.ts: 7ms, application-code: 110ms)
+ GET /rh/publicacoes 200 in 128ms (next.js: 4ms, proxy.ts: 4ms, application-code: 120ms)
+ GET /auth/login 200 in 63ms (next.js: 3ms, proxy.ts: 5ms, application-code: 56ms)
+[browser] Image with src "/_next/static/media/logotipo-dpe-rr.1807xzexjri1r.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+ GET /rh/cargos 200 in 205ms (next.js: 3ms, proxy.ts: 6ms, application-code: 196ms)
+ GET /rh/vinculos/ccccccc1-0000-4000-8000-000000000001 200 in 398ms (next.js: 28ms, proxy.ts: 5ms, application-code: 364ms)
+[?25h

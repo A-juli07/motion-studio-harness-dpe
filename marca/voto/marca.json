@@ -1,0 +1,29 @@
+{
+  "sistema": "Voto Eletrônico: sistema de eleição v2 da DPE-RR (eleições internas: comissão, zerésima, tokens, cédula, apuração e boletim)",
+  "codigo": "git@gitlab.rr.def.br:defensoria/voto.git (SSH porta 2211; clone local em ~/voto). Django 5.2 + HTMX + Alpine.js + Bootstrap 5.3, LDAP",
+  "no_ar": "telas do vídeo de 30/11/2026 tiradas da branch uat (1f4698b, 12/11/2026, tag uat-30-1f4698ba): é a que tem o visual novo. A main parou em 06/11 (visual antigo). Confirmar com a pessoa qual está em produção",
+  "telas": "Django real rodando local (sqlite + dados fictícios); ver projetos/voto/telas/subir.sh",
+  "logos": {
+    "simbolo": "marca/voto/simbolo-voto.svg (static/img/simbolo-voto.svg: urna verde com o voto e a estrela)",
+    "nome": "o nome 'Voto Eletrônico' é texto (Public Sans 800) ao lado do símbolo, com 'ELEIÇÕES DA DEFENSORIA' em versalete embaixo (templates/_marca_voto.html)",
+    "dpe": "marca/voto/brasao.png (logo horizontal da DPE-RR usado no login e na cédula) e brasao-selo.png (selo redondo)"
+  },
+  "cores": {
+    "_fonte": "static/css/app.css (:root) do commit uat 1f4698b. Não foram passadas pela pessoa: confirmar.",
+    "primaria": "#0B7A4B",
+    "primaria_escura": "#085C39",
+    "primaria_clara": "#E6F4EC",
+    "lateral": "#0C382B",
+    "lateral_ativa": "#1F4D3D",
+    "texto": "#1F2D27",
+    "fundo": "#F3F6F4",
+    "menta": "#34C38F",
+    "ambar": "#92610E"
+  },
+  "fontes": {
+    "ui": "Public Sans (static/vendor/fontes, OFL) em todo o sistema",
+    "destaque": "Source Serif 4 itálico (o 'cadastro' e 'boletim' em amarelo do login)",
+    "mono": "JetBrains Mono (código do comprovante)"
+  },
+  "falas_fixas": { "_status": "sem falas fixas aprovadas; as do roteiro de 30/11/2026 são propostas" }
+}

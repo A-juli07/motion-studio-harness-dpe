@@ -1,0 +1,22 @@
+{
+ "dur": 51,
+ "bpm": 100,
+ "cenas": {
+  "01_abertura": 0,
+  "02_email": 7.2,
+  "03_identidade": 15,
+  "04_cedula": 21,
+  "05_revisar": 28.8,
+  "06_comprovante": 36,
+  "07_fecho": 42.6
+ },
+ "falas": {
+  "01_abertura": 0.25,
+  "02_email": 7.45,
+  "03_identidade": 15.25,
+  "04_cedula": 21.25,
+  "05_revisar": 29.05,
+  "06_comprovante": 36.25,
+  "07_fecho": 42.85
+ }
+}

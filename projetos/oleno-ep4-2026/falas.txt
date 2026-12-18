@@ -1,0 +1,20 @@
+# Episódio 4 — 2026. Uma fala por linha: <arquivo> | <texto>.
+01_ano | Dois mil e vinte e seis. O ano das carreiras.
+02_orcamento | O orçamento de dois mil e vinte e seis chegou a cento e trinta e um vírgula seis milhões de reais. E, para dois mil e vinte e sete, a lei orçamentária prevê cento e sessenta e cinco vírgula seis milhões.
+03_lei2326 | Logo em janeiro, duas leis no mesmo dia. A Lei dois mil trezentos e vinte e seis reestruturou as carreiras dos servidores e criou gratificações e adicionais.
+04_lc370 | E a Lei Complementar trezentos e setenta ampliou o quadro de defensores públicos, de cinquenta e oito para sessenta e cinco cargos, e criou a Assessoria Militar como órgão permanente.
+05_estrutura | Em março, a nova estrutura organizacional ampliou a tecnologia da informação, as compras e licitações e o controle interno.
+06_itinerante | No mesmo mês, foi inaugurado o prédio da Defensoria Itinerante, que ganhou também um cargo de chefia próprio.
+07_revisao | Em abril, a Lei dois mil trezentos e sessenta e cinco garantiu a revisão anual de cinco por cento.
+08_nucleo | Em maio, nasceu o Núcleo de Planejamento Estratégico e Gestão de Dados.
+09_liberdade | Em agosto, o Liberdade Conectada fechou com dezesseis mil cento e cinquenta e oito atendimentos jurídicos. A meta era de cerca de seis mil e oitocentos.
+10_liberdade_social | Foram também seis mil oitocentos e nove atendimentos do Serviço Social e o perfil de duas mil novecentas e quarenta e uma pessoas privadas de liberdade.
+11_residencia | Em setembro, a Defensoria instituiu a Residência Jurídica.
+12_app | E lançou o seu aplicativo oficial: atendimentos, processos e serviços na palma da mão.
+13_tecnologia | A área de tecnologia ganhou quatorze novos cargos. E, ao longo da gestão, a Defensoria recebeu do Tribunal de Contas o Selo Diamante de transparência.
+14_rumo_certo | O programa Rumo Certo, com a Prefeitura de Boa Vista, foi prorrogado até dois mil e vinte e sete.
+15_pl173 | E o Projeto de Lei cento e setenta e três, que amplia os cargos em comissão, está em andamento.
+16_premio | Em dezembro, o terceiro Prêmio de Jornalismo recebeu vinte e oito inscrições, com quarenta mil reais em premiação.
+17_escola | E o DPE a Caminho da Escola chegou à quarta edição, arrecadando material para o ano letivo de dois mil e vinte e sete.
+18_placar | Dois mil e vinte e seis em resumo: três leis, sete novos cargos de defensor, um novo prédio, o aplicativo oficial e mais de dezesseis mil atendimentos no Liberdade Conectada.
+19_gancho | Mas a Defensoria também foi até onde as pessoas estão.

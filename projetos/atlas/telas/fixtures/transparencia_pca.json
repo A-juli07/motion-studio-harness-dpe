@@ -1,0 +1,938 @@
+{
+ "/publico/transparencia/licitacoes": {
+  "itens": [
+   {
+    "numero_ano": "ARP 018/2026",
+    "processo": "003871/2026",
+    "objeto": "Registro de preços para aquisição de material de expediente (papel A4, envelopes, pastas e grampeadores) para a sede e os núcleos do interior.",
+    "vigencia_inicio": "2026-03-10",
+    "vigencia_fim": "2027-03-09",
+    "valor_total_atualizado": "412870.40",
+    "status": "Vigente"
+   },
+   {
+    "numero_ano": "ARP 017/2026",
+    "processo": "003502/2026",
+    "objeto": "Registro de preços para aquisição de toner e cartuchos compatíveis com as impressoras multifuncionais em uso na Defensoria.",
+    "vigencia_inicio": "2026-02-24",
+    "vigencia_fim": "2027-02-23",
+    "valor_total_atualizado": "268315.00",
+    "status": "Vigente"
+   },
+   {
+    "numero_ano": "ARP 015/2026",
+    "processo": "002988/2026",
+    "objeto": "Registro de preços para fornecimento de água mineral em garrafões de 20 litros e copos descartáveis biodegradáveis.",
+    "vigencia_inicio": "2026-02-02",
+    "vigencia_fim": "2027-02-01",
+    "valor_total_atualizado": "96480.00",
+    "status": "Vigente"
+   },
+   {
+    "numero_ano": "ARP 012/2026",
+    "processo": "002214/2026",
+    "objeto": "Registro de preços para aquisição de notebooks, monitores de 24 polegadas e estações de acoplamento.",
+    "vigencia_inicio": "2026-01-19",
+    "vigencia_fim": "2027-01-18",
+    "valor_total_atualizado": "1384900.00",
+    "status": "Vigente"
+   },
+   {
+    "numero_ano": "ARP 009/2025",
+    "processo": "006631/2025",
+    "objeto": "Registro de preços para aquisição de mobiliário corporativo (estações de trabalho, cadeiras ergonômicas e armários).",
+    "vigencia_inicio": "2025-11-17",
+    "vigencia_fim": "2026-11-16",
+    "valor_total_atualizado": "742118.62",
+    "status": "Encerrada"
+   },
+   {
+    "numero_ano": "ARP 007/2025",
+    "processo": "005870/2025",
+    "objeto": "Registro de preços para serviços de manutenção preventiva e corretiva de aparelhos de ar-condicionado split.",
+    "vigencia_inicio": "2025-10-06",
+    "vigencia_fim": "2026-10-05",
+    "valor_total_atualizado": "318760.00",
+    "status": "Encerrada"
+   },
+   {
+    "numero_ano": "ARP 006/2025",
+    "processo": "005412/2025",
+    "objeto": "Registro de preços para aquisição de gêneros alimentícios para copa (café, açúcar e chá).",
+    "vigencia_inicio": "2025-09-15",
+    "vigencia_fim": "2026-09-14",
+    "valor_total_atualizado": "58990.30",
+    "status": "Encerrada"
+   },
+   {
+    "numero_ano": "ARP 004/2025",
+    "processo": "004903/2025",
+    "objeto": "Registro de preços para fornecimento de combustível (gasolina comum e diesel S10) para a frota oficial.",
+    "vigencia_inicio": "2025-08-04",
+    "vigencia_fim": "2026-08-03",
+    "valor_total_atualizado": "526400.00",
+    "status": "Encerrada"
+   }
+  ],
+  "total": 23,
+  "pagina": 1,
+  "por_pagina": 8,
+  "total_paginas": 3,
+  "criterio": "8.1",
+  "cobertura": "parcial"
+ },
+ "/publico/transparencia/contratos": {
+  "itens": [
+   {
+    "ato_tipo": "Contrato",
+    "numero": 21,
+    "ano": 2026,
+    "contratado": "Vértice Norte Serviços Ltda.",
+    "objeto": "Prestação de serviços continuados de limpeza, conservação e higienização predial, com fornecimento de materiais, na sede e nos núcleos da capital.",
+    "valor_efetivo": "1846320.00",
+    "vigencia_inicio": "2026-04-01",
+    "vigencia_fim_efetiva": "2027-03-31",
+    "status": "Em execução"
+   },
+   {
+    "ato_tipo": "Contrato",
+    "numero": 19,
+    "ano": 2026,
+    "contratado": "Lumen Sistemas e Redes Ltda.",
+    "objeto": "Link dedicado de internet de 500 Mbps com redundância e serviço de suporte técnico 24x7 para a sede e unidades do interior.",
+    "valor_efetivo": "412800.00",
+    "vigencia_inicio": "2026-03-15",
+    "vigencia_fim_efetiva": "2027-03-14",
+    "status": "Em execução"
+   },
+   {
+    "ato_tipo": "Contrato",
+    "numero": 16,
+    "ano": 2026,
+    "contratado": "Atalaia Segurança Patrimonial Ltda.",
+    "objeto": "Serviços de vigilância armada e desarmada diurna e noturna nas unidades da Defensoria Pública.",
+    "valor_efetivo": "2310480.00",
+    "vigencia_inicio": "2026-03-01",
+    "vigencia_fim_efetiva": "2027-02-28",
+    "status": "Em execução"
+   },
+   {
+    "ato_tipo": "Contrato",
+    "numero": 12,
+    "ano": 2026,
+    "contratado": "Rota Equatorial Locadora de Veículos Ltda.",
+    "objeto": "Locação de veículos tipo sedan e pick-up 4x4, sem motorista, para atendimento itinerante no interior do Estado.",
+    "valor_efetivo": "987600.00",
+    "vigencia_inicio": "2026-02-10",
+    "vigencia_fim_efetiva": "2027-02-09",
+    "status": "Em execução"
+   },
+   {
+    "ato_tipo": "Contrato",
+    "numero": 8,
+    "ano": 2026,
+    "contratado": "Brisa Climatização Ltda.",
+    "objeto": "Manutenção preventiva e corretiva dos sistemas de climatização, com reposição de peças.",
+    "valor_efetivo": "286450.00",
+    "vigencia_inicio": "2026-01-20",
+    "vigencia_fim_efetiva": "2027-01-19",
+    "status": "Em execução"
+   },
+   {
+    "ato_tipo": "Contrato",
+    "numero": 5,
+    "ano": 2026,
+    "contratado": "Paralelo 2 Engenharia Ltda.",
+    "objeto": "Reforma e adequação de acessibilidade do núcleo de atendimento ao público da zona oeste da capital.",
+    "valor_efetivo": "1129874.55",
+    "vigencia_inicio": "2026-01-12",
+    "vigencia_fim_efetiva": "2026-12-11",
+    "status": "Em execução"
+   },
+   {
+    "ato_tipo": "Contrato",
+    "numero": 31,
+    "ano": 2025,
+    "contratado": "Aurora Apoio Administrativo Ltda.",
+    "objeto": "Serviços continuados de recepção, copeiragem e apoio administrativo com dedicação exclusiva de mão de obra.",
+    "valor_efetivo": "1564200.00",
+    "vigencia_inicio": "2025-12-01",
+    "vigencia_fim_efetiva": "2026-11-30",
+    "status": "Em execução"
+   },
+   {
+    "ato_tipo": "Contrato",
+    "numero": 27,
+    "ano": 2025,
+    "contratado": "Ponto Digital Telecom Ltda.",
+    "objeto": "Serviço de telefonia fixa (SIP) e plano corporativo de telefonia móvel com aparelhos em comodato.",
+    "valor_efetivo": "198360.00",
+    "vigencia_inicio": "2025-10-01",
+    "vigencia_fim_efetiva": "2026-12-31",
+    "status": "Em execução"
+   },
+   {
+    "ato_tipo": "Contrato",
+    "numero": 22,
+    "ano": 2025,
+    "contratado": "Selo Postal Logística Ltda.",
+    "objeto": "Serviços de malote, coleta e entrega de correspondências entre a sede e as unidades do interior.",
+    "valor_efetivo": "74250.00",
+    "vigencia_inicio": "2025-08-15",
+    "vigencia_fim_efetiva": "2026-08-14",
+    "status": "Encerrado"
+   },
+   {
+    "ato_tipo": "Contrato",
+    "numero": 18,
+    "ano": 2025,
+    "contratado": "Cristal das Águas Distribuidora Ltda.",
+    "objeto": "Fornecimento parcelado de água mineral em garrafões de 20 litros.",
+    "valor_efetivo": "38400.00",
+    "vigencia_inicio": "2025-07-01",
+    "vigencia_fim_efetiva": "2026-06-30",
+    "status": "Encerrado"
+   }
+  ],
+  "total": 64,
+  "pagina": 1,
+  "por_pagina": 10,
+  "total_paginas": 7
+ },
+ "/publico/transparencia/empenhos": {
+  "itens": [
+   {
+    "credor": "Vértice Norte Serviços Ltda.",
+    "valor": "153860.00",
+    "bem_ou_servico": "Limpeza e conservação predial — parcela de novembro/2026",
+    "procedimento_licitatorio": "Pregão Eletrônico nº 006/2026 · Processo 001127/2026"
+   },
+   {
+    "credor": "Atalaia Segurança Patrimonial Ltda.",
+    "valor": "192540.00",
+    "bem_ou_servico": "Vigilância patrimonial armada e desarmada — parcela de novembro/2026",
+    "procedimento_licitatorio": "Pregão Eletrônico nº 004/2026 · Processo 000893/2026"
+   },
+   {
+    "credor": "Lumen Sistemas e Redes Ltda.",
+    "valor": "34400.00",
+    "bem_ou_servico": "Link dedicado de internet e suporte técnico — novembro/2026",
+    "procedimento_licitatorio": "Pregão Eletrônico nº 009/2026 · Processo 001544/2026"
+   },
+   {
+    "credor": "Rota Equatorial Locadora de Veículos Ltda.",
+    "valor": "82300.00",
+    "bem_ou_servico": "Locação de veículos para atendimento itinerante — novembro/2026",
+    "procedimento_licitatorio": "Pregão Eletrônico nº 003/2026 · Processo 000712/2026"
+   },
+   {
+    "credor": "Papel Norte Suprimentos Ltda.",
+    "valor": "27954.80",
+    "bem_ou_servico": "Material de expediente — papel A4, envelopes e pastas (ARP 018/2026)",
+    "procedimento_licitatorio": "Ata de Registro de Preço 018/2026 · Processo 003871/2026"
+   },
+   {
+    "credor": "Lince Informática Ltda.",
+    "valor": "461633.33",
+    "bem_ou_servico": "Notebooks e monitores de 24 polegadas para os núcleos do interior (ARP 012/2026)",
+    "procedimento_licitatorio": "Ata de Registro de Preço 012/2026 · Processo 002214/2026"
+   },
+   {
+    "credor": "Brisa Climatização Ltda.",
+    "valor": "23870.83",
+    "bem_ou_servico": "Manutenção dos sistemas de climatização — novembro/2026",
+    "procedimento_licitatorio": "Pregão Eletrônico nº 001/2026 · Processo 000318/2026"
+   },
+   {
+    "credor": "Paralelo 2 Engenharia Ltda.",
+    "valor": "215402.17",
+    "bem_ou_servico": "Reforma do núcleo de atendimento da zona oeste — 4ª medição",
+    "procedimento_licitatorio": "Concorrência nº 002/2025 · Processo 006104/2025"
+   },
+   {
+    "credor": "Aurora Apoio Administrativo Ltda.",
+    "valor": "130350.00",
+    "bem_ou_servico": "Recepção, copeiragem e apoio administrativo — parcela de novembro/2026",
+    "procedimento_licitatorio": "Pregão Eletrônico nº 011/2025 · Processo 004862/2025"
+   },
+   {
+    "credor": "Instituto Saber Jurídico Ltda.",
+    "valor": "18900.00",
+    "bem_ou_servico": "Curso de capacitação em mediação de conflitos para servidores e defensores",
+    "procedimento_licitatorio": "Inexigibilidade de licitação · Processo 004120/2026"
+   }
+  ],
+  "total": 412,
+  "pagina": 1,
+  "por_pagina": 10,
+  "total_paginas": 42
+ },
+ "/radar-contratacoes/exercicios": [
+  {
+   "id": 2,
+   "exercicio": 2026,
+   "numero_pca": "915402",
+   "situacao": "Vigente",
+   "data_publicacao": "2025-12-18",
+   "versao": 1
+  },
+  {
+   "id": 3,
+   "exercicio": 2027,
+   "numero_pca": "931067",
+   "situacao": "Em elaboração",
+   "data_publicacao": null,
+   "versao": 1
+  }
+ ],
+ "/radar-contratacoes/painel": {
+  "pca": {
+   "id": 2,
+   "exercicio": 2026,
+   "numero_pca": "915402",
+   "situacao": "Vigente",
+   "data_publicacao": "2025-12-18",
+   "versao": 1
+  },
+  "total_itens": 152,
+  "valor_total": "18742350.75",
+  "por_prioridade": [
+   {
+    "nome": "Alto",
+    "quantidade": 58,
+    "valor": "10284716.30"
+   },
+   {
+    "nome": "Médio",
+    "quantidade": 67,
+    "valor": "6532804.45"
+   },
+   {
+    "nome": "Baixo",
+    "quantidade": 27,
+    "valor": "1924830.00"
+   }
+  ],
+  "por_natureza": [
+   {
+    "nome": "Nova contratação",
+    "quantidade": 72,
+    "valor": "8915420.60"
+   },
+   {
+    "nome": "Prorrogação",
+    "quantidade": 47,
+    "valor": "7240188.15"
+   },
+   {
+    "nome": "Adesão a ata",
+    "quantidade": 21,
+    "valor": "1872502.00"
+   },
+   {
+    "nome": "Aditivo quantitativo",
+    "quantidade": 12,
+    "valor": "714240.00"
+   }
+  ],
+  "por_mes": [
+   {
+    "nome": "1",
+    "quantidade": 9,
+    "valor": "1236400.00"
+   },
+   {
+    "nome": "2",
+    "quantidade": 14,
+    "valor": "1874210.50"
+   },
+   {
+    "nome": "3",
+    "quantidade": 18,
+    "valor": "2412860.00"
+   },
+   {
+    "nome": "4",
+    "quantidade": 15,
+    "valor": "1902330.75"
+   },
+   {
+    "nome": "5",
+    "quantidade": 13,
+    "valor": "1655480.00"
+   },
+   {
+    "nome": "6",
+    "quantidade": 12,
+    "valor": "1398270.00"
+   },
+   {
+    "nome": "7",
+    "quantidade": 11,
+    "valor": "1260915.40"
+   },
+   {
+    "nome": "8",
+    "quantidade": 16,
+    "valor": "2104380.10"
+   },
+   {
+    "nome": "9",
+    "quantidade": 14,
+    "valor": "1786520.00"
+   },
+   {
+    "nome": "10",
+    "quantidade": 13,
+    "valor": "1498044.00"
+   },
+   {
+    "nome": "11",
+    "quantidade": 9,
+    "valor": "917630.00"
+   },
+   {
+    "nome": "12",
+    "quantidade": 8,
+    "valor": "695310.00"
+   }
+  ],
+  "itens_atrasados": 9,
+  "itens_em_execucao": 97,
+  "valor_contratado_total": "11286410.20",
+  "itens_com_valor_contratado": 83
+ },
+ "/radar-contratacoes/filtros": {
+  "exercicios": [
+   2026,
+   2027
+  ],
+  "unidades": [
+   "Coordenação de Atendimento ao Interior",
+   "Coordenação de Comunicação Social",
+   "Coordenação de Engenharia e Manutenção",
+   "Coordenação de Gestão de Pessoas",
+   "Coordenação de Tecnologia da Informação",
+   "Corregedoria-Geral",
+   "Diretoria Administrativa",
+   "Escola Superior da Defensoria",
+   "Gabinete do Defensor Público-Geral",
+   "Núcleo de Defesa da Mulher"
+  ],
+  "prioridades": [
+   "Alto",
+   "Médio",
+   "Baixo"
+  ],
+  "naturezas": [
+   "Aditivo quantitativo",
+   "Adesão a ata",
+   "Nova contratação",
+   "Prorrogação"
+  ],
+  "situacoes": [
+   "Planejado",
+   "Em andamento",
+   "Contratado",
+   "Em execução",
+   "Prorrogado",
+   "Atrasado"
+  ]
+ },
+ "/radar-contratacoes/por-unidade": [
+  {
+   "unidade": "Diretoria Administrativa",
+   "quantidade": 41,
+   "valor": "6418230.40"
+  },
+  {
+   "unidade": "Coordenação de Tecnologia da Informação",
+   "quantidade": 29,
+   "valor": "4102760.00"
+  },
+  {
+   "unidade": "Coordenação de Engenharia e Manutenção",
+   "quantidade": 18,
+   "valor": "3284915.35"
+  },
+  {
+   "unidade": "Coordenação de Atendimento ao Interior",
+   "quantidade": 16,
+   "valor": "1876420.00"
+  },
+  {
+   "unidade": "Escola Superior da Defensoria",
+   "quantidade": 12,
+   "valor": "684300.00"
+  },
+  {
+   "unidade": "Gabinete do Defensor Público-Geral",
+   "quantidade": 10,
+   "valor": "742815.00"
+  },
+  {
+   "unidade": "Coordenação de Gestão de Pessoas",
+   "quantidade": 9,
+   "valor": "598410.00"
+  },
+  {
+   "unidade": "Coordenação de Comunicação Social",
+   "quantidade": 8,
+   "valor": "512300.00"
+  },
+  {
+   "unidade": "Núcleo de Defesa da Mulher",
+   "quantidade": 5,
+   "valor": "318200.00"
+  },
+  {
+   "unidade": "Corregedoria-Geral",
+   "quantidade": 4,
+   "valor": "204000.00"
+  }
+ ],
+ "/radar-contratacoes/alertas": {
+  "pca": {
+   "id": 2,
+   "exercicio": 2026,
+   "numero_pca": "915402",
+   "situacao": "Vigente",
+   "data_publicacao": "2025-12-18",
+   "versao": 1
+  },
+  "sem_processo": {
+   "quantidade": 23,
+   "valor": "2148730.00"
+  },
+  "alta_prioridade_sem_processo": {
+   "quantidade": 6,
+   "valor": "864200.00"
+  }
+ },
+ "/radar-contratacoes/itens": {
+  "itens": [
+   {
+    "id": 212,
+    "exercicio": 2026,
+    "numero_item": 12,
+    "demandante_original": "Diretoria Administrativa",
+    "demandante_principal": "Diretoria Administrativa",
+    "descricao": "Prorrogação do serviço continuado de limpeza, conservação e higienização predial da sede e dos núcleos da capital.",
+    "justificativa": "Necessidade institucional prevista no planejamento anual.",
+    "quantidade_original": "1 (um)",
+    "valor_estimado": "1846320.00",
+    "prioridade": "Alto",
+    "natureza": "Prorrogação",
+    "detalhamento_natureza": null,
+    "data_previsao_original": "2026-12-01",
+    "mes_previsao": 12,
+    "situacao": "Em andamento",
+    "processo_sei": "002976/2026",
+    "contrato": "21/2026",
+    "ata": null,
+    "etapa_atual": null,
+    "unidade_atual": null,
+    "valor_contratado": null,
+    "dias_sem_movimentacao": null,
+    "confianca_vinculo": null,
+    "unidades": [
+     {
+      "unidade": "Diretoria Administrativa",
+      "papel": "PRINCIPAL"
+     }
+    ],
+    "materiais": [],
+    "criado_em": "2025-12-18T10:00:00",
+    "atualizado_em": "2026-11-27T16:42:00",
+    "processo_sei_vinculado": "002976/2026",
+    "processo_sei_vinculado_em": "2026-10-14T09:30:00",
+    "estado_processo_sei": {
+     "numero_processo": "002976/2026",
+     "estado": "Em fase preparatória",
+     "etapa_atual": null,
+     "modalidade": null,
+     "atualizado_em": "2026-11-27T16:42:00"
+    }
+   },
+   {
+    "id": 214,
+    "exercicio": 2026,
+    "numero_item": 14,
+    "demandante_original": "Diretoria Administrativa",
+    "demandante_principal": "Diretoria Administrativa",
+    "descricao": "Prorrogação do serviço de vigilância patrimonial armada e desarmada nas unidades da Defensoria.",
+    "justificativa": "Necessidade institucional prevista no planejamento anual.",
+    "quantidade_original": "1 (um)",
+    "valor_estimado": "2310480.00",
+    "prioridade": "Alto",
+    "natureza": "Prorrogação",
+    "detalhamento_natureza": null,
+    "data_previsao_original": "2026-12-01",
+    "mes_previsao": 12,
+    "situacao": "Em andamento",
+    "processo_sei": "003118/2026",
+    "contrato": "16/2026",
+    "ata": null,
+    "etapa_atual": null,
+    "unidade_atual": null,
+    "valor_contratado": null,
+    "dias_sem_movimentacao": null,
+    "confianca_vinculo": null,
+    "unidades": [
+     {
+      "unidade": "Diretoria Administrativa",
+      "papel": "PRINCIPAL"
+     }
+    ],
+    "materiais": [],
+    "criado_em": "2025-12-18T10:00:00",
+    "atualizado_em": "2026-11-27T16:42:00",
+    "processo_sei_vinculado": "003118/2026",
+    "processo_sei_vinculado_em": "2026-10-14T09:30:00",
+    "estado_processo_sei": {
+     "numero_processo": "003118/2026",
+     "estado": "Em análise interna",
+     "etapa_atual": null,
+     "modalidade": null,
+     "atualizado_em": "2026-11-27T16:42:00"
+    }
+   },
+   {
+    "id": 227,
+    "exercicio": 2026,
+    "numero_item": 27,
+    "demandante_original": "Coordenação de Tecnologia da Informação",
+    "demandante_principal": "Coordenação de Tecnologia da Informação",
+    "descricao": "Prorrogação do link dedicado de internet com redundância e suporte técnico 24x7.",
+    "justificativa": "Necessidade institucional prevista no planejamento anual.",
+    "quantidade_original": "1 (um)",
+    "valor_estimado": "412800.00",
+    "prioridade": "Alto",
+    "natureza": "Prorrogação",
+    "detalhamento_natureza": null,
+    "data_previsao_original": "2026-11-01",
+    "mes_previsao": 11,
+    "situacao": "Em andamento",
+    "processo_sei": "003340/2026",
+    "contrato": "19/2026",
+    "ata": null,
+    "etapa_atual": null,
+    "unidade_atual": null,
+    "valor_contratado": null,
+    "dias_sem_movimentacao": null,
+    "confianca_vinculo": null,
+    "unidades": [
+     {
+      "unidade": "Coordenação de Tecnologia da Informação",
+      "papel": "PRINCIPAL"
+     }
+    ],
+    "materiais": [],
+    "criado_em": "2025-12-18T10:00:00",
+    "atualizado_em": "2026-11-27T16:42:00",
+    "processo_sei_vinculado": "003340/2026",
+    "processo_sei_vinculado_em": "2026-10-14T09:30:00",
+    "estado_processo_sei": {
+     "numero_processo": "003340/2026",
+     "estado": "Homologado/autorizado",
+     "etapa_atual": null,
+     "modalidade": null,
+     "atualizado_em": "2026-11-27T16:42:00"
+    }
+   },
+   {
+    "id": 233,
+    "exercicio": 2026,
+    "numero_item": 33,
+    "demandante_original": "Coordenação de Atendimento ao Interior",
+    "demandante_principal": "Coordenação de Atendimento ao Interior",
+    "descricao": "Prorrogação da locação de veículos sedan e pick-up 4x4 para atendimento itinerante no interior.",
+    "justificativa": "Necessidade institucional prevista no planejamento anual.",
+    "quantidade_original": "1 (um)",
+    "valor_estimado": "987600.00",
+    "prioridade": "Médio",
+    "natureza": "Prorrogação",
+    "detalhamento_natureza": null,
+    "data_previsao_original": "2026-11-01",
+    "mes_previsao": 11,
+    "situacao": "Prorrogado",
+    "processo_sei": "002741/2026",
+    "contrato": "12/2026",
+    "ata": null,
+    "etapa_atual": null,
+    "unidade_atual": null,
+    "valor_contratado": null,
+    "dias_sem_movimentacao": null,
+    "confianca_vinculo": null,
+    "unidades": [
+     {
+      "unidade": "Coordenação de Atendimento ao Interior",
+      "papel": "PRINCIPAL"
+     }
+    ],
+    "materiais": [],
+    "criado_em": "2025-12-18T10:00:00",
+    "atualizado_em": "2026-11-27T16:42:00",
+    "processo_sei_vinculado": "002741/2026",
+    "processo_sei_vinculado_em": "2026-10-14T09:30:00",
+    "estado_processo_sei": {
+     "numero_processo": "002741/2026",
+     "estado": "Prorrogado",
+     "etapa_atual": null,
+     "modalidade": null,
+     "atualizado_em": "2026-11-27T16:42:00"
+    }
+   },
+   {
+    "id": 238,
+    "exercicio": 2026,
+    "numero_item": 38,
+    "demandante_original": "Coordenação de Engenharia e Manutenção",
+    "demandante_principal": "Coordenação de Engenharia e Manutenção",
+    "descricao": "Prorrogação da manutenção preventiva e corretiva dos sistemas de climatização.",
+    "justificativa": "Necessidade institucional prevista no planejamento anual.",
+    "quantidade_original": "1 (um)",
+    "valor_estimado": "286450.00",
+    "prioridade": "Médio",
+    "natureza": "Prorrogação",
+    "detalhamento_natureza": null,
+    "data_previsao_original": "2026-10-01",
+    "mes_previsao": 10,
+    "situacao": "Prorrogado",
+    "processo_sei": "002519/2026",
+    "contrato": "08/2026",
+    "ata": null,
+    "etapa_atual": null,
+    "unidade_atual": null,
+    "valor_contratado": null,
+    "dias_sem_movimentacao": null,
+    "confianca_vinculo": null,
+    "unidades": [
+     {
+      "unidade": "Coordenação de Engenharia e Manutenção",
+      "papel": "PRINCIPAL"
+     }
+    ],
+    "materiais": [],
+    "criado_em": "2025-12-18T10:00:00",
+    "atualizado_em": "2026-11-27T16:42:00",
+    "processo_sei_vinculado": "002519/2026",
+    "processo_sei_vinculado_em": "2026-10-14T09:30:00",
+    "estado_processo_sei": {
+     "numero_processo": "002519/2026",
+     "estado": "Prorrogado",
+     "etapa_atual": null,
+     "modalidade": null,
+     "atualizado_em": "2026-11-27T16:42:00"
+    }
+   },
+   {
+    "id": 241,
+    "exercicio": 2026,
+    "numero_item": 41,
+    "demandante_original": "Diretoria Administrativa",
+    "demandante_principal": "Diretoria Administrativa",
+    "descricao": "Prorrogação dos serviços de recepção, copeiragem e apoio administrativo.",
+    "justificativa": "Necessidade institucional prevista no planejamento anual.",
+    "quantidade_original": "1 (um)",
+    "valor_estimado": "1564200.00",
+    "prioridade": "Alto",
+    "natureza": "Prorrogação",
+    "detalhamento_natureza": null,
+    "data_previsao_original": "2026-12-01",
+    "mes_previsao": 12,
+    "situacao": "Em andamento",
+    "processo_sei": "003502/2026",
+    "contrato": "31/2025",
+    "ata": null,
+    "etapa_atual": null,
+    "unidade_atual": null,
+    "valor_contratado": null,
+    "dias_sem_movimentacao": null,
+    "confianca_vinculo": null,
+    "unidades": [
+     {
+      "unidade": "Diretoria Administrativa",
+      "papel": "PRINCIPAL"
+     }
+    ],
+    "materiais": [],
+    "criado_em": "2025-12-18T10:00:00",
+    "atualizado_em": "2026-11-27T16:42:00",
+    "processo_sei_vinculado": "003502/2026",
+    "processo_sei_vinculado_em": "2026-10-14T09:30:00",
+    "estado_processo_sei": {
+     "numero_processo": "003502/2026",
+     "estado": "Em fase de seleção",
+     "etapa_atual": null,
+     "modalidade": null,
+     "atualizado_em": "2026-11-27T16:42:00"
+    }
+   },
+   {
+    "id": 205,
+    "exercicio": 2026,
+    "numero_item": 5,
+    "demandante_original": "Coordenação de Tecnologia da Informação",
+    "demandante_principal": "Coordenação de Tecnologia da Informação",
+    "descricao": "Aquisição de notebooks, monitores e estações de acoplamento para os núcleos do interior.",
+    "justificativa": "Necessidade institucional prevista no planejamento anual.",
+    "quantidade_original": "1 (um)",
+    "valor_estimado": "1384900.00",
+    "prioridade": "Alto",
+    "natureza": "Adesão a ata",
+    "detalhamento_natureza": null,
+    "data_previsao_original": "2026-03-01",
+    "mes_previsao": 3,
+    "situacao": "Em execução",
+    "processo_sei": "002214/2026",
+    "contrato": null,
+    "ata": null,
+    "etapa_atual": null,
+    "unidade_atual": null,
+    "valor_contratado": null,
+    "dias_sem_movimentacao": null,
+    "confianca_vinculo": null,
+    "unidades": [
+     {
+      "unidade": "Coordenação de Tecnologia da Informação",
+      "papel": "PRINCIPAL"
+     }
+    ],
+    "materiais": [],
+    "criado_em": "2025-12-18T10:00:00",
+    "atualizado_em": "2026-11-27T16:42:00",
+    "processo_sei_vinculado": "002214/2026",
+    "processo_sei_vinculado_em": "2026-10-14T09:30:00",
+    "estado_processo_sei": {
+     "numero_processo": "002214/2026",
+     "estado": "Em execução",
+     "etapa_atual": null,
+     "modalidade": null,
+     "atualizado_em": "2026-11-27T16:42:00"
+    }
+   },
+   {
+    "id": 258,
+    "exercicio": 2026,
+    "numero_item": 58,
+    "demandante_original": "Coordenação de Engenharia e Manutenção",
+    "demandante_principal": "Coordenação de Engenharia e Manutenção",
+    "descricao": "Reforma e adequação de acessibilidade do núcleo de atendimento da zona oeste da capital.",
+    "justificativa": "Necessidade institucional prevista no planejamento anual.",
+    "quantidade_original": "1 (um)",
+    "valor_estimado": "1129874.55",
+    "prioridade": "Alto",
+    "natureza": "Nova contratação",
+    "detalhamento_natureza": null,
+    "data_previsao_original": "2026-04-01",
+    "mes_previsao": 4,
+    "situacao": "Contratado",
+    "processo_sei": "006104/2025",
+    "contrato": "05/2026",
+    "ata": null,
+    "etapa_atual": null,
+    "unidade_atual": null,
+    "valor_contratado": null,
+    "dias_sem_movimentacao": null,
+    "confianca_vinculo": null,
+    "unidades": [
+     {
+      "unidade": "Coordenação de Engenharia e Manutenção",
+      "papel": "PRINCIPAL"
+     }
+    ],
+    "materiais": [],
+    "criado_em": "2025-12-18T10:00:00",
+    "atualizado_em": "2026-11-27T16:42:00",
+    "processo_sei_vinculado": "006104/2025",
+    "processo_sei_vinculado_em": "2026-10-14T09:30:00",
+    "estado_processo_sei": {
+     "numero_processo": "006104/2025",
+     "estado": "Contratado",
+     "etapa_atual": null,
+     "modalidade": null,
+     "atualizado_em": "2026-11-27T16:42:00"
+    }
+   },
+   {
+    "id": 273,
+    "exercicio": 2026,
+    "numero_item": 73,
+    "demandante_original": "Escola Superior da Defensoria",
+    "demandante_principal": "Escola Superior da Defensoria",
+    "descricao": "Contratação de plataforma de ensino a distância para cursos de formação de defensores e servidores.",
+    "justificativa": "Necessidade institucional prevista no planejamento anual.",
+    "quantidade_original": "1 (um)",
+    "valor_estimado": "186000.00",
+    "prioridade": "Médio",
+    "natureza": "Nova contratação",
+    "detalhamento_natureza": null,
+    "data_previsao_original": "2026-08-01",
+    "mes_previsao": 8,
+    "situacao": "Atrasado",
+    "processo_sei": null,
+    "contrato": null,
+    "ata": null,
+    "etapa_atual": null,
+    "unidade_atual": null,
+    "valor_contratado": null,
+    "dias_sem_movimentacao": null,
+    "confianca_vinculo": null,
+    "unidades": [
+     {
+      "unidade": "Escola Superior da Defensoria",
+      "papel": "PRINCIPAL"
+     }
+    ],
+    "materiais": [],
+    "criado_em": "2025-12-18T10:00:00",
+    "atualizado_em": "2026-11-27T16:42:00",
+    "processo_sei_vinculado": null,
+    "processo_sei_vinculado_em": null,
+    "estado_processo_sei": null
+   },
+   {
+    "id": 296,
+    "exercicio": 2026,
+    "numero_item": 96,
+    "demandante_original": "Coordenação de Comunicação Social",
+    "demandante_principal": "Coordenação de Comunicação Social",
+    "descricao": "Contratação de serviços de produção audiovisual para campanhas de orientação jurídica à população.",
+    "justificativa": "Necessidade institucional prevista no planejamento anual.",
+    "quantidade_original": "1 (um)",
+    "valor_estimado": "240000.00",
+    "prioridade": "Baixo",
+    "natureza": "Nova contratação",
+    "detalhamento_natureza": null,
+    "data_previsao_original": "2026-09-01",
+    "mes_previsao": 9,
+    "situacao": "Planejado",
+    "processo_sei": null,
+    "contrato": null,
+    "ata": null,
+    "etapa_atual": null,
+    "unidade_atual": null,
+    "valor_contratado": null,
+    "dias_sem_movimentacao": null,
+    "confianca_vinculo": null,
+    "unidades": [
+     {
+      "unidade": "Coordenação de Comunicação Social",
+      "papel": "PRINCIPAL"
+     }
+    ],
+    "materiais": [],
+    "criado_em": "2025-12-18T10:00:00",
+    "atualizado_em": "2026-11-27T16:42:00",
+    "processo_sei_vinculado": null,
+    "processo_sei_vinculado_em": null,
+    "estado_processo_sei": null
+   }
+  ],
+  "total": 152,
+  "pagina": 1,
+  "por_pagina": 10,
+  "total_paginas": 16
+ }
+}

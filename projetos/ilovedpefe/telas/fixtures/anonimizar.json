@@ -1,0 +1,16 @@
+{
+  "POST /api/tools/anonymize-pdf": {
+    "_arquivo": "assets_extra/anonimizar/documento-tarjado.pdf",
+    "_tipo": "application/pdf",
+    "_cabecalhos": {
+      "Content-Disposition": "attachment; filename=\"documento-tarjado.pdf\"",
+      "X-Anonymize-Report": "{\"pages\":1,\"ocrPages\":0,\"rasterizedPages\":0,\"regions\":7,\"removedAnnotations\":0,\"byType\":{\"processo\":1,\"email\":1,\"cpf\":2,\"telefone\":2,\"cep\":1},\"manualAreas\":0}",
+      "Access-Control-Expose-Headers": "Content-Disposition, X-Anonymize-Report, X-Conversion-Report",
+      "Cache-Control": "no-store"
+    }
+  },
+  "GET /api/_video/anonimizar/termo-declaracao-ficticio.pdf": {
+    "_arquivo": "assets_extra/anonimizar/termo-declaracao-ficticio.pdf",
+    "_tipo": "application/pdf"
+  }
+}

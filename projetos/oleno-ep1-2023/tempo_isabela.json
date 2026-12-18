@@ -1,0 +1,33 @@
+{
+ "dur": 151.8,
+ "bpm": 100,
+ "cenas": {
+  "00_vinheta": 0.0,
+  "01_ano": 3.6,
+  "02_orcamento": 12.0,
+  "03_lc329": 23.4,
+  "04_revisao": 37.2,
+  "05_resolucoes": 46.8,
+  "06_condege": 64.8,
+  "07_liberdade": 78.0,
+  "08_liberdade_numeros": 93.0,
+  "09_escola": 105.0,
+  "10_jornalismo": 117.6,
+  "11_placar": 130.2,
+  "12_gancho": 144.6
+ },
+ "falas": {
+  "01_ano": 3.85,
+  "02_orcamento": 12.25,
+  "03_lc329": 23.65,
+  "04_revisao": 37.45,
+  "05_resolucoes": 47.05,
+  "06_condege": 65.05,
+  "07_liberdade": 78.25,
+  "08_liberdade_numeros": 93.25,
+  "09_escola": 105.25,
+  "10_jornalismo": 117.85,
+  "11_placar": 130.45,
+  "12_gancho": 144.85
+ }
+}

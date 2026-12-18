@@ -1,0 +1,28 @@
+{
+ "POST /api/tools/pdf-to-word": {
+  "_arquivo": "assets_extra/word/peticao-alimentos.docx",
+  "_tipo": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+  "_cabecalhos": {
+   "Content-Disposition": "attachment; filename=\"peticao-alimentos.docx\"",
+   "X-Conversion-Report": "{\"mode\":\"editable\",\"pages\":2,\"ocrPages\":0,\"searchablePages\":0,\"imageOnlyPages\":0,\"failedPages\":[],\"tables\":1,\"images\":0}",
+   "Access-Control-Expose-Headers": "Content-Disposition, X-Conversion-Report"
+  }
+ },
+ "/api/_demo/word/peticao-alimentos.pdf": { "_arquivo": "assets_extra/word/peticao-alimentos.pdf", "_tipo": "application/pdf" },
+
+ "POST /api/scanner/pareamentos": { "id": "demo-7f3a", "url": "https://pdf.exemplo.def.br/celular#tk-demo-ficticio-0001", "expiraEm": 1796066100000 },
+ "/api/scanner/pareamentos/demo-7f3a/eventos": { "_arquivo": "assets_extra/escanear/sse-aguardando.txt", "_tipo": "text/event-stream", "_cabecalhos": { "Cache-Control": "no-cache" } },
+ "POST /api/scanner/pareamentos/demo-7f3a/confirmar-aparelho": { "_status": 204 },
+ "POST /api/scanner/pareamentos/demo-7f3a/encerrar": { "_status": 204 },
+ "POST /api/scanner/pareamentos/demo-7f3a/paginas/pg-1/retirar": { "_arquivo": "assets_extra/escanear/pagina-1.jpg", "_tipo": "image/jpeg" },
+ "POST /api/scanner/pareamentos/demo-7f3a/paginas/pg-2/retirar": { "_arquivo": "assets_extra/escanear/pagina-2.jpg", "_tipo": "image/jpeg" },
+ "POST /api/scanner/pareamentos/demo-7f3a/paginas/pg-3/retirar": { "_arquivo": "assets_extra/escanear/pagina-3.jpg", "_tipo": "image/jpeg" },
+
+ "POST /api/scanner/celular/conectar": { "segredo": "segredo-demo-ficticio", "codigo": "4821" },
+ "/api/scanner/celular/status": { "confirmado": true, "codigo": "4821" },
+ "POST /api/scanner/celular/paginas": { "_status": 204 },
+ "POST /api/scanner/celular/concluir": { "_status": 204 },
+ "/api/_demo/escanear/foto-1.jpg": { "_arquivo": "assets_extra/escanear/foto-1.jpg", "_tipo": "image/jpeg" },
+ "/api/_demo/escanear/foto-2.jpg": { "_arquivo": "assets_extra/escanear/foto-2.jpg", "_tipo": "image/jpeg" },
+ "/api/_demo/escanear/foto-3.jpg": { "_arquivo": "assets_extra/escanear/foto-3.jpg", "_tipo": "image/jpeg" }
+}

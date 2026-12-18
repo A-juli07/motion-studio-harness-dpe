@@ -1,0 +1,40 @@
+# dependências e ambientes
+node_modules/
+.venv/
+__pycache__/
+
+# gerado a cada render (refaz com os scripts)
+out/
+**/out/
+dados.js
+
+# código de sistemas da DPE copiado para renderizar telas (nunca versionar)
+**/src/
+**/src_master/
+
+# telas renderizadas e capturas (refaz com telas/)
+**/pages/
+**/pages_antes/
+**/assets/
+**/assets_antes/
+**/shots/
+
+# mídia pesada
+*.mp4
+*.mov
+*.mp3
+*.m4a
+entregas/
+
+# segredos
+.env
+*.env
+
+# logs
+**/faltando.log
+
+# GitHub (18/12/2026): arquivo/ vai junto, menos o que passa de 100 MB por arquivo
+!arquivo/condege_video/*.mp4
+arquivo/documentos_v5/sei_000527_2026.pdf
+.claude/settings.local.json
+Thumbs.db

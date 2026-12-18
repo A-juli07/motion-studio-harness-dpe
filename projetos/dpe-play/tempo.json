@@ -1,0 +1,38 @@
+{
+ "dur": 120,
+ "bpm": 100,
+ "cenas": {
+  "01_abertura": 0,
+  "02_portal": 6.6,
+  "03_nicole": 15,
+  "04_gestos": 23.4,
+  "05_quiz": 30.6,
+  "06_ligar": 39.6,
+  "07_caca": 47.4,
+  "08_balcao": 54,
+  "09_marta": 65.4,
+  "10_ouvir": 72,
+  "11_cuidado": 79.2,
+  "12_carimbo": 84,
+  "13_termo": 93.6,
+  "14_saiba": 103.2,
+  "15_fecho": 112.2
+ },
+ "falas": {
+  "01_abertura": 0.25,
+  "02_portal": 6.85,
+  "03_nicole": 15.25,
+  "04_gestos": 23.65,
+  "05_quiz": 30.85,
+  "06_ligar": 39.85,
+  "07_caca": 47.65,
+  "08_balcao": 54.25,
+  "09_marta": 65.65,
+  "10_ouvir": 72.25,
+  "11_cuidado": 79.45,
+  "12_carimbo": 84.25,
+  "13_termo": 93.85,
+  "14_saiba": 103.45,
+  "15_fecho": 112.45
+ }
+}

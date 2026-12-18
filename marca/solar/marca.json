@@ -1,0 +1,17 @@
+{
+  "sistema": "SOLAR (sistema de atendimento da DPE-RR)",
+  "codigo": "repositório solar-backend da DPE-RR (clone local de cada um; na máquina do Valdeir: ~/dpe/solar-ia-docs/solar-backend)",
+  "logos": { "verde": "marca/solar/logo-verde.png", "sol": "marca/solar/logo-sol.png", "app_192": "marca/solar/icone-192.png", "app_512": "marca/solar/icone-512.png" },
+  "cores": {
+    "_fonte": "passadas pela Naju (Ana Julia) em 12/11/2026",
+    "menu_fundo": "#1B694B",
+    "header_letras": "#FFFFFF",
+    "menu_letras": "#CDCDCD",
+    "header_fundo": "#1B694B",
+    "_header_fundo": "SUPOSIÇÃO: a mensagem veio sem esse código; confirmar com o usuário",
+    "destaque": "#FFCC00",
+    "fundo_escuro": "#04261A"
+  },
+  "tema_css": { "--sl-cor-cabecalho": "#1B694B", "--sl-cor-menu": "#1B694B", "--sl-cor-menu-texto": "#CDCDCD", "_nao_usar": "os padrões do tema.css (#075338/#0c4a33/#dbe7e1)" },
+  "falas_fixas": { "abertura": "Nova semana. Solar de cara nova.", "fecho": "Solar. Do cadastro à petição." }
+}

@@ -1,0 +1,16 @@
+{
+ "sistema": "iLoveDPEfe: ferramentas de PDF da DPE-RR pelo navegador",
+ "pronuncia": "ai lóv dê-pê-éfe (trocadilho com I love PDF). Na TTS escrever 'Ai lóv dê-pê-é-fe'",
+ "codigo": "git@gitlab.rr.def.br:defensoria/ilovedpefe.git (SSH porta 2211; clone em ~/ilovedpefe). Frontend React + Vite em frontend/",
+ "telas": "frontend real (vite) com a API respondida por telas/serve.mjs na :3001; ver projetos/ilovedpefe/telas/subir.sh",
+ "logos": {
+  "ilovedpefe": "marca/ilovedpefe/logo-ilovedpefe.svg (letras pretas; coração #3A8057; dobra #0BAE4C)"
+ },
+ "cores": {
+  "_fonte": "frontend/src/styles/index.css (commit uat 03af230). Não foram passadas pela pessoa.",
+  "brand_primary": "#3A8057",
+  "brand_secondary": "#204931",
+  "coracao_dobra": "#0BAE4C"
+ },
+ "login": "só acesso único (confirmado pela pessoa em 30/11/2026)"
+}

@@ -1,0 +1,25 @@
+{
+  "sistema": "ATLAS: Sistema Integrado de Gestão Administrativa (DPE-RR). No vídeo, nunca citar o SIGA",
+  "codigo": "git@gitlab.rr.def.br:defensoria/atlas.git (SSH na porta 2211; clone local em ~/atlas). Frontend Next.js 16 em frontend/",
+  "telas": "frontend real rodando (next dev) com a API respondida por telas/serve.mjs + fixtures; ver projetos/atlas/telas/subir.sh",
+  "logos": {
+    "atlas": "marca/atlas/logo-atlas.svg (tirado do componente components/ui/logo-atlas.tsx, tom escuro)",
+    "icone": "marca/atlas/icone-512.png",
+    "dpe_contraste": "marca/atlas/logo-dpe-contraste.png"
+  },
+  "cores": {
+    "_fonte": "frontend/tailwind.config.ts e components/ui/logo-atlas.tsx (commit uat dccc7c3). Não foram passadas pela pessoa: confirmar.",
+    "institucional_950": "#0C261C",
+    "institucional_900": "#0F2E22",
+    "institucional_700": "#1B4D3A",
+    "institucional_600": "#24644B",
+    "institucional_500": "#2C7A5B",
+    "institucional_100": "#E4F0EA",
+    "estrela_claro": "#8CCCA8",
+    "dpe_verde": "#3A8057",
+    "dpe_verde_escuro": "#204931",
+    "fundo": "#F5F7F6"
+  },
+  "fontes": { "ui": "Inter no CSS, mas sem webfont: no Windows cai em Segoe UI (system-ui). No render, fontconfig aponta system-ui para Segoe UI." },
+  "falas_fixas": { "abertura": "ATLAS: Sistema Integrado de Gestão Administrativa.", "fecho": "ATLAS. A gestão da Defensoria em um só lugar.", "_status": "aprovadas pela Ana Julia em 30/11/2026" }
+}

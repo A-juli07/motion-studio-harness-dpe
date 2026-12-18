@@ -1,0 +1,3 @@
+{
+  "/auth/me": {"id": 1, "login_ad": "00000000000", "nome": "Marina Albuquerque Teles", "email": "marina.teles@exemplo.def.br", "ativo": true, "perfis": ["ADMINISTRADOR", "GESTOR_CONTRATOS", "GESTOR_TRANSPARENCIA"]}
+}

@@ -1,0 +1,3093 @@
+{
+ "/cadastro/municipios": [
+  {
+   "id": 1,
+   "nome": "Boa Vista",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 2,
+   "nome": "Alto Alegre",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 3,
+   "nome": "Amajari",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 4,
+   "nome": "Bonfim",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 5,
+   "nome": "Cantá",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 6,
+   "nome": "Caracaraí",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 7,
+   "nome": "Caroebe",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 8,
+   "nome": "Iracema",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 9,
+   "nome": "Mucajaí",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 10,
+   "nome": "Normandia",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 11,
+   "nome": "Pacaraima",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 12,
+   "nome": "Rorainópolis",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 13,
+   "nome": "São João da Baliza",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 14,
+   "nome": "São Luiz",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 15,
+   "nome": "Uiramutã",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  }
+ ],
+ "/cadastro/unidades": [
+  {
+   "id": 1,
+   "nome": "Sede Administrativa",
+   "municipio_id": 1,
+   "endereco": "Av. das Palmeiras, 1200 — Centro",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 2,
+   "nome": "Núcleo Criminal",
+   "municipio_id": 1,
+   "endereco": "Rua dos Ipês, 340 — Centro",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 3,
+   "nome": "Núcleo Cível e de Família",
+   "municipio_id": 1,
+   "endereco": "Av. Rio Branco, 815 — São Pedro",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 4,
+   "nome": "Núcleo da Infância e Juventude",
+   "municipio_id": 1,
+   "endereco": "Rua Buriti, 77 — Aparecida",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 5,
+   "nome": "Núcleo de Defesa da Mulher",
+   "municipio_id": 1,
+   "endereco": "Rua Jatobá, 410 — Canarinho",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 6,
+   "nome": "Defensoria de Caracaraí",
+   "municipio_id": 6,
+   "endereco": "Av. Beira Rio, 52 — Centro",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 7,
+   "nome": "Defensoria de Rorainópolis",
+   "municipio_id": 12,
+   "endereco": "Av. Tancredo Neves, 905 — Centro",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 8,
+   "nome": "Defensoria de Pacaraima",
+   "municipio_id": 11,
+   "endereco": "Rua da Fronteira, 18 — Centro",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 9,
+   "nome": "Defensoria de Mucajaí",
+   "municipio_id": 9,
+   "endereco": "Av. Principal, 230 — Centro",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 10,
+   "nome": "Defensoria de São Luiz",
+   "municipio_id": 14,
+   "endereco": "Rua Sete de Setembro, 61 — Centro",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 11,
+   "nome": "Defensoria de Alto Alegre",
+   "municipio_id": 2,
+   "endereco": "Rua Castanheira, 140 — Centro",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 12,
+   "nome": "Defensoria de Bonfim",
+   "municipio_id": 4,
+   "endereco": "Av. Tacutu, 300 — Centro",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  }
+ ],
+ "/cadastro/responsaveis": [
+  {
+   "id": 1,
+   "nome": "Rogério Fontenele Cruz",
+   "matricula": "3104-2",
+   "funcao": "Diretor Administrativo",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 2,
+   "nome": "Patrícia Moura Vasconcelos",
+   "matricula": "2871-5",
+   "funcao": "Chefe do Patrimônio",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 3,
+   "nome": "Elias Barreto Nunes",
+   "matricula": "3310-8",
+   "funcao": "Coordenador do Núcleo Criminal",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 4,
+   "nome": "Camila Rezende Prado",
+   "matricula": "2954-1",
+   "funcao": "Coordenadora do Núcleo Cível",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 5,
+   "nome": "Henrique Sales Damasceno",
+   "matricula": "3022-7",
+   "funcao": "Chefe de Tecnologia da Informação",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 6,
+   "nome": "Luana Pimentel Araújo",
+   "matricula": "3187-0",
+   "funcao": "Coordenadora da Infância e Juventude",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 7,
+   "nome": "Otávio Cardim Lessa",
+   "matricula": "2790-3",
+   "funcao": "Defensor Coordenador — Caracaraí",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 8,
+   "nome": "Beatriz Quaresma Lins",
+   "matricula": "3256-9",
+   "funcao": "Defensora Coordenadora — Rorainópolis",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 9,
+   "nome": "Fábio Antunes Coelho",
+   "matricula": "3401-4",
+   "funcao": "Almoxarife",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 10,
+   "nome": "Simone Albano Ferraz",
+   "matricula": "3075-6",
+   "funcao": "Coordenadora de Defesa da Mulher",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  }
+ ],
+ "/cadastro/localizacoes": [
+  {
+   "id": 1,
+   "unidade_id": 1,
+   "piso": "Térreo",
+   "sala": "01",
+   "nome_setor": "Protocolo Geral",
+   "responsavel_patrimonial_id": 1,
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 2,
+   "unidade_id": 1,
+   "piso": "1º andar",
+   "sala": "104",
+   "nome_setor": "Gabinete da Defensoria-Geral",
+   "responsavel_patrimonial_id": 1,
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 3,
+   "unidade_id": 1,
+   "piso": "1º andar",
+   "sala": "112",
+   "nome_setor": "Diretoria Administrativa",
+   "responsavel_patrimonial_id": 1,
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 4,
+   "unidade_id": 1,
+   "piso": "2º andar",
+   "sala": "201",
+   "nome_setor": "Divisão de Patrimônio",
+   "responsavel_patrimonial_id": 2,
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 5,
+   "unidade_id": 1,
+   "piso": "2º andar",
+   "sala": "208",
+   "nome_setor": "Tecnologia da Informação",
+   "responsavel_patrimonial_id": 5,
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 6,
+   "unidade_id": 1,
+   "piso": "Subsolo",
+   "sala": "S1",
+   "nome_setor": "Almoxarifado Central",
+   "responsavel_patrimonial_id": 9,
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 7,
+   "unidade_id": 2,
+   "piso": "Térreo",
+   "sala": "03",
+   "nome_setor": "Atendimento Criminal",
+   "responsavel_patrimonial_id": 3,
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 8,
+   "unidade_id": 3,
+   "piso": "Térreo",
+   "sala": "05",
+   "nome_setor": "Atendimento de Família",
+   "responsavel_patrimonial_id": 4,
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 9,
+   "unidade_id": 4,
+   "piso": "Térreo",
+   "sala": "02",
+   "nome_setor": "Atendimento Infância e Juventude",
+   "responsavel_patrimonial_id": 6,
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 10,
+   "unidade_id": 5,
+   "piso": "Térreo",
+   "sala": "01",
+   "nome_setor": "Acolhimento à Mulher",
+   "responsavel_patrimonial_id": 10,
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 11,
+   "unidade_id": 6,
+   "piso": "Térreo",
+   "sala": "01",
+   "nome_setor": "Atendimento ao Público",
+   "responsavel_patrimonial_id": 7,
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 12,
+   "unidade_id": 7,
+   "piso": "Térreo",
+   "sala": "01",
+   "nome_setor": "Atendimento ao Público",
+   "responsavel_patrimonial_id": 8,
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  }
+ ],
+ "/cadastro/localizacoes-consulta": {
+  "itens": [
+   {
+    "id": 1,
+    "responsavel_patrimonial_id": 1,
+    "piso": "Térreo",
+    "sala": "01",
+    "nome_setor": "Protocolo Geral",
+    "unidade_nome": "Sede Administrativa",
+    "responsavel_nome": "Rogério Fontenele Cruz",
+    "total_bens": 64
+   },
+   {
+    "id": 2,
+    "responsavel_patrimonial_id": 1,
+    "piso": "1º andar",
+    "sala": "104",
+    "nome_setor": "Gabinete da Defensoria-Geral",
+    "unidade_nome": "Sede Administrativa",
+    "responsavel_nome": "Rogério Fontenele Cruz",
+    "total_bens": 92
+   },
+   {
+    "id": 3,
+    "responsavel_patrimonial_id": 1,
+    "piso": "1º andar",
+    "sala": "112",
+    "nome_setor": "Diretoria Administrativa",
+    "unidade_nome": "Sede Administrativa",
+    "responsavel_nome": "Rogério Fontenele Cruz",
+    "total_bens": 118
+   },
+   {
+    "id": 4,
+    "responsavel_patrimonial_id": 2,
+    "piso": "2º andar",
+    "sala": "201",
+    "nome_setor": "Divisão de Patrimônio",
+    "unidade_nome": "Sede Administrativa",
+    "responsavel_nome": "Patrícia Moura Vasconcelos",
+    "total_bens": 87
+   },
+   {
+    "id": 5,
+    "responsavel_patrimonial_id": 5,
+    "piso": "2º andar",
+    "sala": "208",
+    "nome_setor": "Tecnologia da Informação",
+    "unidade_nome": "Sede Administrativa",
+    "responsavel_nome": "Henrique Sales Damasceno",
+    "total_bens": 236
+   },
+   {
+    "id": 6,
+    "responsavel_patrimonial_id": 9,
+    "piso": "Subsolo",
+    "sala": "S1",
+    "nome_setor": "Almoxarifado Central",
+    "unidade_nome": "Sede Administrativa",
+    "responsavel_nome": "Fábio Antunes Coelho",
+    "total_bens": 41
+   },
+   {
+    "id": 7,
+    "responsavel_patrimonial_id": 3,
+    "piso": "Térreo",
+    "sala": "03",
+    "nome_setor": "Atendimento Criminal",
+    "unidade_nome": "Núcleo Criminal",
+    "responsavel_nome": "Elias Barreto Nunes",
+    "total_bens": 76
+   },
+   {
+    "id": 8,
+    "responsavel_patrimonial_id": 4,
+    "piso": "Térreo",
+    "sala": "05",
+    "nome_setor": "Atendimento de Família",
+    "unidade_nome": "Núcleo Cível e de Família",
+    "responsavel_nome": "Camila Rezende Prado",
+    "total_bens": 83
+   },
+   {
+    "id": 9,
+    "responsavel_patrimonial_id": 6,
+    "piso": "Térreo",
+    "sala": "02",
+    "nome_setor": "Atendimento Infância e Juventude",
+    "unidade_nome": "Núcleo da Infância e Juventude",
+    "responsavel_nome": "Luana Pimentel Araújo",
+    "total_bens": 58
+   },
+   {
+    "id": 10,
+    "responsavel_patrimonial_id": 10,
+    "piso": "Térreo",
+    "sala": "01",
+    "nome_setor": "Acolhimento à Mulher",
+    "unidade_nome": "Núcleo de Defesa da Mulher",
+    "responsavel_nome": "Simone Albano Ferraz",
+    "total_bens": 49
+   },
+   {
+    "id": 11,
+    "responsavel_patrimonial_id": 7,
+    "piso": "Térreo",
+    "sala": "01",
+    "nome_setor": "Atendimento ao Público",
+    "unidade_nome": "Defensoria de Caracaraí",
+    "responsavel_nome": "Otávio Cardim Lessa",
+    "total_bens": 61
+   },
+   {
+    "id": 12,
+    "responsavel_patrimonial_id": 8,
+    "piso": "Térreo",
+    "sala": "01",
+    "nome_setor": "Atendimento ao Público",
+    "unidade_nome": "Defensoria de Rorainópolis",
+    "responsavel_nome": "Beatriz Quaresma Lins",
+    "total_bens": 57
+   }
+  ],
+  "total": 214,
+  "pagina": 1,
+  "por_pagina": 12,
+  "total_paginas": 18
+ },
+ "/cadastro/contas-contabeis": [
+  {
+   "codigo": "1.2.3.1.1.01.03.00",
+   "descricao": "APARELHOS E EQUIPAMENTOS DE COMUNICAÇÃO",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "codigo": "1.2.3.1.1.01.24.00",
+   "descricao": "MÁQUINAS, APARELHOS E UTENSÍLIOS DE ESCRITÓRIOS",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "codigo": "1.2.3.1.1.01.27.00",
+   "descricao": "MOBILIÁRIO EM GERAL",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "codigo": "1.2.3.1.1.01.33.00",
+   "descricao": "EQUIPAMENTOS DE PROCESSAMENTO DE DADOS",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "codigo": "1.2.3.1.1.01.38.00",
+   "descricao": "EQUIPAMENTOS PARA ÁUDIO, VÍDEO E FOTO",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "codigo": "1.2.3.1.1.01.39.00",
+   "descricao": "EQUIPAMENTOS PARA REFRIGERAÇÃO, CIRCULAÇÃO E CONDICIONAMENTO DE AR",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "codigo": "1.2.3.1.1.01.52.00",
+   "descricao": "VEÍCULOS DE TRAÇÃO MECÂNICA",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  }
+ ],
+ "/cadastro/bens-consulta": {
+  "itens": [
+   {
+    "id": 5100,
+    "tombamento": "DPE 07412",
+    "descricao": "Notebook 14\" Core i7, 16 GB, SSD 512 GB",
+    "natureza": "MATERIAL_PERMANENTE",
+    "situacao": "ATIVO",
+    "conta_contabil_codigo": "1.2.3.1.1.01.33.00",
+    "valor_aquisicao": "6890.00",
+    "responsavel_nome": "Rogério Fontenele Cruz"
+   },
+   {
+    "id": 5101,
+    "tombamento": "DPE 07409",
+    "descricao": "Armário alto em MDF com 2 portas",
+    "natureza": "MATERIAL_PERMANENTE",
+    "situacao": "ATIVO",
+    "conta_contabil_codigo": "1.2.3.1.1.01.27.00",
+    "valor_aquisicao": "1215.50",
+    "responsavel_nome": "Henrique Sales Damasceno"
+   },
+   {
+    "id": 5102,
+    "tombamento": "DPE 07406",
+    "descricao": "Fragmentadora de papel 15 folhas",
+    "natureza": "MATERIAL_PERMANENTE",
+    "situacao": "EM_REPARO",
+    "conta_contabil_codigo": "1.2.3.1.1.01.24.00",
+    "valor_aquisicao": "1390.00",
+    "responsavel_nome": "Patrícia Moura Vasconcelos"
+   },
+   {
+    "id": 5103,
+    "tombamento": "DPE 07403",
+    "descricao": "Monitor LED 24\" Full HD",
+    "natureza": "MATERIAL_PERMANENTE",
+    "situacao": "ATIVO",
+    "conta_contabil_codigo": "1.2.3.1.1.01.33.00",
+    "valor_aquisicao": "1149.90",
+    "responsavel_nome": "Elias Barreto Nunes"
+   },
+   {
+    "id": 5104,
+    "tombamento": "DPE 07400",
+    "descricao": "Ar-condicionado split inverter 18.000 BTUs",
+    "natureza": "MATERIAL_PERMANENTE",
+    "situacao": "CEDIDO",
+    "conta_contabil_codigo": "1.2.3.1.1.01.39.00",
+    "valor_aquisicao": "3690.00",
+    "responsavel_nome": "Camila Rezende Prado"
+   },
+   {
+    "id": 5105,
+    "tombamento": "DPE 07397",
+    "descricao": "Switch gerenciável 24 portas",
+    "natureza": "MATERIAL_PERMANENTE",
+    "situacao": "ATIVO",
+    "conta_contabil_codigo": "1.2.3.1.1.01.33.00",
+    "valor_aquisicao": "5240.00",
+    "responsavel_nome": "Luana Pimentel Araújo"
+   },
+   {
+    "id": 5106,
+    "tombamento": "DPE 07394",
+    "descricao": "Microcomputador desktop Core i5, 16 GB",
+    "natureza": "MATERIAL_PERMANENTE",
+    "situacao": "ATIVO",
+    "conta_contabil_codigo": "1.2.3.1.1.01.33.00",
+    "valor_aquisicao": "4980.00",
+    "responsavel_nome": "Otávio Cardim Lessa"
+   },
+   {
+    "id": 5107,
+    "tombamento": "DPE 07391",
+    "descricao": "Impressora multifuncional laser monocromática",
+    "natureza": "MATERIAL_PERMANENTE",
+    "situacao": "OCIOSO",
+    "conta_contabil_codigo": "1.2.3.1.1.01.24.00",
+    "valor_aquisicao": "2870.00",
+    "responsavel_nome": "Beatriz Quaresma Lins"
+   },
+   {
+    "id": 5108,
+    "tombamento": "DPE 07388",
+    "descricao": "Estação de trabalho com gaveteiro",
+    "natureza": "MATERIAL_PERMANENTE",
+    "situacao": "ATIVO",
+    "conta_contabil_codigo": "1.2.3.1.1.01.27.00",
+    "valor_aquisicao": "2160.00",
+    "responsavel_nome": "Simone Albano Ferraz"
+   },
+   {
+    "id": 5109,
+    "tombamento": "DPE 07385",
+    "descricao": "Cadeira giratória ergonômica com braços",
+    "natureza": "MATERIAL_PERMANENTE",
+    "situacao": "ATIVO",
+    "conta_contabil_codigo": "1.2.3.1.1.01.27.00",
+    "valor_aquisicao": "1289.00",
+    "responsavel_nome": "Henrique Sales Damasceno"
+   },
+   {
+    "id": 5110,
+    "tombamento": "DPE 07382",
+    "descricao": "Projetor multimídia 4.000 lumens",
+    "natureza": "MATERIAL_PERMANENTE",
+    "situacao": "EM_PROCESSO_DE_BAIXA",
+    "conta_contabil_codigo": "1.2.3.1.1.01.38.00",
+    "valor_aquisicao": "3450.00",
+    "responsavel_nome": "Rogério Fontenele Cruz"
+   },
+   {
+    "id": 5111,
+    "tombamento": "DPE 07379",
+    "descricao": "Camionete cabine dupla 4x4 diesel",
+    "natureza": "MATERIAL_PERMANENTE",
+    "situacao": "ATIVO",
+    "conta_contabil_codigo": "1.2.3.1.1.01.52.00",
+    "valor_aquisicao": "289900.00",
+    "responsavel_nome": "Henrique Sales Damasceno"
+   },
+   {
+    "id": 5112,
+    "tombamento": "DPE 07376",
+    "descricao": "Mesa de trabalho em L 1,40 x 1,40 m",
+    "natureza": "MATERIAL_PERMANENTE",
+    "situacao": "ATIVO",
+    "conta_contabil_codigo": "1.2.3.1.1.01.27.00",
+    "valor_aquisicao": "1740.00",
+    "responsavel_nome": "Patrícia Moura Vasconcelos"
+   },
+   {
+    "id": 5113,
+    "tombamento": "DPE 07373",
+    "descricao": "Telefone IP com display",
+    "natureza": "MATERIAL_PERMANENTE",
+    "situacao": "ATIVO",
+    "conta_contabil_codigo": "1.2.3.1.1.01.03.00",
+    "valor_aquisicao": "689.00",
+    "responsavel_nome": "Elias Barreto Nunes"
+   },
+   {
+    "id": 5114,
+    "tombamento": "DPE 07370",
+    "descricao": "Notebook 14\" Core i7, 16 GB, SSD 512 GB",
+    "natureza": "MATERIAL_PERMANENTE",
+    "situacao": "EXTRAVIADO",
+    "conta_contabil_codigo": "1.2.3.1.1.01.33.00",
+    "valor_aquisicao": "6890.00",
+    "responsavel_nome": "Camila Rezende Prado"
+   },
+   {
+    "id": 5115,
+    "tombamento": "DPE 07367",
+    "descricao": "Armário alto em MDF com 2 portas",
+    "natureza": "MATERIAL_PERMANENTE",
+    "situacao": "ATIVO",
+    "conta_contabil_codigo": "1.2.3.1.1.01.27.00",
+    "valor_aquisicao": "1215.50",
+    "responsavel_nome": "Luana Pimentel Araújo"
+   },
+   {
+    "id": 5116,
+    "tombamento": "DPE 07364",
+    "descricao": "Fragmentadora de papel 15 folhas",
+    "natureza": "MATERIAL_PERMANENTE",
+    "situacao": "ATIVO",
+    "conta_contabil_codigo": "1.2.3.1.1.01.24.00",
+    "valor_aquisicao": "1390.00",
+    "responsavel_nome": "Otávio Cardim Lessa"
+   },
+   {
+    "id": 5117,
+    "tombamento": "DPE 07361",
+    "descricao": "Monitor LED 24\" Full HD",
+    "natureza": "MATERIAL_PERMANENTE",
+    "situacao": "EM_REPARO",
+    "conta_contabil_codigo": "1.2.3.1.1.01.33.00",
+    "valor_aquisicao": "1149.90",
+    "responsavel_nome": "Beatriz Quaresma Lins"
+   },
+   {
+    "id": 5118,
+    "tombamento": "DPE 07358",
+    "descricao": "Ar-condicionado split inverter 18.000 BTUs",
+    "natureza": "MATERIAL_PERMANENTE",
+    "situacao": "ATIVO",
+    "conta_contabil_codigo": "1.2.3.1.1.01.39.00",
+    "valor_aquisicao": "3690.00",
+    "responsavel_nome": "Simone Albano Ferraz"
+   },
+   {
+    "id": 5119,
+    "tombamento": "DPE 07355",
+    "descricao": "Switch gerenciável 24 portas",
+    "natureza": "MATERIAL_PERMANENTE",
+    "situacao": "ATIVO",
+    "conta_contabil_codigo": "1.2.3.1.1.01.33.00",
+    "valor_aquisicao": "5240.00",
+    "responsavel_nome": "Henrique Sales Damasceno"
+   }
+  ],
+  "total": 4862,
+  "pagina": 1,
+  "por_pagina": 20,
+  "total_paginas": 244
+ },
+ "/cadastro/bens-consulta/contagem-conservacao": [
+  {
+   "estado_conservacao": "NOVO",
+   "quantidade": 812
+  },
+  {
+   "estado_conservacao": "BOM",
+   "quantidade": 2741
+  },
+  {
+   "estado_conservacao": "REGULAR",
+   "quantidade": 1036
+  },
+  {
+   "estado_conservacao": "RUIM",
+   "quantidade": 198
+  },
+  {
+   "estado_conservacao": "INSERVIVEL",
+   "quantidade": 75
+  }
+ ],
+ "/patrimonio/dashboard": {
+  "bens_ativos": 4862,
+  "unidades": 12,
+  "localizacoes": 214,
+  "valor_contabil_liquido": "18734512.37",
+  "inventarios_abertos": [
+   {
+    "inventario_id": 7,
+    "periodo_inicio": "2026-10-01",
+    "periodo_fim": "2026-12-18",
+    "total_bens_escopo": 4862,
+    "total_vistorias": 3518
+   }
+  ],
+  "situacoes_bens": [
+   {
+    "situacao": "ATIVO",
+    "quantidade": 4417
+   },
+   {
+    "situacao": "OCIOSO",
+    "quantidade": 168
+   },
+   {
+    "situacao": "EM_REPARO",
+    "quantidade": 74
+   },
+   {
+    "situacao": "CEDIDO",
+    "quantidade": 112
+   },
+   {
+    "situacao": "EXTRAVIADO",
+    "quantidade": 9
+   },
+   {
+    "situacao": "EM_PROCESSO_DE_BAIXA",
+    "quantidade": 82
+   }
+  ]
+ },
+ "/cadastro/imoveis-consulta": {
+  "itens": [
+   {
+    "id": 9001,
+    "tombamento": "DPE-IM 0001",
+    "descricao": "Prédio da Sede Administrativa",
+    "situacao_regularizacao": "REGULARIZADO",
+    "estado_conservacao": "BOM",
+    "tipo_imovel": "PREDIO",
+    "municipio_nome": "Boa Vista",
+    "endereco": "Av. das Palmeiras, 1200 — Centro",
+    "area_m2": "2840.00"
+   },
+   {
+    "id": 9002,
+    "tombamento": "DPE-IM 0002",
+    "descricao": "Prédio do Núcleo Criminal",
+    "situacao_regularizacao": "REGULARIZADO",
+    "estado_conservacao": "BOM",
+    "tipo_imovel": "PREDIO",
+    "municipio_nome": "Boa Vista",
+    "endereco": "Rua dos Ipês, 340 — Centro",
+    "area_m2": "1120.50"
+   },
+   {
+    "id": 9003,
+    "tombamento": "DPE-IM 0003",
+    "descricao": "Prédio do Núcleo Cível e de Família",
+    "situacao_regularizacao": "EM_REGULARIZACAO",
+    "estado_conservacao": "REGULAR",
+    "tipo_imovel": "PREDIO",
+    "municipio_nome": "Boa Vista",
+    "endereco": "Av. Rio Branco, 815 — São Pedro",
+    "area_m2": "980.00"
+   },
+   {
+    "id": 9004,
+    "tombamento": "DPE-IM 0004",
+    "descricao": "Prédio da Defensoria de Caracaraí",
+    "situacao_regularizacao": "REGULARIZADO",
+    "estado_conservacao": "BOM",
+    "tipo_imovel": "PREDIO",
+    "municipio_nome": "Caracaraí",
+    "endereco": "Av. Beira Rio, 52 — Centro",
+    "area_m2": "410.00"
+   },
+   {
+    "id": 9005,
+    "tombamento": "DPE-IM 0005",
+    "descricao": "Prédio da Defensoria de Rorainópolis",
+    "situacao_regularizacao": "REGULARIZADO",
+    "estado_conservacao": "NOVO",
+    "tipo_imovel": "PREDIO",
+    "municipio_nome": "Rorainópolis",
+    "endereco": "Av. Tancredo Neves, 905 — Centro",
+    "area_m2": "385.00"
+   },
+   {
+    "id": 9006,
+    "tombamento": "DPE-IM 0006",
+    "descricao": "Terreno para a futura sede de Pacaraima",
+    "situacao_regularizacao": "DEMANDA_PROVIDENCIAS",
+    "estado_conservacao": null,
+    "tipo_imovel": "TERRENO",
+    "municipio_nome": "Pacaraima",
+    "endereco": "Rua da Fronteira, lote 18 — Centro",
+    "area_m2": "1500.00"
+   },
+   {
+    "id": 9007,
+    "tombamento": "DPE-IM 0007",
+    "descricao": "Prédio da Defensoria de Mucajaí",
+    "situacao_regularizacao": "EM_REGULARIZACAO",
+    "estado_conservacao": "REGULAR",
+    "tipo_imovel": "PREDIO",
+    "municipio_nome": "Mucajaí",
+    "endereco": "Av. Principal, 230 — Centro",
+    "area_m2": "320.00"
+   },
+   {
+    "id": 9008,
+    "tombamento": "DPE-IM 0008",
+    "descricao": "Prédio da Defensoria de Bonfim",
+    "situacao_regularizacao": "REGULARIZADO",
+    "estado_conservacao": "BOM",
+    "tipo_imovel": "PREDIO",
+    "municipio_nome": "Bonfim",
+    "endereco": "Av. Tacutu, 300 — Centro",
+    "area_m2": "290.00"
+   },
+   {
+    "id": 9009,
+    "tombamento": "DPE-IM 0009",
+    "descricao": "Terreno anexo à Sede Administrativa",
+    "situacao_regularizacao": "REGULARIZADO",
+    "estado_conservacao": null,
+    "tipo_imovel": "TERRENO",
+    "municipio_nome": "Boa Vista",
+    "endereco": "Av. das Palmeiras, lote 1210 — Centro",
+    "area_m2": "1250.00"
+   },
+   {
+    "id": 9010,
+    "tombamento": "DPE-IM 0010",
+    "descricao": "Prédio da Defensoria de São Luiz",
+    "situacao_regularizacao": "DEMANDA_PROVIDENCIAS",
+    "estado_conservacao": "REGULAR",
+    "tipo_imovel": "PREDIO",
+    "municipio_nome": "São Luiz",
+    "endereco": "Rua Sete de Setembro, 61 — Centro",
+    "area_m2": "260.00"
+   }
+  ],
+  "pontos": [
+   {
+    "id": 9001,
+    "tombamento": "DPE-IM 0001",
+    "descricao": "Prédio da Sede Administrativa",
+    "latitude": 2.8235,
+    "longitude": -60.6758,
+    "situacao_regularizacao": "REGULARIZADO"
+   },
+   {
+    "id": 9002,
+    "tombamento": "DPE-IM 0002",
+    "descricao": "Prédio do Núcleo Criminal",
+    "latitude": 2.8197,
+    "longitude": -60.6712,
+    "situacao_regularizacao": "REGULARIZADO"
+   },
+   {
+    "id": 9003,
+    "tombamento": "DPE-IM 0003",
+    "descricao": "Prédio do Núcleo Cível e de Família",
+    "latitude": 2.8302,
+    "longitude": -60.6904,
+    "situacao_regularizacao": "EM_REGULARIZACAO"
+   },
+   {
+    "id": 9004,
+    "tombamento": "DPE-IM 0004",
+    "descricao": "Prédio da Defensoria de Caracaraí",
+    "latitude": 1.816,
+    "longitude": -61.1278,
+    "situacao_regularizacao": "REGULARIZADO"
+   },
+   {
+    "id": 9005,
+    "tombamento": "DPE-IM 0005",
+    "descricao": "Prédio da Defensoria de Rorainópolis",
+    "latitude": 0.9461,
+    "longitude": -60.418,
+    "situacao_regularizacao": "REGULARIZADO"
+   },
+   {
+    "id": 9006,
+    "tombamento": "DPE-IM 0006",
+    "descricao": "Terreno para a futura sede de Pacaraima",
+    "latitude": 4.4799,
+    "longitude": -61.1477,
+    "situacao_regularizacao": "DEMANDA_PROVIDENCIAS"
+   },
+   {
+    "id": 9007,
+    "tombamento": "DPE-IM 0007",
+    "descricao": "Prédio da Defensoria de Mucajaí",
+    "latitude": 2.4398,
+    "longitude": -60.9096,
+    "situacao_regularizacao": "EM_REGULARIZACAO"
+   },
+   {
+    "id": 9008,
+    "tombamento": "DPE-IM 0008",
+    "descricao": "Prédio da Defensoria de Bonfim",
+    "latitude": 3.3613,
+    "longitude": -59.8333,
+    "situacao_regularizacao": "REGULARIZADO"
+   },
+   {
+    "id": 9009,
+    "tombamento": "DPE-IM 0009",
+    "descricao": "Terreno anexo à Sede Administrativa",
+    "latitude": 2.8241,
+    "longitude": -60.677,
+    "situacao_regularizacao": "REGULARIZADO"
+   },
+   {
+    "id": 9010,
+    "tombamento": "DPE-IM 0010",
+    "descricao": "Prédio da Defensoria de São Luiz",
+    "latitude": 1.0108,
+    "longitude": -60.041,
+    "situacao_regularizacao": "DEMANDA_PROVIDENCIAS"
+   }
+  ],
+  "total": 10,
+  "area_total_m2": "9355.50",
+  "regularizados": 6,
+  "com_pendencia": 4,
+  "pagina": 1,
+  "por_pagina": 10,
+  "total_paginas": 1
+ },
+ "/inventario/inventarios-consulta": {
+  "itens": [
+   {
+    "id": 7,
+    "periodo_inicio": "2026-10-01",
+    "periodo_fim": "2026-12-18",
+    "status": "ABERTO",
+    "total_unidades": 12
+   },
+   {
+    "id": 6,
+    "periodo_inicio": "2025-10-06",
+    "periodo_fim": "2025-12-12",
+    "status": "FECHADO",
+    "total_unidades": 12
+   },
+   {
+    "id": 5,
+    "periodo_inicio": "2024-10-07",
+    "periodo_fim": "2024-12-13",
+    "status": "FECHADO",
+    "total_unidades": 11
+   },
+   {
+    "id": 4,
+    "periodo_inicio": "2023-10-02",
+    "periodo_fim": "2023-12-15",
+    "status": "FECHADO",
+    "total_unidades": 11
+   },
+   {
+    "id": 3,
+    "periodo_inicio": "2022-10-03",
+    "periodo_fim": "2022-12-16",
+    "status": "FECHADO",
+    "total_unidades": 10
+   }
+  ],
+  "total": 5,
+  "pagina": 1,
+  "por_pagina": 20,
+  "total_paginas": 1
+ },
+ "/inventario/inventarios/7": {
+  "id": 7,
+  "periodo_inicio": "2026-10-01",
+  "periodo_fim": "2026-12-18",
+  "status": "ABERTO",
+  "comissao_responsavel": "Comissão de Inventário — Portaria nº 812/2026",
+  "criado_em": "2026-09-28T09:12:00-04:00"
+ },
+ "/inventario/inventarios/7/resumo": {
+  "unidades": [
+   {
+    "id": 1,
+    "nome": "Sede Administrativa",
+    "municipio_nome": "Boa Vista"
+   },
+   {
+    "id": 2,
+    "nome": "Núcleo Criminal",
+    "municipio_nome": "Boa Vista"
+   },
+   {
+    "id": 3,
+    "nome": "Núcleo Cível e de Família",
+    "municipio_nome": "Boa Vista"
+   },
+   {
+    "id": 4,
+    "nome": "Núcleo da Infância e Juventude",
+    "municipio_nome": "Boa Vista"
+   },
+   {
+    "id": 5,
+    "nome": "Núcleo de Defesa da Mulher",
+    "municipio_nome": "Boa Vista"
+   },
+   {
+    "id": 6,
+    "nome": "Defensoria de Caracaraí",
+    "municipio_nome": "Caracaraí"
+   },
+   {
+    "id": 7,
+    "nome": "Defensoria de Rorainópolis",
+    "municipio_nome": "Rorainópolis"
+   },
+   {
+    "id": 8,
+    "nome": "Defensoria de Pacaraima",
+    "municipio_nome": "Pacaraima"
+   },
+   {
+    "id": 9,
+    "nome": "Defensoria de Mucajaí",
+    "municipio_nome": "Mucajaí"
+   },
+   {
+    "id": 10,
+    "nome": "Defensoria de São Luiz",
+    "municipio_nome": "São Luiz"
+   },
+   {
+    "id": 11,
+    "nome": "Defensoria de Alto Alegre",
+    "municipio_nome": "Alto Alegre"
+   },
+   {
+    "id": 12,
+    "nome": "Defensoria de Bonfim",
+    "municipio_nome": "Bonfim"
+   }
+  ],
+  "total_vistorias": 3518,
+  "total_conferencias": 3518,
+  "conciliados": 3437,
+  "divergentes": 52,
+  "incorporacoes_pendentes": 29
+ },
+ "/inventario/inventarios/7/conferencias-consulta": {
+  "itens": [
+   {
+    "id": 40100,
+    "localizacao_id": 5,
+    "localizacao_rotulo": "Tecnologia da Informação — Sala 208 (Sede Administrativa)",
+    "bem_id": 5100,
+    "bem_tombamento": "DPE 07412",
+    "bem_descricao": "Notebook 14\" Core i7, 16 GB, SSD 512 GB",
+    "descricao_excedente": null,
+    "vistoria_id": 30200,
+    "categoria": "DIVERGENTE",
+    "status_divergencia": "AGUARDANDO_MANIFESTACAO",
+    "prazo_manifestacao": "2026-12-10"
+   },
+   {
+    "id": 40101,
+    "localizacao_id": 2,
+    "localizacao_rotulo": "Gabinete da Defensoria-Geral — Sala 104 (Sede Administrativa)",
+    "bem_id": 5101,
+    "bem_tombamento": "DPE 07409",
+    "bem_descricao": "Armário alto em MDF com 2 portas",
+    "descricao_excedente": null,
+    "vistoria_id": 30201,
+    "categoria": "CONCILIADO",
+    "status_divergencia": null,
+    "prazo_manifestacao": null
+   },
+   {
+    "id": 40102,
+    "localizacao_id": 7,
+    "localizacao_rotulo": "Atendimento Criminal — Sala 03 (Núcleo Criminal)",
+    "bem_id": null,
+    "bem_tombamento": null,
+    "bem_descricao": null,
+    "descricao_excedente": "Cadeira fixa estofada azul, sem plaqueta",
+    "vistoria_id": 30202,
+    "categoria": "INCORPORACAO_PENDENTE",
+    "status_divergencia": null,
+    "prazo_manifestacao": null
+   },
+   {
+    "id": 40103,
+    "localizacao_id": 3,
+    "localizacao_rotulo": "Diretoria Administrativa — Sala 112 (Sede Administrativa)",
+    "bem_id": 5102,
+    "bem_tombamento": "DPE 07406",
+    "bem_descricao": "Fragmentadora de papel 15 folhas",
+    "descricao_excedente": null,
+    "vistoria_id": 30203,
+    "categoria": "CONCILIADO",
+    "status_divergencia": null,
+    "prazo_manifestacao": null
+   },
+   {
+    "id": 40104,
+    "localizacao_id": 11,
+    "localizacao_rotulo": "Atendimento ao Público — Sala 01 (Defensoria de Caracaraí)",
+    "bem_id": 5103,
+    "bem_tombamento": "DPE 07403",
+    "bem_descricao": "Monitor LED 24\" Full HD",
+    "descricao_excedente": null,
+    "vistoria_id": 30204,
+    "categoria": "DIVERGENTE",
+    "status_divergencia": "JUSTIFICADO",
+    "prazo_manifestacao": "2026-12-04"
+   },
+   {
+    "id": 40105,
+    "localizacao_id": 4,
+    "localizacao_rotulo": "Divisão de Patrimônio — Sala 201 (Sede Administrativa)",
+    "bem_id": 5104,
+    "bem_tombamento": "DPE 07400",
+    "bem_descricao": "Ar-condicionado split inverter 18.000 BTUs",
+    "descricao_excedente": null,
+    "vistoria_id": 30205,
+    "categoria": "CONCILIADO",
+    "status_divergencia": null,
+    "prazo_manifestacao": null
+   },
+   {
+    "id": 40106,
+    "localizacao_id": 8,
+    "localizacao_rotulo": "Atendimento de Família — Sala 05 (Núcleo Cível e de Família)",
+    "bem_id": 5105,
+    "bem_tombamento": "DPE 07397",
+    "bem_descricao": "Switch gerenciável 24 portas",
+    "descricao_excedente": null,
+    "vistoria_id": 30206,
+    "categoria": "CONCILIADO",
+    "status_divergencia": null,
+    "prazo_manifestacao": null
+   },
+   {
+    "id": 40107,
+    "localizacao_id": 6,
+    "localizacao_rotulo": "Almoxarifado Central — Sala S1 (Sede Administrativa)",
+    "bem_id": 5106,
+    "bem_tombamento": "DPE 07394",
+    "bem_descricao": "Microcomputador desktop Core i5, 16 GB",
+    "descricao_excedente": null,
+    "vistoria_id": 30207,
+    "categoria": "DIVERGENTE",
+    "status_divergencia": "RECOMENDADA_BAIXA",
+    "prazo_manifestacao": "2026-11-27"
+   },
+   {
+    "id": 40108,
+    "localizacao_id": 9,
+    "localizacao_rotulo": "Atendimento Infância e Juventude — Sala 02 (Núcleo da Infância e Juventude)",
+    "bem_id": 5107,
+    "bem_tombamento": "DPE 07391",
+    "bem_descricao": "Impressora multifuncional laser monocromática",
+    "descricao_excedente": null,
+    "vistoria_id": 30208,
+    "categoria": "CONCILIADO",
+    "status_divergencia": null,
+    "prazo_manifestacao": null
+   },
+   {
+    "id": 40109,
+    "localizacao_id": 12,
+    "localizacao_rotulo": "Atendimento ao Público — Sala 01 (Defensoria de Rorainópolis)",
+    "bem_id": null,
+    "bem_tombamento": null,
+    "bem_descricao": null,
+    "descricao_excedente": "Estabilizador 1 kVA, sem identificação",
+    "vistoria_id": 30209,
+    "categoria": "INCORPORACAO_PENDENTE",
+    "status_divergencia": null,
+    "prazo_manifestacao": null
+   },
+   {
+    "id": 40110,
+    "localizacao_id": 10,
+    "localizacao_rotulo": "Acolhimento à Mulher — Sala 01 (Núcleo de Defesa da Mulher)",
+    "bem_id": 5108,
+    "bem_tombamento": "DPE 07388",
+    "bem_descricao": "Estação de trabalho com gaveteiro",
+    "descricao_excedente": null,
+    "vistoria_id": 30210,
+    "categoria": "CONCILIADO",
+    "status_divergencia": null,
+    "prazo_manifestacao": null
+   },
+   {
+    "id": 40111,
+    "localizacao_id": 1,
+    "localizacao_rotulo": "Protocolo Geral — Sala 01 (Sede Administrativa)",
+    "bem_id": 5109,
+    "bem_tombamento": "DPE 07385",
+    "bem_descricao": "Cadeira giratória ergonômica com braços",
+    "descricao_excedente": null,
+    "vistoria_id": 30211,
+    "categoria": "DIVERGENTE",
+    "status_divergencia": "NAO_JUSTIFICADO",
+    "prazo_manifestacao": "2026-11-25"
+   }
+  ],
+  "total": 3518,
+  "pagina": 1,
+  "total_paginas": 294
+ },
+ "/depreciacao/bens": {
+  "itens": [
+   {
+    "bem_patrimonial_id": 5100,
+    "tombamento": "DPE 07412",
+    "descricao": "Notebook 14\" Core i7, 16 GB, SSD 512 GB",
+    "conta_contabil_codigo": "1.2.3.1.1.01.33.00",
+    "conta_contabil_descricao": "EQUIPAMENTOS DE PROCESSAMENTO DE DADOS",
+    "situacao": "ATIVO",
+    "valor_aquisicao": "6890.00",
+    "valor_apos_reavaliacao": null,
+    "valor_residual": "689.00",
+    "depreciacao_acumulada": "1240.20",
+    "valor_contabil_liquido": "5649.80",
+    "fonte_valor_contabil_liquido": "apuracao"
+   },
+   {
+    "bem_patrimonial_id": 5101,
+    "tombamento": "DPE 07409",
+    "descricao": "Armário alto em MDF com 2 portas",
+    "conta_contabil_codigo": "1.2.3.1.1.01.27.00",
+    "conta_contabil_descricao": "MOBILIÁRIO EM GERAL",
+    "situacao": "ATIVO",
+    "valor_aquisicao": "1215.50",
+    "valor_apos_reavaliacao": null,
+    "valor_residual": "121.55",
+    "depreciacao_acumulada": "437.58",
+    "valor_contabil_liquido": "777.92",
+    "fonte_valor_contabil_liquido": "apuracao"
+   },
+   {
+    "bem_patrimonial_id": 5102,
+    "tombamento": "DPE 07406",
+    "descricao": "Fragmentadora de papel 15 folhas",
+    "conta_contabil_codigo": "1.2.3.1.1.01.24.00",
+    "conta_contabil_descricao": "MÁQUINAS, APARELHOS E UTENSÍLIOS DE ESCRITÓRIOS",
+    "situacao": "EM_REPARO",
+    "valor_aquisicao": "1390.00",
+    "valor_apos_reavaliacao": null,
+    "valor_residual": "139.00",
+    "depreciacao_acumulada": "736.70",
+    "valor_contabil_liquido": "653.30",
+    "fonte_valor_contabil_liquido": "apuracao"
+   },
+   {
+    "bem_patrimonial_id": 5103,
+    "tombamento": "DPE 07403",
+    "descricao": "Monitor LED 24\" Full HD",
+    "conta_contabil_codigo": "1.2.3.1.1.01.33.00",
+    "conta_contabil_descricao": "EQUIPAMENTOS DE PROCESSAMENTO DE DADOS",
+    "situacao": "ATIVO",
+    "valor_aquisicao": "1149.90",
+    "valor_apos_reavaliacao": null,
+    "valor_residual": "114.99",
+    "depreciacao_acumulada": "103.49",
+    "valor_contabil_liquido": "1046.41",
+    "fonte_valor_contabil_liquido": "apuracao"
+   },
+   {
+    "bem_patrimonial_id": 5104,
+    "tombamento": "DPE 07400",
+    "descricao": "Ar-condicionado split inverter 18.000 BTUs",
+    "conta_contabil_codigo": "1.2.3.1.1.01.39.00",
+    "conta_contabil_descricao": "EQUIPAMENTOS PARA REFRIGERAÇÃO, CIRCULAÇÃO E CONDICIONAMENTO DE AR",
+    "situacao": "CEDIDO",
+    "valor_aquisicao": "3690.00",
+    "valor_apos_reavaliacao": null,
+    "valor_residual": "369.00",
+    "depreciacao_acumulada": "2361.60",
+    "valor_contabil_liquido": "1328.40",
+    "fonte_valor_contabil_liquido": "apuracao"
+   },
+   {
+    "bem_patrimonial_id": 5105,
+    "tombamento": "DPE 07397",
+    "descricao": "Switch gerenciável 24 portas",
+    "conta_contabil_codigo": "1.2.3.1.1.01.33.00",
+    "conta_contabil_descricao": "EQUIPAMENTOS DE PROCESSAMENTO DE DADOS",
+    "situacao": "ATIVO",
+    "valor_aquisicao": "5240.00",
+    "valor_apos_reavaliacao": null,
+    "valor_residual": "524.00",
+    "depreciacao_acumulada": "2200.80",
+    "valor_contabil_liquido": "3039.20",
+    "fonte_valor_contabil_liquido": "apuracao"
+   },
+   {
+    "bem_patrimonial_id": 5106,
+    "tombamento": "DPE 07394",
+    "descricao": "Microcomputador desktop Core i5, 16 GB",
+    "conta_contabil_codigo": "1.2.3.1.1.01.33.00",
+    "conta_contabil_descricao": "EQUIPAMENTOS DE PROCESSAMENTO DE DADOS",
+    "situacao": "ATIVO",
+    "valor_aquisicao": "4980.00",
+    "valor_apos_reavaliacao": null,
+    "valor_residual": "498.00",
+    "depreciacao_acumulada": "1344.60",
+    "valor_contabil_liquido": "3635.40",
+    "fonte_valor_contabil_liquido": "apuracao"
+   },
+   {
+    "bem_patrimonial_id": 5107,
+    "tombamento": "DPE 07391",
+    "descricao": "Impressora multifuncional laser monocromática",
+    "conta_contabil_codigo": "1.2.3.1.1.01.24.00",
+    "conta_contabil_descricao": "MÁQUINAS, APARELHOS E UTENSÍLIOS DE ESCRITÓRIOS",
+    "situacao": "OCIOSO",
+    "valor_aquisicao": "2870.00",
+    "valor_apos_reavaliacao": null,
+    "valor_residual": "287.00",
+    "depreciacao_acumulada": "2037.70",
+    "valor_contabil_liquido": "832.30",
+    "fonte_valor_contabil_liquido": "reavaliacao"
+   },
+   {
+    "bem_patrimonial_id": 5108,
+    "tombamento": "DPE 07388",
+    "descricao": "Estação de trabalho com gaveteiro",
+    "conta_contabil_codigo": "1.2.3.1.1.01.27.00",
+    "conta_contabil_descricao": "MOBILIÁRIO EM GERAL",
+    "situacao": "ATIVO",
+    "valor_aquisicao": "2160.00",
+    "valor_apos_reavaliacao": null,
+    "valor_residual": "216.00",
+    "depreciacao_acumulada": "388.80",
+    "valor_contabil_liquido": "1771.20",
+    "fonte_valor_contabil_liquido": "apuracao"
+   },
+   {
+    "bem_patrimonial_id": 5109,
+    "tombamento": "DPE 07385",
+    "descricao": "Cadeira giratória ergonômica com braços",
+    "conta_contabil_codigo": "1.2.3.1.1.01.27.00",
+    "conta_contabil_descricao": "MOBILIÁRIO EM GERAL",
+    "situacao": "ATIVO",
+    "valor_aquisicao": "1289.00",
+    "valor_apos_reavaliacao": null,
+    "valor_residual": "128.90",
+    "depreciacao_acumulada": "464.04",
+    "valor_contabil_liquido": "824.96",
+    "fonte_valor_contabil_liquido": "saldo_inicial"
+   },
+   {
+    "bem_patrimonial_id": 5110,
+    "tombamento": "DPE 07382",
+    "descricao": "Projetor multimídia 4.000 lumens",
+    "conta_contabil_codigo": "1.2.3.1.1.01.38.00",
+    "conta_contabil_descricao": "EQUIPAMENTOS PARA ÁUDIO, VÍDEO E FOTO",
+    "situacao": "EM_PROCESSO_DE_BAIXA",
+    "valor_aquisicao": "3450.00",
+    "valor_apos_reavaliacao": null,
+    "valor_residual": "345.00",
+    "depreciacao_acumulada": "1828.50",
+    "valor_contabil_liquido": "1621.50",
+    "fonte_valor_contabil_liquido": "apuracao"
+   },
+   {
+    "bem_patrimonial_id": 5111,
+    "tombamento": "DPE 07379",
+    "descricao": "Camionete cabine dupla 4x4 diesel",
+    "conta_contabil_codigo": "1.2.3.1.1.01.52.00",
+    "conta_contabil_descricao": "VEÍCULOS DE TRAÇÃO MECÂNICA",
+    "situacao": "ATIVO",
+    "valor_aquisicao": "289900.00",
+    "valor_apos_reavaliacao": null,
+    "valor_residual": "28990.00",
+    "depreciacao_acumulada": "26091.00",
+    "valor_contabil_liquido": "263809.00",
+    "fonte_valor_contabil_liquido": "apuracao"
+   },
+   {
+    "bem_patrimonial_id": 5112,
+    "tombamento": "DPE 07376",
+    "descricao": "Mesa de trabalho em L 1,40 x 1,40 m",
+    "conta_contabil_codigo": "1.2.3.1.1.01.27.00",
+    "conta_contabil_descricao": "MOBILIÁRIO EM GERAL",
+    "situacao": "ATIVO",
+    "valor_aquisicao": "1740.00",
+    "valor_apos_reavaliacao": null,
+    "valor_residual": "174.00",
+    "depreciacao_acumulada": "1113.60",
+    "valor_contabil_liquido": "626.40",
+    "fonte_valor_contabil_liquido": "apuracao"
+   },
+   {
+    "bem_patrimonial_id": 5113,
+    "tombamento": "DPE 07373",
+    "descricao": "Telefone IP com display",
+    "conta_contabil_codigo": "1.2.3.1.1.01.03.00",
+    "conta_contabil_descricao": "APARELHOS E EQUIPAMENTOS DE COMUNICAÇÃO",
+    "situacao": "ATIVO",
+    "valor_aquisicao": "689.00",
+    "valor_apos_reavaliacao": null,
+    "valor_residual": "68.90",
+    "depreciacao_acumulada": "289.38",
+    "valor_contabil_liquido": "399.62",
+    "fonte_valor_contabil_liquido": "apuracao"
+   },
+   {
+    "bem_patrimonial_id": 5114,
+    "tombamento": "DPE 07370",
+    "descricao": "Notebook 14\" Core i7, 16 GB, SSD 512 GB",
+    "conta_contabil_codigo": "1.2.3.1.1.01.33.00",
+    "conta_contabil_descricao": "EQUIPAMENTOS DE PROCESSAMENTO DE DADOS",
+    "situacao": "EXTRAVIADO",
+    "valor_aquisicao": "6890.00",
+    "valor_apos_reavaliacao": null,
+    "valor_residual": "689.00",
+    "depreciacao_acumulada": "1860.30",
+    "valor_contabil_liquido": "5029.70",
+    "fonte_valor_contabil_liquido": "apuracao"
+   },
+   {
+    "bem_patrimonial_id": 5115,
+    "tombamento": "DPE 07367",
+    "descricao": "Armário alto em MDF com 2 portas",
+    "conta_contabil_codigo": "1.2.3.1.1.01.27.00",
+    "conta_contabil_descricao": "MOBILIÁRIO EM GERAL",
+    "situacao": "ATIVO",
+    "valor_aquisicao": "1215.50",
+    "valor_apos_reavaliacao": null,
+    "valor_residual": "121.55",
+    "depreciacao_acumulada": "863.01",
+    "valor_contabil_liquido": "352.49",
+    "fonte_valor_contabil_liquido": "apuracao"
+   }
+  ],
+  "total": 4511,
+  "pagina": 1,
+  "por_pagina": 20,
+  "total_paginas": 226
+ },
+ "/patrimonio/dashboard/aquisicoes-por-ano": [
+  {
+   "ano": 2019,
+   "quantidade_bens": 312,
+   "valor_total": "1284310.55"
+  },
+  {
+   "ano": 2020,
+   "quantidade_bens": 241,
+   "valor_total": "998420.10"
+  },
+  {
+   "ano": 2021,
+   "quantidade_bens": 486,
+   "valor_total": "2417905.32"
+  },
+  {
+   "ano": 2022,
+   "quantidade_bens": 538,
+   "valor_total": "2964120.87"
+  },
+  {
+   "ano": 2023,
+   "quantidade_bens": 702,
+   "valor_total": "3871452.40"
+  },
+  {
+   "ano": 2024,
+   "quantidade_bens": 655,
+   "valor_total": "3528016.93"
+  },
+  {
+   "ano": 2025,
+   "quantidade_bens": 811,
+   "valor_total": "4610733.18"
+  },
+  {
+   "ano": 2026,
+   "quantidade_bens": 597,
+   "valor_total": "3394827.65"
+  }
+ ],
+ "/patrimonio/dashboard/depreciacao-por-conta-contabil": [
+  {
+   "conta_contabil_codigo": "1.2.3.1.1.01.33.00",
+   "conta_contabil_descricao": "EQUIPAMENTOS DE PROCESSAMENTO DE DADOS",
+   "quantidade_bens": 1684,
+   "base_calculo": "9874520.40",
+   "valor_residual": "987452.04",
+   "valor_depreciavel": "8887068.36",
+   "depreciacao_acumulada": "4120334.18",
+   "valor_contabil_liquido": "5754186.22"
+  },
+  {
+   "conta_contabil_codigo": "1.2.3.1.1.01.27.00",
+   "conta_contabil_descricao": "MOBILIÁRIO EM GERAL",
+   "quantidade_bens": 1902,
+   "base_calculo": "3687410.22",
+   "valor_residual": "368741.02",
+   "valor_depreciavel": "3318669.20",
+   "depreciacao_acumulada": "1426180.75",
+   "valor_contabil_liquido": "2261229.47"
+  },
+  {
+   "conta_contabil_codigo": "1.2.3.1.1.01.39.00",
+   "conta_contabil_descricao": "EQUIPAMENTOS PARA REFRIGERAÇÃO, CIRCULAÇÃO E CONDICIONAMENTO DE AR",
+   "quantidade_bens": 318,
+   "base_calculo": "1173420.00",
+   "valor_residual": "117342.00",
+   "valor_depreciavel": "1056078.00",
+   "depreciacao_acumulada": "512088.41",
+   "valor_contabil_liquido": "661331.59"
+  },
+  {
+   "conta_contabil_codigo": "1.2.3.1.1.01.24.00",
+   "conta_contabil_descricao": "MÁQUINAS, APARELHOS E UTENSÍLIOS DE ESCRITÓRIOS",
+   "quantidade_bens": 241,
+   "base_calculo": "652310.80",
+   "valor_residual": "65231.08",
+   "valor_depreciavel": "587079.72",
+   "depreciacao_acumulada": "301447.12",
+   "valor_contabil_liquido": "350863.68"
+  },
+  {
+   "conta_contabil_codigo": "1.2.3.1.1.01.38.00",
+   "conta_contabil_descricao": "EQUIPAMENTOS PARA ÁUDIO, VÍDEO E FOTO",
+   "quantidade_bens": 96,
+   "base_calculo": "331200.00",
+   "valor_residual": "33120.00",
+   "valor_depreciavel": "298080.00",
+   "depreciacao_acumulada": "168530.40",
+   "valor_contabil_liquido": "162669.60"
+  },
+  {
+   "conta_contabil_codigo": "1.2.3.1.1.01.03.00",
+   "conta_contabil_descricao": "APARELHOS E EQUIPAMENTOS DE COMUNICAÇÃO",
+   "quantidade_bens": 254,
+   "base_calculo": "175006.00",
+   "valor_residual": "17500.60",
+   "valor_depreciavel": "157505.40",
+   "depreciacao_acumulada": "92004.36",
+   "valor_contabil_liquido": "83001.64"
+  },
+  {
+   "conta_contabil_codigo": "1.2.3.1.1.01.52.00",
+   "conta_contabil_descricao": "VEÍCULOS DE TRAÇÃO MECÂNICA",
+   "quantidade_bens": 16,
+   "base_calculo": "4638400.00",
+   "valor_residual": "463840.00",
+   "valor_depreciavel": "4174560.00",
+   "depreciacao_acumulada": "1855360.00",
+   "valor_contabil_liquido": "2783040.00"
+  }
+ ],
+ "/cadastro/localizacoes/5": {
+  "localizacao": {
+   "id": 5,
+   "unidade_id": 1,
+   "piso": "2º andar",
+   "sala": "208",
+   "nome_setor": "Tecnologia da Informação",
+   "responsavel_patrimonial_id": 5,
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  "unidade": {
+   "id": 1,
+   "nome": "Sede Administrativa",
+   "municipio_id": 1,
+   "endereco": "Av. das Palmeiras, 1200 — Centro",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  "responsavel": {
+   "id": 5,
+   "nome": "Henrique Sales Damasceno",
+   "matricula": "3022-7",
+   "funcao": "Chefe de Tecnologia da Informação"
+  },
+  "bens": [
+   {
+    "id": 5300,
+    "tombamento": "DPE 06120",
+    "descricao": "Switch gerenciável 24 portas",
+    "estado_conservacao": "BOM",
+    "valor_aquisicao": "5240.00"
+   },
+   {
+    "id": 5301,
+    "tombamento": "DPE 06127",
+    "descricao": "Servidor de rack 2U, 128 GB",
+    "estado_conservacao": "NOVO",
+    "valor_aquisicao": "48900.00"
+   },
+   {
+    "id": 5302,
+    "tombamento": "DPE 06134",
+    "descricao": "Notebook 14\" Core i7, 16 GB, SSD 512 GB",
+    "estado_conservacao": "BOM",
+    "valor_aquisicao": "6890.00"
+   },
+   {
+    "id": 5303,
+    "tombamento": "DPE 06141",
+    "descricao": "Monitor LED 24\" Full HD",
+    "estado_conservacao": "BOM",
+    "valor_aquisicao": "1149.90"
+   },
+   {
+    "id": 5304,
+    "tombamento": "DPE 06148",
+    "descricao": "Monitor LED 24\" Full HD",
+    "estado_conservacao": "REGULAR",
+    "valor_aquisicao": "1149.90"
+   },
+   {
+    "id": 5305,
+    "tombamento": "DPE 06155",
+    "descricao": "Nobreak 3 kVA senoidal",
+    "estado_conservacao": "BOM",
+    "valor_aquisicao": "4320.00"
+   },
+   {
+    "id": 5306,
+    "tombamento": "DPE 06162",
+    "descricao": "Cadeira giratória ergonômica com braços",
+    "estado_conservacao": "BOM",
+    "valor_aquisicao": "1289.00"
+   },
+   {
+    "id": 5307,
+    "tombamento": "DPE 06169",
+    "descricao": "Mesa de trabalho em L 1,40 x 1,40 m",
+    "estado_conservacao": "REGULAR",
+    "valor_aquisicao": "1740.00"
+   },
+   {
+    "id": 5308,
+    "tombamento": "DPE 06176",
+    "descricao": "Armário alto em MDF com 2 portas",
+    "estado_conservacao": "BOM",
+    "valor_aquisicao": "1215.50"
+   },
+   {
+    "id": 5309,
+    "tombamento": "DPE 06183",
+    "descricao": "Ar-condicionado split inverter 18.000 BTUs",
+    "estado_conservacao": "NOVO",
+    "valor_aquisicao": "3690.00"
+   }
+  ],
+  "total_bens": 236,
+  "pagina": 1,
+  "por_pagina": 10,
+  "total_paginas": 24
+ },
+ "/almoxarifado/contas-contabeis": [
+  {
+   "codigo": "1.1.5.6.1.02.16.00",
+   "descricao": "MATERIAL DE EXPEDIENTE"
+  },
+  {
+   "codigo": "1.1.5.6.1.02.17.00",
+   "descricao": "MATERIAL DE PROCESSAMENTO DE DADOS"
+  },
+  {
+   "codigo": "1.1.5.6.1.02.21.00",
+   "descricao": "MATERIAL DE COPA E COZINHA"
+  },
+  {
+   "codigo": "1.1.5.6.1.02.22.00",
+   "descricao": "MATERIAL DE LIMPEZA E ARTIGO DE HIGIENE"
+  },
+  {
+   "codigo": "1.1.5.6.1.02.26.00",
+   "descricao": "MATERIAL ELÉTRICO E ELETRÔNICO"
+  }
+ ],
+ "/almoxarifado/itens": [
+  {
+   "id": 300,
+   "descricao": "Papel A4 75 g/m², resma com 500 folhas",
+   "unidade_medida": "Resma",
+   "conta_contabil_codigo": "1.1.5.6.1.02.16.00",
+   "categoria": "Papelaria",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 301,
+   "descricao": "Caneta esferográfica azul",
+   "unidade_medida": "Caixa",
+   "conta_contabil_codigo": "1.1.5.6.1.02.16.00",
+   "categoria": "Papelaria",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 302,
+   "descricao": "Pasta suspensa marmorizada",
+   "unidade_medida": "Unidade",
+   "conta_contabil_codigo": "1.1.5.6.1.02.16.00",
+   "categoria": "Arquivo",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 303,
+   "descricao": "Grampo 26/6 galvanizado",
+   "unidade_medida": "Caixa",
+   "conta_contabil_codigo": "1.1.5.6.1.02.16.00",
+   "categoria": "Papelaria",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 304,
+   "descricao": "Envelope pardo 240 x 340 mm",
+   "unidade_medida": "Pacote",
+   "conta_contabil_codigo": "1.1.5.6.1.02.16.00",
+   "categoria": "Papelaria",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 305,
+   "descricao": "Toner para impressora laser monocromática",
+   "unidade_medida": "Unidade",
+   "conta_contabil_codigo": "1.1.5.6.1.02.17.00",
+   "categoria": "Informática",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 306,
+   "descricao": "Mouse óptico USB",
+   "unidade_medida": "Unidade",
+   "conta_contabil_codigo": "1.1.5.6.1.02.17.00",
+   "categoria": "Informática",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 307,
+   "descricao": "Teclado USB ABNT2",
+   "unidade_medida": "Unidade",
+   "conta_contabil_codigo": "1.1.5.6.1.02.17.00",
+   "categoria": "Informática",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 308,
+   "descricao": "Café torrado e moído 500 g",
+   "unidade_medida": "Pacote",
+   "conta_contabil_codigo": "1.1.5.6.1.02.21.00",
+   "categoria": "Copa",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 309,
+   "descricao": "Açúcar cristal 1 kg",
+   "unidade_medida": "Pacote",
+   "conta_contabil_codigo": "1.1.5.6.1.02.21.00",
+   "categoria": "Copa",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 310,
+   "descricao": "Copo descartável 200 ml",
+   "unidade_medida": "Pacote",
+   "conta_contabil_codigo": "1.1.5.6.1.02.21.00",
+   "categoria": "Copa",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 311,
+   "descricao": "Água mineral 20 L",
+   "unidade_medida": "Galão",
+   "conta_contabil_codigo": "1.1.5.6.1.02.21.00",
+   "categoria": "Copa",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 312,
+   "descricao": "Papel toalha interfolhado",
+   "unidade_medida": "Fardo",
+   "conta_contabil_codigo": "1.1.5.6.1.02.22.00",
+   "categoria": "Limpeza",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 313,
+   "descricao": "Detergente neutro 500 ml",
+   "unidade_medida": "Unidade",
+   "conta_contabil_codigo": "1.1.5.6.1.02.22.00",
+   "categoria": "Limpeza",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 314,
+   "descricao": "Álcool 70% 1 L",
+   "unidade_medida": "Unidade",
+   "conta_contabil_codigo": "1.1.5.6.1.02.22.00",
+   "categoria": "Limpeza",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  },
+  {
+   "id": 315,
+   "descricao": "Lâmpada LED tubular 18 W",
+   "unidade_medida": "Unidade",
+   "conta_contabil_codigo": "1.1.5.6.1.02.26.00",
+   "categoria": "Elétrico",
+   "criado_em": "2026-03-02T10:00:00-04:00"
+  }
+ ],
+ "/almoxarifado/painel": {
+  "itens": [
+   {
+    "item_almoxarifado_id": 300,
+    "descricao": "Papel A4 75 g/m², resma com 500 folhas",
+    "unidade_medida": "Resma",
+    "conta_contabil_codigo": "1.1.5.6.1.02.16.00",
+    "conta_contabil_descricao": "MATERIAL DE EXPEDIENTE",
+    "categoria": "Papelaria",
+    "saldo": 384
+   },
+   {
+    "item_almoxarifado_id": 301,
+    "descricao": "Caneta esferográfica azul",
+    "unidade_medida": "Caixa",
+    "conta_contabil_codigo": "1.1.5.6.1.02.16.00",
+    "conta_contabil_descricao": "MATERIAL DE EXPEDIENTE",
+    "categoria": "Papelaria",
+    "saldo": 62
+   },
+   {
+    "item_almoxarifado_id": 302,
+    "descricao": "Pasta suspensa marmorizada",
+    "unidade_medida": "Unidade",
+    "conta_contabil_codigo": "1.1.5.6.1.02.16.00",
+    "conta_contabil_descricao": "MATERIAL DE EXPEDIENTE",
+    "categoria": "Arquivo",
+    "saldo": 540
+   },
+   {
+    "item_almoxarifado_id": 303,
+    "descricao": "Grampo 26/6 galvanizado",
+    "unidade_medida": "Caixa",
+    "conta_contabil_codigo": "1.1.5.6.1.02.16.00",
+    "conta_contabil_descricao": "MATERIAL DE EXPEDIENTE",
+    "categoria": "Papelaria",
+    "saldo": 95
+   },
+   {
+    "item_almoxarifado_id": 304,
+    "descricao": "Envelope pardo 240 x 340 mm",
+    "unidade_medida": "Pacote",
+    "conta_contabil_codigo": "1.1.5.6.1.02.16.00",
+    "conta_contabil_descricao": "MATERIAL DE EXPEDIENTE",
+    "categoria": "Papelaria",
+    "saldo": 0
+   },
+   {
+    "item_almoxarifado_id": 305,
+    "descricao": "Toner para impressora laser monocromática",
+    "unidade_medida": "Unidade",
+    "conta_contabil_codigo": "1.1.5.6.1.02.17.00",
+    "conta_contabil_descricao": "MATERIAL DE PROCESSAMENTO DE DADOS",
+    "categoria": "Informática",
+    "saldo": 48
+   },
+   {
+    "item_almoxarifado_id": 306,
+    "descricao": "Mouse óptico USB",
+    "unidade_medida": "Unidade",
+    "conta_contabil_codigo": "1.1.5.6.1.02.17.00",
+    "conta_contabil_descricao": "MATERIAL DE PROCESSAMENTO DE DADOS",
+    "categoria": "Informática",
+    "saldo": 36
+   },
+   {
+    "item_almoxarifado_id": 307,
+    "descricao": "Teclado USB ABNT2",
+    "unidade_medida": "Unidade",
+    "conta_contabil_codigo": "1.1.5.6.1.02.17.00",
+    "conta_contabil_descricao": "MATERIAL DE PROCESSAMENTO DE DADOS",
+    "categoria": "Informática",
+    "saldo": 0
+   },
+   {
+    "item_almoxarifado_id": 308,
+    "descricao": "Café torrado e moído 500 g",
+    "unidade_medida": "Pacote",
+    "conta_contabil_codigo": "1.1.5.6.1.02.21.00",
+    "conta_contabil_descricao": "MATERIAL DE COPA E COZINHA",
+    "categoria": "Copa",
+    "saldo": 120
+   },
+   {
+    "item_almoxarifado_id": 309,
+    "descricao": "Açúcar cristal 1 kg",
+    "unidade_medida": "Pacote",
+    "conta_contabil_codigo": "1.1.5.6.1.02.21.00",
+    "conta_contabil_descricao": "MATERIAL DE COPA E COZINHA",
+    "categoria": "Copa",
+    "saldo": 74
+   },
+   {
+    "item_almoxarifado_id": 310,
+    "descricao": "Copo descartável 200 ml",
+    "unidade_medida": "Pacote",
+    "conta_contabil_codigo": "1.1.5.6.1.02.21.00",
+    "conta_contabil_descricao": "MATERIAL DE COPA E COZINHA",
+    "categoria": "Copa",
+    "saldo": 210
+   },
+   {
+    "item_almoxarifado_id": 311,
+    "descricao": "Água mineral 20 L",
+    "unidade_medida": "Galão",
+    "conta_contabil_codigo": "1.1.5.6.1.02.21.00",
+    "conta_contabil_descricao": "MATERIAL DE COPA E COZINHA",
+    "categoria": "Copa",
+    "saldo": 58
+   },
+   {
+    "item_almoxarifado_id": 312,
+    "descricao": "Papel toalha interfolhado",
+    "unidade_medida": "Fardo",
+    "conta_contabil_codigo": "1.1.5.6.1.02.22.00",
+    "conta_contabil_descricao": "MATERIAL DE LIMPEZA E ARTIGO DE HIGIENE",
+    "categoria": "Limpeza",
+    "saldo": 33
+   },
+   {
+    "item_almoxarifado_id": 313,
+    "descricao": "Detergente neutro 500 ml",
+    "unidade_medida": "Unidade",
+    "conta_contabil_codigo": "1.1.5.6.1.02.22.00",
+    "conta_contabil_descricao": "MATERIAL DE LIMPEZA E ARTIGO DE HIGIENE",
+    "categoria": "Limpeza",
+    "saldo": 96
+   },
+   {
+    "item_almoxarifado_id": 314,
+    "descricao": "Álcool 70% 1 L",
+    "unidade_medida": "Unidade",
+    "conta_contabil_codigo": "1.1.5.6.1.02.22.00",
+    "conta_contabil_descricao": "MATERIAL DE LIMPEZA E ARTIGO DE HIGIENE",
+    "categoria": "Limpeza",
+    "saldo": 0
+   },
+   {
+    "item_almoxarifado_id": 315,
+    "descricao": "Lâmpada LED tubular 18 W",
+    "unidade_medida": "Unidade",
+    "conta_contabil_codigo": "1.1.5.6.1.02.26.00",
+    "conta_contabil_descricao": "MATERIAL ELÉTRICO E ELETRÔNICO",
+    "categoria": "Elétrico",
+    "saldo": 140
+   }
+  ],
+  "total_cadastrados": 187,
+  "total_resultados": 187,
+  "pagina": 1,
+  "por_pagina": 16,
+  "total_paginas": 12
+ },
+ "/almoxarifado/categorias": [
+  "Arquivo",
+  "Copa",
+  "Elétrico",
+  "Informática",
+  "Limpeza",
+  "Papelaria"
+ ],
+ "/almoxarifado/unidades-medida": [
+  "Caixa",
+  "Fardo",
+  "Galão",
+  "Pacote",
+  "Resma",
+  "Unidade"
+ ],
+ "/almoxarifado/estatisticas": {
+  "itens_com_saldo_positivo": 171,
+  "itens_com_saldo_zerado": 16
+ },
+ "/almoxarifado/movimentacoes/consulta": {
+  "itens": [
+   {
+    "id": 8800,
+    "item_almoxarifado_id": 300,
+    "tipo": "SAIDA",
+    "quantidade": 20,
+    "data": "2026-11-30",
+    "solicitacao_id": 1287,
+    "observacao": null,
+    "movimentacao_origem_id": null,
+    "criado_em": "2026-11-30T10:00:00-04:00",
+    "item_descricao": "Papel A4 75 g/m², resma com 500 folhas",
+    "unidade_medida": "Resma",
+    "conta_contabil_codigo": "1.1.5.6.1.02.16.00",
+    "eh_reversao": false,
+    "revertida": false
+   },
+   {
+    "id": 8799,
+    "item_almoxarifado_id": 308,
+    "tipo": "SAIDA",
+    "quantidade": 12,
+    "data": "2026-11-28",
+    "solicitacao_id": 1284,
+    "observacao": null,
+    "movimentacao_origem_id": null,
+    "criado_em": "2026-11-28T10:00:00-04:00",
+    "item_descricao": "Café torrado e moído 500 g",
+    "unidade_medida": "Pacote",
+    "conta_contabil_codigo": "1.1.5.6.1.02.21.00",
+    "eh_reversao": false,
+    "revertida": false
+   },
+   {
+    "id": 8798,
+    "item_almoxarifado_id": 300,
+    "tipo": "ENTRADA",
+    "quantidade": 400,
+    "data": "2026-11-27",
+    "solicitacao_id": null,
+    "observacao": "Nota Fiscal nº 48.213 — Ata de Registro de Preços nº 14/2026",
+    "movimentacao_origem_id": null,
+    "criado_em": "2026-11-27T10:00:00-04:00",
+    "item_descricao": "Papel A4 75 g/m², resma com 500 folhas",
+    "unidade_medida": "Resma",
+    "conta_contabil_codigo": "1.1.5.6.1.02.16.00",
+    "eh_reversao": false,
+    "revertida": false
+   },
+   {
+    "id": 8797,
+    "item_almoxarifado_id": 305,
+    "tipo": "SAIDA",
+    "quantidade": 4,
+    "data": "2026-11-27",
+    "solicitacao_id": 1281,
+    "observacao": null,
+    "movimentacao_origem_id": null,
+    "criado_em": "2026-11-27T10:00:00-04:00",
+    "item_descricao": "Toner para impressora laser monocromática",
+    "unidade_medida": "Unidade",
+    "conta_contabil_codigo": "1.1.5.6.1.02.17.00",
+    "eh_reversao": false,
+    "revertida": false
+   },
+   {
+    "id": 8796,
+    "item_almoxarifado_id": 313,
+    "tipo": "ENTRADA",
+    "quantidade": 120,
+    "data": "2026-11-26",
+    "solicitacao_id": null,
+    "observacao": "Nota Fiscal nº 7.904 — reposição trimestral",
+    "movimentacao_origem_id": null,
+    "criado_em": "2026-11-26T10:00:00-04:00",
+    "item_descricao": "Detergente neutro 500 ml",
+    "unidade_medida": "Unidade",
+    "conta_contabil_codigo": "1.1.5.6.1.02.22.00",
+    "eh_reversao": false,
+    "revertida": false
+   },
+   {
+    "id": 8795,
+    "item_almoxarifado_id": 310,
+    "tipo": "SAIDA",
+    "quantidade": 30,
+    "data": "2026-11-25",
+    "solicitacao_id": 1277,
+    "observacao": null,
+    "movimentacao_origem_id": null,
+    "criado_em": "2026-11-25T10:00:00-04:00",
+    "item_descricao": "Copo descartável 200 ml",
+    "unidade_medida": "Pacote",
+    "conta_contabil_codigo": "1.1.5.6.1.02.21.00",
+    "eh_reversao": false,
+    "revertida": false
+   },
+   {
+    "id": 8794,
+    "item_almoxarifado_id": 306,
+    "tipo": "SAIDA",
+    "quantidade": 6,
+    "data": "2026-11-24",
+    "solicitacao_id": 1276,
+    "observacao": null,
+    "movimentacao_origem_id": null,
+    "criado_em": "2026-11-24T10:00:00-04:00",
+    "item_descricao": "Mouse óptico USB",
+    "unidade_medida": "Unidade",
+    "conta_contabil_codigo": "1.1.5.6.1.02.17.00",
+    "eh_reversao": false,
+    "revertida": false
+   },
+   {
+    "id": 8793,
+    "item_almoxarifado_id": 315,
+    "tipo": "ENTRADA",
+    "quantidade": 160,
+    "data": "2026-11-21",
+    "solicitacao_id": null,
+    "observacao": "Nota Fiscal nº 3.318 — Pregão Eletrônico nº 22/2026",
+    "movimentacao_origem_id": null,
+    "criado_em": "2026-11-21T10:00:00-04:00",
+    "item_descricao": "Lâmpada LED tubular 18 W",
+    "unidade_medida": "Unidade",
+    "conta_contabil_codigo": "1.1.5.6.1.02.26.00",
+    "eh_reversao": false,
+    "revertida": false
+   },
+   {
+    "id": 8792,
+    "item_almoxarifado_id": 301,
+    "tipo": "SAIDA",
+    "quantidade": 8,
+    "data": "2026-11-19",
+    "solicitacao_id": 1272,
+    "observacao": null,
+    "movimentacao_origem_id": null,
+    "criado_em": "2026-11-19T10:00:00-04:00",
+    "item_descricao": "Caneta esferográfica azul",
+    "unidade_medida": "Caixa",
+    "conta_contabil_codigo": "1.1.5.6.1.02.16.00",
+    "eh_reversao": false,
+    "revertida": false
+   },
+   {
+    "id": 8791,
+    "item_almoxarifado_id": 311,
+    "tipo": "SAIDA",
+    "quantidade": 15,
+    "data": "2026-11-18",
+    "solicitacao_id": 1270,
+    "observacao": null,
+    "movimentacao_origem_id": null,
+    "criado_em": "2026-11-18T10:00:00-04:00",
+    "item_descricao": "Água mineral 20 L",
+    "unidade_medida": "Galão",
+    "conta_contabil_codigo": "1.1.5.6.1.02.21.00",
+    "eh_reversao": false,
+    "revertida": false
+   },
+   {
+    "id": 8790,
+    "item_almoxarifado_id": 312,
+    "tipo": "SAIDA",
+    "quantidade": 10,
+    "data": "2026-11-14",
+    "solicitacao_id": 1266,
+    "observacao": null,
+    "movimentacao_origem_id": null,
+    "criado_em": "2026-11-14T10:00:00-04:00",
+    "item_descricao": "Papel toalha interfolhado",
+    "unidade_medida": "Fardo",
+    "conta_contabil_codigo": "1.1.5.6.1.02.22.00",
+    "eh_reversao": false,
+    "revertida": false
+   },
+   {
+    "id": 8789,
+    "item_almoxarifado_id": 305,
+    "tipo": "ENTRADA",
+    "quantidade": 50,
+    "data": "2026-11-12",
+    "solicitacao_id": null,
+    "observacao": "Nota Fiscal nº 21.775 — contrato de suprimentos",
+    "movimentacao_origem_id": null,
+    "criado_em": "2026-11-12T10:00:00-04:00",
+    "item_descricao": "Toner para impressora laser monocromática",
+    "unidade_medida": "Unidade",
+    "conta_contabil_codigo": "1.1.5.6.1.02.17.00",
+    "eh_reversao": false,
+    "revertida": false
+   }
+  ],
+  "total": 1342,
+  "pagina": 1,
+  "por_pagina": 12,
+  "total_paginas": 112,
+  "quantidade_entradas": 418,
+  "quantidade_saidas": 924
+ },
+ "/almoxarifado/resumo": {
+  "data_inicio": "2026-10-31",
+  "data_fim": "2026-11-30",
+  "total_cadastrados": 187,
+  "itens_com_saldo_positivo": 171,
+  "itens_com_saldo_zerado": 16,
+  "movimentacoes_periodo": 146,
+  "ultimas_movimentacoes": [
+   {
+    "id": 8800,
+    "item_almoxarifado_id": 300,
+    "tipo": "SAIDA",
+    "quantidade": 20,
+    "data": "2026-11-30",
+    "solicitacao_id": 1287,
+    "observacao": null,
+    "movimentacao_origem_id": null,
+    "criado_em": "2026-11-30T10:00:00-04:00",
+    "item_descricao": "Papel A4 75 g/m², resma com 500 folhas",
+    "unidade_medida": "Resma",
+    "conta_contabil_codigo": "1.1.5.6.1.02.16.00",
+    "eh_reversao": false,
+    "revertida": false
+   },
+   {
+    "id": 8799,
+    "item_almoxarifado_id": 308,
+    "tipo": "SAIDA",
+    "quantidade": 12,
+    "data": "2026-11-28",
+    "solicitacao_id": 1284,
+    "observacao": null,
+    "movimentacao_origem_id": null,
+    "criado_em": "2026-11-28T10:00:00-04:00",
+    "item_descricao": "Café torrado e moído 500 g",
+    "unidade_medida": "Pacote",
+    "conta_contabil_codigo": "1.1.5.6.1.02.21.00",
+    "eh_reversao": false,
+    "revertida": false
+   },
+   {
+    "id": 8798,
+    "item_almoxarifado_id": 300,
+    "tipo": "ENTRADA",
+    "quantidade": 400,
+    "data": "2026-11-27",
+    "solicitacao_id": null,
+    "observacao": "Nota Fiscal nº 48.213 — Ata de Registro de Preços nº 14/2026",
+    "movimentacao_origem_id": null,
+    "criado_em": "2026-11-27T10:00:00-04:00",
+    "item_descricao": "Papel A4 75 g/m², resma com 500 folhas",
+    "unidade_medida": "Resma",
+    "conta_contabil_codigo": "1.1.5.6.1.02.16.00",
+    "eh_reversao": false,
+    "revertida": false
+   },
+   {
+    "id": 8797,
+    "item_almoxarifado_id": 305,
+    "tipo": "SAIDA",
+    "quantidade": 4,
+    "data": "2026-11-27",
+    "solicitacao_id": 1281,
+    "observacao": null,
+    "movimentacao_origem_id": null,
+    "criado_em": "2026-11-27T10:00:00-04:00",
+    "item_descricao": "Toner para impressora laser monocromática",
+    "unidade_medida": "Unidade",
+    "conta_contabil_codigo": "1.1.5.6.1.02.17.00",
+    "eh_reversao": false,
+    "revertida": false
+   },
+   {
+    "id": 8796,
+    "item_almoxarifado_id": 313,
+    "tipo": "ENTRADA",
+    "quantidade": 120,
+    "data": "2026-11-26",
+    "solicitacao_id": null,
+    "observacao": "Nota Fiscal nº 7.904 — reposição trimestral",
+    "movimentacao_origem_id": null,
+    "criado_em": "2026-11-26T10:00:00-04:00",
+    "item_descricao": "Detergente neutro 500 ml",
+    "unidade_medida": "Unidade",
+    "conta_contabil_codigo": "1.1.5.6.1.02.22.00",
+    "eh_reversao": false,
+    "revertida": false
+   },
+   {
+    "id": 8795,
+    "item_almoxarifado_id": 310,
+    "tipo": "SAIDA",
+    "quantidade": 30,
+    "data": "2026-11-25",
+    "solicitacao_id": 1277,
+    "observacao": null,
+    "movimentacao_origem_id": null,
+    "criado_em": "2026-11-25T10:00:00-04:00",
+    "item_descricao": "Copo descartável 200 ml",
+    "unidade_medida": "Pacote",
+    "conta_contabil_codigo": "1.1.5.6.1.02.21.00",
+    "eh_reversao": false,
+    "revertida": false
+   },
+   {
+    "id": 8794,
+    "item_almoxarifado_id": 306,
+    "tipo": "SAIDA",
+    "quantidade": 6,
+    "data": "2026-11-24",
+    "solicitacao_id": 1276,
+    "observacao": null,
+    "movimentacao_origem_id": null,
+    "criado_em": "2026-11-24T10:00:00-04:00",
+    "item_descricao": "Mouse óptico USB",
+    "unidade_medida": "Unidade",
+    "conta_contabil_codigo": "1.1.5.6.1.02.17.00",
+    "eh_reversao": false,
+    "revertida": false
+   },
+   {
+    "id": 8793,
+    "item_almoxarifado_id": 315,
+    "tipo": "ENTRADA",
+    "quantidade": 160,
+    "data": "2026-11-21",
+    "solicitacao_id": null,
+    "observacao": "Nota Fiscal nº 3.318 — Pregão Eletrônico nº 22/2026",
+    "movimentacao_origem_id": null,
+    "criado_em": "2026-11-21T10:00:00-04:00",
+    "item_descricao": "Lâmpada LED tubular 18 W",
+    "unidade_medida": "Unidade",
+    "conta_contabil_codigo": "1.1.5.6.1.02.26.00",
+    "eh_reversao": false,
+    "revertida": false
+   }
+  ],
+  "consumo_por_conta": [
+   {
+    "conta_contabil_codigo": "1.1.5.6.1.02.16.00",
+    "conta_contabil_descricao": "MATERIAL DE EXPEDIENTE",
+    "quantidade_saida": 1240,
+    "itens": 38
+   },
+   {
+    "conta_contabil_codigo": "1.1.5.6.1.02.21.00",
+    "conta_contabil_descricao": "MATERIAL DE COPA E COZINHA",
+    "quantidade_saida": 615,
+    "itens": 14
+   },
+   {
+    "conta_contabil_codigo": "1.1.5.6.1.02.22.00",
+    "conta_contabil_descricao": "MATERIAL DE LIMPEZA E ARTIGO DE HIGIENE",
+    "quantidade_saida": 402,
+    "itens": 21
+   },
+   {
+    "conta_contabil_codigo": "1.1.5.6.1.02.17.00",
+    "conta_contabil_descricao": "MATERIAL DE PROCESSAMENTO DE DADOS",
+    "quantidade_saida": 96,
+    "itens": 17
+   },
+   {
+    "conta_contabil_codigo": "1.1.5.6.1.02.26.00",
+    "conta_contabil_descricao": "MATERIAL ELÉTRICO E ELETRÔNICO",
+    "quantidade_saida": 58,
+    "itens": 9
+   }
+  ]
+ },
+ "/almoxarifado/relatorio-consumo": {
+  "data_inicio": "2026-11-01",
+  "data_fim": "2026-11-30",
+  "categoria": null,
+  "itens": [
+   {
+    "item_almoxarifado_id": 300,
+    "descricao": "Papel A4 75 g/m², resma com 500 folhas",
+    "categoria": "Papelaria",
+    "unidade_medida": "Resma",
+    "quantidade_saida": 312
+   },
+   {
+    "item_almoxarifado_id": 310,
+    "descricao": "Copo descartável 200 ml",
+    "categoria": "Copa",
+    "unidade_medida": "Pacote",
+    "quantidade_saida": 186
+   },
+   {
+    "item_almoxarifado_id": 302,
+    "descricao": "Pasta suspensa marmorizada",
+    "categoria": "Arquivo",
+    "unidade_medida": "Unidade",
+    "quantidade_saida": 140
+   },
+   {
+    "item_almoxarifado_id": 308,
+    "descricao": "Café torrado e moído 500 g",
+    "categoria": "Copa",
+    "unidade_medida": "Pacote",
+    "quantidade_saida": 96
+   },
+   {
+    "item_almoxarifado_id": 313,
+    "descricao": "Detergente neutro 500 ml",
+    "categoria": "Limpeza",
+    "unidade_medida": "Unidade",
+    "quantidade_saida": 72
+   },
+   {
+    "item_almoxarifado_id": 311,
+    "descricao": "Água mineral 20 L",
+    "categoria": "Copa",
+    "unidade_medida": "Galão",
+    "quantidade_saida": 64
+   },
+   {
+    "item_almoxarifado_id": 301,
+    "descricao": "Caneta esferográfica azul",
+    "categoria": "Papelaria",
+    "unidade_medida": "Caixa",
+    "quantidade_saida": 41
+   },
+   {
+    "item_almoxarifado_id": 312,
+    "descricao": "Papel toalha interfolhado",
+    "categoria": "Limpeza",
+    "unidade_medida": "Fardo",
+    "quantidade_saida": 38
+   },
+   {
+    "item_almoxarifado_id": 315,
+    "descricao": "Lâmpada LED tubular 18 W",
+    "categoria": "Elétrico",
+    "unidade_medida": "Unidade",
+    "quantidade_saida": 26
+   },
+   {
+    "item_almoxarifado_id": 305,
+    "descricao": "Toner para impressora laser monocromática",
+    "categoria": "Informática",
+    "unidade_medida": "Unidade",
+    "quantidade_saida": 19
+   },
+   {
+    "item_almoxarifado_id": 306,
+    "descricao": "Mouse óptico USB",
+    "categoria": "Informática",
+    "unidade_medida": "Unidade",
+    "quantidade_saida": 11
+   },
+   {
+    "item_almoxarifado_id": 303,
+    "descricao": "Grampo 26/6 galvanizado",
+    "categoria": "Papelaria",
+    "unidade_medida": "Caixa",
+    "quantidade_saida": 9
+   }
+  ]
+ },
+ "/solicitacao/solicitacoes/consulta": {
+  "itens": [
+   {
+    "id": 1291,
+    "tipo": "REPARO",
+    "origem": "AUTOATENDIMENTO",
+    "requerente_id": 7,
+    "requerente_usuario_id": null,
+    "requerente_usuario_nome": null,
+    "processo_sei_origem": null,
+    "bem_id": 5115,
+    "itens": [],
+    "localizacao_destino_id": null,
+    "justificativa": "Porta do armário com a dobradiça quebrada.",
+    "status": "PENDENTE",
+    "aprovador_id": null,
+    "data_solicitacao": "2026-11-30",
+    "data_decisao": null,
+    "motivo_decisao": null,
+    "disponibilidade": null,
+    "previsao_entrega": null,
+    "confirmado_recebimento_em": null,
+    "requerente_nome": "Otávio Cardim Lessa",
+    "bem_rotulo": "DPE 07367 — Armário alto em MDF com 2 portas",
+    "localizacao_destino_rotulo": null,
+    "aprovador_nome": null,
+    "itens_resumo": null
+   },
+   {
+    "id": 1290,
+    "tipo": "NOVO_BEM",
+    "origem": "AUTOATENDIMENTO",
+    "requerente_id": 6,
+    "requerente_usuario_id": null,
+    "requerente_usuario_nome": null,
+    "processo_sei_origem": null,
+    "bem_id": null,
+    "itens": [],
+    "localizacao_destino_id": 9,
+    "justificativa": "Notebook para a nova assessora do núcleo.",
+    "status": "PENDENTE",
+    "aprovador_id": null,
+    "data_solicitacao": "2026-11-29",
+    "data_decisao": null,
+    "motivo_decisao": null,
+    "disponibilidade": null,
+    "previsao_entrega": null,
+    "confirmado_recebimento_em": null,
+    "requerente_nome": "Luana Pimentel Araújo",
+    "bem_rotulo": null,
+    "localizacao_destino_rotulo": "Atendimento Infância e Juventude — Sala 02 — Térreo (Núcleo da Infância e Juventude)",
+    "aprovador_nome": null,
+    "itens_resumo": null
+   },
+   {
+    "id": 1289,
+    "tipo": "MATERIAL_CONSUMO",
+    "origem": "AUTOATENDIMENTO",
+    "requerente_id": 10,
+    "requerente_usuario_id": null,
+    "requerente_usuario_nome": null,
+    "processo_sei_origem": null,
+    "bem_id": null,
+    "itens": [
+     {
+      "id": 605,
+      "item_almoxarifado_id": 300,
+      "descricao": "Papel A4 75 g/m², resma com 500 folhas",
+      "unidade_medida": "Resma",
+      "quantidade_solicitada": 10,
+      "quantidade_atendida": null,
+      "motivo_nao_atendimento": null,
+      "confirmado_recebimento_em": null
+     },
+     {
+      "id": 606,
+      "item_almoxarifado_id": 310,
+      "descricao": "Copo descartável 200 ml",
+      "unidade_medida": "Pacote",
+      "quantidade_solicitada": 6,
+      "quantidade_atendida": null,
+      "motivo_nao_atendimento": null,
+      "confirmado_recebimento_em": null
+     }
+    ],
+    "localizacao_destino_id": 10,
+    "justificativa": "Material para o mutirão de atendimento de dezembro.",
+    "status": "PENDENTE",
+    "aprovador_id": null,
+    "data_solicitacao": "2026-11-28",
+    "data_decisao": null,
+    "motivo_decisao": null,
+    "disponibilidade": null,
+    "previsao_entrega": null,
+    "confirmado_recebimento_em": null,
+    "requerente_nome": "Simone Albano Ferraz",
+    "bem_rotulo": null,
+    "localizacao_destino_rotulo": "Acolhimento à Mulher — Sala 01 — Térreo (Núcleo de Defesa da Mulher)",
+    "aprovador_nome": null,
+    "itens_resumo": "Papel A4 75 g/m², resma com 500 folhas (10), Copo descartável 200 ml (6)"
+   },
+   {
+    "id": 1288,
+    "tipo": "TRANSFERENCIA",
+    "origem": "AUTOATENDIMENTO",
+    "requerente_id": 3,
+    "requerente_usuario_id": null,
+    "requerente_usuario_nome": null,
+    "processo_sei_origem": null,
+    "bem_id": 5108,
+    "itens": [],
+    "localizacao_destino_id": 7,
+    "justificativa": "Estação de trabalho para o novo posto de atendimento criminal.",
+    "status": "PENDENTE",
+    "aprovador_id": null,
+    "data_solicitacao": "2026-11-28",
+    "data_decisao": null,
+    "motivo_decisao": null,
+    "disponibilidade": null,
+    "previsao_entrega": null,
+    "confirmado_recebimento_em": null,
+    "requerente_nome": "Elias Barreto Nunes",
+    "bem_rotulo": "DPE 07388 — Estação de trabalho com gaveteiro",
+    "localizacao_destino_rotulo": "Atendimento Criminal — Sala 03 — Térreo (Núcleo Criminal)",
+    "aprovador_nome": null,
+    "itens_resumo": null
+   },
+   {
+    "id": 1287,
+    "tipo": "MATERIAL_CONSUMO",
+    "origem": "AUTOATENDIMENTO",
+    "requerente_id": 4,
+    "requerente_usuario_id": null,
+    "requerente_usuario_nome": null,
+    "processo_sei_origem": null,
+    "bem_id": null,
+    "itens": [
+     {
+      "id": 601,
+      "item_almoxarifado_id": 300,
+      "descricao": "Papel A4 75 g/m², resma com 500 folhas",
+      "unidade_medida": "Resma",
+      "quantidade_solicitada": 20,
+      "quantidade_atendida": 20,
+      "motivo_nao_atendimento": null,
+      "confirmado_recebimento_em": "2026-11-30T09:40:00-04:00"
+     },
+     {
+      "id": 602,
+      "item_almoxarifado_id": 301,
+      "descricao": "Caneta esferográfica azul",
+      "unidade_medida": "Caixa",
+      "quantidade_solicitada": 4,
+      "quantidade_atendida": 4,
+      "motivo_nao_atendimento": null,
+      "confirmado_recebimento_em": "2026-11-30T09:40:00-04:00"
+     }
+    ],
+    "localizacao_destino_id": 8,
+    "justificativa": "Reposição mensal do atendimento de família.",
+    "status": "CONCLUIDA",
+    "aprovador_id": 9,
+    "data_solicitacao": "2026-11-27",
+    "data_decisao": "2026-11-28",
+    "motivo_decisao": null,
+    "disponibilidade": true,
+    "previsao_entrega": "2026-11-30",
+    "confirmado_recebimento_em": "2026-11-30T09:40:00-04:00",
+    "requerente_nome": "Camila Rezende Prado",
+    "bem_rotulo": null,
+    "localizacao_destino_rotulo": "Atendimento de Família — Sala 05 — Térreo (Núcleo Cível e de Família)",
+    "aprovador_nome": "Fábio Antunes Coelho",
+    "itens_resumo": "Papel A4 75 g/m², resma com 500 folhas (20), Caneta esferográfica azul (4)"
+   },
+   {
+    "id": 1286,
+    "tipo": "TRANSFERENCIA",
+    "origem": "AUTOATENDIMENTO",
+    "requerente_id": 5,
+    "requerente_usuario_id": null,
+    "requerente_usuario_nome": null,
+    "processo_sei_origem": null,
+    "bem_id": 5100,
+    "itens": [],
+    "localizacao_destino_id": 2,
+    "justificativa": "Notebook remanejado para o Gabinete da Defensoria-Geral.",
+    "status": "CONCLUIDA",
+    "aprovador_id": 2,
+    "data_solicitacao": "2026-11-25",
+    "data_decisao": "2026-11-26",
+    "motivo_decisao": null,
+    "disponibilidade": true,
+    "previsao_entrega": null,
+    "confirmado_recebimento_em": null,
+    "requerente_nome": "Henrique Sales Damasceno",
+    "bem_rotulo": "DPE 07412 — Notebook 14\" Core i7, 16 GB, SSD 512 GB",
+    "localizacao_destino_rotulo": "Gabinete da Defensoria-Geral — Sala 104 — 1º andar (Sede Administrativa)",
+    "aprovador_nome": "Patrícia Moura Vasconcelos",
+    "itens_resumo": null
+   },
+   {
+    "id": 1285,
+    "tipo": "REPARO",
+    "origem": "AUTOATENDIMENTO",
+    "requerente_id": 3,
+    "requerente_usuario_id": null,
+    "requerente_usuario_nome": null,
+    "processo_sei_origem": null,
+    "bem_id": 5104,
+    "itens": [],
+    "localizacao_destino_id": null,
+    "justificativa": "Ar-condicionado sem refrigerar na sala de audiências.",
+    "status": "APROVADA",
+    "aprovador_id": 2,
+    "data_solicitacao": "2026-11-24",
+    "data_decisao": "2026-11-25",
+    "motivo_decisao": "Encaminhado à empresa de manutenção contratada.",
+    "disponibilidade": true,
+    "previsao_entrega": null,
+    "confirmado_recebimento_em": null,
+    "requerente_nome": "Elias Barreto Nunes",
+    "bem_rotulo": "DPE 07400 — Ar-condicionado split inverter 18.000 BTUs",
+    "localizacao_destino_rotulo": null,
+    "aprovador_nome": "Patrícia Moura Vasconcelos",
+    "itens_resumo": null
+   },
+   {
+    "id": 1284,
+    "tipo": "MATERIAL_CONSUMO",
+    "origem": "AUTOATENDIMENTO",
+    "requerente_id": 1,
+    "requerente_usuario_id": null,
+    "requerente_usuario_nome": null,
+    "processo_sei_origem": null,
+    "bem_id": null,
+    "itens": [
+     {
+      "id": 603,
+      "item_almoxarifado_id": 308,
+      "descricao": "Café torrado e moído 500 g",
+      "unidade_medida": "Pacote",
+      "quantidade_solicitada": 12,
+      "quantidade_atendida": 12,
+      "motivo_nao_atendimento": null,
+      "confirmado_recebimento_em": "2026-11-28T14:05:00-04:00"
+     }
+    ],
+    "localizacao_destino_id": 3,
+    "justificativa": "Café e copos para a reunião do Conselho Superior.",
+    "status": "CONCLUIDA",
+    "aprovador_id": 9,
+    "data_solicitacao": "2026-11-24",
+    "data_decisao": "2026-11-25",
+    "motivo_decisao": null,
+    "disponibilidade": true,
+    "previsao_entrega": "2026-11-28",
+    "confirmado_recebimento_em": "2026-11-28T14:05:00-04:00",
+    "requerente_nome": "Rogério Fontenele Cruz",
+    "bem_rotulo": null,
+    "localizacao_destino_rotulo": "Diretoria Administrativa — Sala 112 — 1º andar (Sede Administrativa)",
+    "aprovador_nome": "Fábio Antunes Coelho",
+    "itens_resumo": "Café torrado e moído 500 g (12)"
+   },
+   {
+    "id": 1283,
+    "tipo": "BAIXA",
+    "origem": "AUTOATENDIMENTO",
+    "requerente_id": 7,
+    "requerente_usuario_id": null,
+    "requerente_usuario_nome": null,
+    "processo_sei_origem": null,
+    "bem_id": 5113,
+    "itens": [],
+    "localizacao_destino_id": null,
+    "justificativa": "Telefone IP com falha intermitente no display.",
+    "status": "REJEITADA",
+    "aprovador_id": 2,
+    "data_solicitacao": "2026-11-21",
+    "data_decisao": "2026-11-24",
+    "motivo_decisao": "O equipamento tem conserto; encaminhar como Reparo.",
+    "disponibilidade": false,
+    "previsao_entrega": null,
+    "confirmado_recebimento_em": null,
+    "requerente_nome": "Otávio Cardim Lessa",
+    "bem_rotulo": "DPE 07373 — Telefone IP com display",
+    "localizacao_destino_rotulo": null,
+    "aprovador_nome": "Patrícia Moura Vasconcelos",
+    "itens_resumo": null
+   },
+   {
+    "id": 1282,
+    "tipo": "NOVO_BEM",
+    "origem": "AUTOATENDIMENTO",
+    "requerente_id": 8,
+    "requerente_usuario_id": null,
+    "requerente_usuario_nome": null,
+    "processo_sei_origem": null,
+    "bem_id": null,
+    "itens": [],
+    "localizacao_destino_id": 12,
+    "justificativa": "Segunda estação de atendimento ao público em Rorainópolis.",
+    "status": "APROVADA",
+    "aprovador_id": 2,
+    "data_solicitacao": "2026-11-19",
+    "data_decisao": "2026-11-21",
+    "motivo_decisao": null,
+    "disponibilidade": true,
+    "previsao_entrega": "2026-12-08",
+    "confirmado_recebimento_em": null,
+    "requerente_nome": "Beatriz Quaresma Lins",
+    "bem_rotulo": null,
+    "localizacao_destino_rotulo": "Atendimento ao Público — Sala 01 — Térreo (Defensoria de Rorainópolis)",
+    "aprovador_nome": "Patrícia Moura Vasconcelos",
+    "itens_resumo": null
+   },
+   {
+    "id": 1281,
+    "tipo": "MATERIAL_CONSUMO",
+    "origem": "AUTOATENDIMENTO",
+    "requerente_id": 5,
+    "requerente_usuario_id": null,
+    "requerente_usuario_nome": null,
+    "processo_sei_origem": null,
+    "bem_id": null,
+    "itens": [
+     {
+      "id": 604,
+      "item_almoxarifado_id": 305,
+      "descricao": "Toner para impressora laser monocromática",
+      "unidade_medida": "Unidade",
+      "quantidade_solicitada": 4,
+      "quantidade_atendida": 4,
+      "motivo_nao_atendimento": null,
+      "confirmado_recebimento_em": "2026-11-27T11:20:00-04:00"
+     }
+    ],
+    "localizacao_destino_id": 5,
+    "justificativa": "Toner para as impressoras da TI.",
+    "status": "CONCLUIDA",
+    "aprovador_id": 9,
+    "data_solicitacao": "2026-11-19",
+    "data_decisao": "2026-11-20",
+    "motivo_decisao": null,
+    "disponibilidade": true,
+    "previsao_entrega": "2026-11-27",
+    "confirmado_recebimento_em": "2026-11-27T11:20:00-04:00",
+    "requerente_nome": "Henrique Sales Damasceno",
+    "bem_rotulo": null,
+    "localizacao_destino_rotulo": "Tecnologia da Informação — Sala 208 — 2º andar (Sede Administrativa)",
+    "aprovador_nome": "Fábio Antunes Coelho",
+    "itens_resumo": "Toner para impressora laser monocromática (4)"
+   },
+   {
+    "id": 1280,
+    "tipo": "BAIXA",
+    "origem": "AUTOATENDIMENTO",
+    "requerente_id": 2,
+    "requerente_usuario_id": null,
+    "requerente_usuario_nome": null,
+    "processo_sei_origem": null,
+    "bem_id": 5109,
+    "itens": [],
+    "localizacao_destino_id": null,
+    "justificativa": "Cadeira com estrutura quebrada, sem possibilidade de conserto.",
+    "status": "CONCLUIDA",
+    "aprovador_id": 1,
+    "data_solicitacao": "2026-11-12",
+    "data_decisao": "2026-11-18",
+    "motivo_decisao": "Laudo da comissão anexado ao processo.",
+    "disponibilidade": true,
+    "previsao_entrega": null,
+    "confirmado_recebimento_em": null,
+    "requerente_nome": "Patrícia Moura Vasconcelos",
+    "bem_rotulo": "DPE 07385 — Cadeira giratória ergonômica com braços",
+    "localizacao_destino_rotulo": null,
+    "aprovador_nome": "Rogério Fontenele Cruz",
+    "itens_resumo": null
+   },
+   {
+    "id": 1279,
+    "tipo": "TRANSFERENCIA",
+    "origem": "AUTOATENDIMENTO",
+    "requerente_id": 6,
+    "requerente_usuario_id": null,
+    "requerente_usuario_nome": null,
+    "processo_sei_origem": null,
+    "bem_id": 5112,
+    "itens": [],
+    "localizacao_destino_id": 9,
+    "justificativa": "Mesa para a nova sala de escuta especializada.",
+    "status": "REJEITADA",
+    "aprovador_id": 2,
+    "data_solicitacao": "2026-11-10",
+    "data_decisao": "2026-11-13",
+    "motivo_decisao": "A mesa está em uso; há unidade disponível no depósito.",
+    "disponibilidade": false,
+    "previsao_entrega": null,
+    "confirmado_recebimento_em": null,
+    "requerente_nome": "Luana Pimentel Araújo",
+    "bem_rotulo": "DPE 07376 — Mesa de trabalho em L 1,40 x 1,40 m",
+    "localizacao_destino_rotulo": "Atendimento Infância e Juventude — Sala 02 — Térreo (Núcleo da Infância e Juventude)",
+    "aprovador_nome": "Patrícia Moura Vasconcelos",
+    "itens_resumo": null
+   },
+   {
+    "id": 1278,
+    "tipo": "REPARO",
+    "origem": "AUTOATENDIMENTO",
+    "requerente_id": 10,
+    "requerente_usuario_id": null,
+    "requerente_usuario_nome": null,
+    "processo_sei_origem": null,
+    "bem_id": 5107,
+    "itens": [],
+    "localizacao_destino_id": null,
+    "justificativa": "Impressora multifuncional travando papel.",
+    "status": "CONCLUIDA",
+    "aprovador_id": 2,
+    "data_solicitacao": "2026-11-05",
+    "data_decisao": "2026-11-06",
+    "motivo_decisao": "Peça substituída pela assistência técnica.",
+    "disponibilidade": true,
+    "previsao_entrega": null,
+    "confirmado_recebimento_em": null,
+    "requerente_nome": "Simone Albano Ferraz",
+    "bem_rotulo": "DPE 07391 — Impressora multifuncional laser monocromática",
+    "localizacao_destino_rotulo": null,
+    "aprovador_nome": "Patrícia Moura Vasconcelos",
+    "itens_resumo": null
+   }
+  ],
+  "total": 1250,
+  "pagina": 1,
+  "por_pagina": 10,
+  "total_paginas": 110,
+  "contagens": {
+   "total": 1287,
+   "pendentes": 14,
+   "aprovadas": 23,
+   "historico": 1250
+  },
+  "por_tipo": [
+   {
+    "tipo": "MATERIAL_CONSUMO",
+    "quantidade": 742
+   },
+   {
+    "tipo": "TRANSFERENCIA",
+    "quantidade": 214
+   },
+   {
+    "tipo": "REPARO",
+    "quantidade": 168
+   },
+   {
+    "tipo": "NOVO_BEM",
+    "quantidade": 81
+   },
+   {
+    "tipo": "BAIXA",
+    "quantidade": 59
+   },
+   {
+    "tipo": "DEVOLUCAO",
+    "quantidade": 23
+   }
+  ]
+ },
+ "/solicitacao/solicitacoes/estatisticas": {
+  "solicitacoes_pendentes": 14
+ },
+ "/cadastro/bens/estatisticas": {
+  "bens_nao_baixados": 4862
+ },
+ "/cadastro/unidades-consulta": {
+  "itens": [
+   {
+    "id": 1,
+    "nome": "Sede Administrativa",
+    "endereco": "Av. das Palmeiras, 1200 — Centro",
+    "municipio_nome": "Boa Vista"
+   },
+   {
+    "id": 2,
+    "nome": "Núcleo Criminal",
+    "endereco": "Rua dos Ipês, 340 — Centro",
+    "municipio_nome": "Boa Vista"
+   },
+   {
+    "id": 3,
+    "nome": "Núcleo Cível e de Família",
+    "endereco": "Av. Rio Branco, 815 — São Pedro",
+    "municipio_nome": "Boa Vista"
+   },
+   {
+    "id": 4,
+    "nome": "Núcleo da Infância e Juventude",
+    "endereco": "Rua Buriti, 77 — Aparecida",
+    "municipio_nome": "Boa Vista"
+   },
+   {
+    "id": 5,
+    "nome": "Núcleo de Defesa da Mulher",
+    "endereco": "Rua Jatobá, 410 — Canarinho",
+    "municipio_nome": "Boa Vista"
+   },
+   {
+    "id": 6,
+    "nome": "Defensoria de Caracaraí",
+    "endereco": "Av. Beira Rio, 52 — Centro",
+    "municipio_nome": "Caracaraí"
+   },
+   {
+    "id": 7,
+    "nome": "Defensoria de Rorainópolis",
+    "endereco": "Av. Tancredo Neves, 905 — Centro",
+    "municipio_nome": "Rorainópolis"
+   },
+   {
+    "id": 8,
+    "nome": "Defensoria de Pacaraima",
+    "endereco": "Rua da Fronteira, 18 — Centro",
+    "municipio_nome": "Pacaraima"
+   },
+   {
+    "id": 9,
+    "nome": "Defensoria de Mucajaí",
+    "endereco": "Av. Principal, 230 — Centro",
+    "municipio_nome": "Mucajaí"
+   },
+   {
+    "id": 10,
+    "nome": "Defensoria de São Luiz",
+    "endereco": "Rua Sete de Setembro, 61 — Centro",
+    "municipio_nome": "São Luiz"
+   }
+  ],
+  "total": 12,
+  "pagina": 1,
+  "por_pagina": 10,
+  "total_paginas": 2
+ },
+ "/cadastro/responsaveis-consulta": {
+  "itens": [
+   {
+    "id": 1,
+    "nome": "Rogério Fontenele Cruz"
+   },
+   {
+    "id": 2,
+    "nome": "Patrícia Moura Vasconcelos"
+   },
+   {
+    "id": 3,
+    "nome": "Elias Barreto Nunes"
+   },
+   {
+    "id": 4,
+    "nome": "Camila Rezende Prado"
+   },
+   {
+    "id": 5,
+    "nome": "Henrique Sales Damasceno"
+   },
+   {
+    "id": 6,
+    "nome": "Luana Pimentel Araújo"
+   },
+   {
+    "id": 7,
+    "nome": "Otávio Cardim Lessa"
+   },
+   {
+    "id": 8,
+    "nome": "Beatriz Quaresma Lins"
+   },
+   {
+    "id": 9,
+    "nome": "Fábio Antunes Coelho"
+   },
+   {
+    "id": 10,
+    "nome": "Simone Albano Ferraz"
+   }
+  ],
+  "total": 10,
+  "pagina": 1,
+  "por_pagina": 10,
+  "total_paginas": 1
+ }
+}

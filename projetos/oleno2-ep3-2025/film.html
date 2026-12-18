@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Gestão Oleno · Episódio 3 · 2025</title>
+<link rel="stylesheet" href="../../motor/base.css">
+<link rel="stylesheet" href="../oleno2-serie/serie.css">
+</head>
+<body><div id="stage"></div>
+<div style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0"><img src="fotos/canta_predio.jpg"><img src="fotos/mutirao_2025.jpg"><img src="fotos/condege_entrevista.jpg"><img src="img/rel929-1.png"></div>
+<svg id="regua" viewBox="0 0 1920 1080"></svg>
+<script src="dados.js"></script>
+<script src="../../motor/seek.js"></script>
+<script src="../oleno2-serie/serie.js"></script>
+<script>
+vinheta('Episódio 3 · 2025');
+
+// 01 · ano: 25 gigante ao fundo
+(()=>{const f='01_ano',sc=S[f];const sl=selo(sc,880,-60,1200,.36);
+  H(sc,`<div class="abs num g25" style="right:-40px;top:40px;font-size:900px;line-height:1;color:rgba(246,196,69,.14);letter-spacing:-.05em">25</div>
+  <div class="abs t num ano" style="left:110px;top:150px;font-size:280px;color:var(--papel)">${['2','0','2','5'].map(mk).join('')}</div>
+  <div class="abs t sub" style="left:118px;top:470px;font-size:78px">${mk('O ano dos')} <em>${mk('25 anos')}</em></div>
+  <div class="abs t sub2" style="left:118px;top:570px;font-size:78px">${mk('da Defensoria')}</div>`);
+  const dg=$$(sc,'.ano .mk'),sub=$$(sc,'.sub .mk'),s2=$(sc,'.sub2 .mk'),g=$(sc,'.g25');
+  const ws=[['dois',0],['mil',0],['vinte',0],['cinco',0]];
+  F[f]=lt=>{entrada(sc,lt,'circ');T(sl,`rotate(${lt*2}deg)`);
+    dg.forEach((e,i)=>rev(e,P(lt,qf(f,...ws[i])-.12,.55),120));
+    rev(sub[0],P(lt,qf(f,'ano')-.15,.6),130);rev(sub[1],P(lt,qf(f,'vinte',1)-.15,.6),130);rev(s2,P(lt,qf(f,'defensoria')-.15,.6),130);
+    const p=E.o3(P(lt,qf(f,'vinte',1)-.3,1.2));O(g,p);T(g,`scale(${L(1.15,1,p)})`)};})();
+
+// 02 · orçamento
+(()=>{const f='02_orcamento',sc=S[f],K=10.5,X0=160;selo(sc,1180,-160,1100,.32);
+  const tit=titulo(sc,X0,120,1100,'Orçamento da Defensoria',['2025, do início','<em>ao fim do ano</em>'],84);
+  H(sc,`${[['Orçamento inicial',102.503],['Orçamento final',122.503]].map(([n,v],i)=>`
+   <div class="abs lin${i}" style="left:${X0}px;top:${500+i*190}px">
+    <div class="d" style="font-size:26px;letter-spacing:.06em;text-transform:uppercase;color:rgba(242,239,230,.75)">${n}</div>
+    <div class="abs barra" style="left:0;top:50px;height:64px;width:${v*K}px;border-radius:4px;background:${i?'var(--acento)':'rgba(242,239,230,.85)'};transform-origin:0 50%"></div>
+    <div class="abs num val" style="left:${v*K+28}px;top:46px;font-size:60px;white-space:nowrap;color:var(--ouro)">R$ 0,0 mi</div></div>`).join('')}
+  <div class="abs pill exec" style="left:${X0+122.503*K-280}px;top:390px">99,97% executado</div>
+  <div class="abs cap" style="left:${X0}px;top:900px">Fonte: execução orçamentária da DPE-RR, exercício 2025</div>`);
+  const ls=[0,1].map(i=>({b:$(sc,`.lin${i} .barra`),v:$(sc,`.lin${i} .val`),l:$(sc,`.lin${i} .d`)})),exe=$(sc,'.exec'),cap=$(sc,'.cap');
+  const alvo=[102.503,122.503];
+  F[f]=lt=>{entrada(sc,lt,'dir');titUpd(tit,lt,-.35);const ts=[qf(f,'cento'),qf(f,'cento',1)];
+    ls.forEach((o,i)=>{const p=E.o3(P(lt,ts[i]-.3,1.6));O(o.l,E.o3(P(lt,ts[i]-.6,.4)));T(o.b,`scaleX(${p})`);O(o.v,p>0?1:0);o.v.textContent='R$ '+fmt(alvo[i]*p,1)+' mi';T(o.v,`translateX(${(p-1)*alvo[i]*K}px)`)});
+    pop(exe,lt,qf(f,'executado'));O(cap,E.o3(P(lt,ts[0],.6))*.95)};})();
+
+// 03 · Cantá
+(()=>{const f='03_canta',sc=S[f];
+  const fp=fotoDir(sc,'canta_predio','45% 45%',820);
+  const tit=titulo(sc,130,200,760,'Abril · Interior',['Novo prédio','no <em>Cantá</em>'],104,
+    `<div class="d dd" style="margin-top:30px;width:640px">Unidade da Defensoria no município do Cantá</div><div class="pill pl" style="margin-top:40px;font-size:32px">Inaugurado em abril de 2025</div>`);
+  const dd=$(sc,'.dd'),pl=$(sc,'.pl');
+  F[f]=lt=>{entrada(sc,lt,'marca');T(fp,`scale(${L(1.12,1,E.o3(C(lt/6)))})`);titUpd(tit,lt);O(dd,E.o3(P(lt,qf(f,'inaugurou')-.2,.5)));pop(pl,lt,qf(f,'canta')-.1)};})();
+
+// 04 · revisão 4,83%
+(()=>{const f='04_revisao',sc=S[f];selo(sc,1100,-120,1050,.3);
+  H(sc,`<div class="abs" style="left:140px;top:150px"><div class="k">${mk('Revisão geral anual')}</div></div>
+  <div class="abs num big" style="left:120px;top:250px;font-size:300px;line-height:1;letter-spacing:-.03em;color:var(--ouro)">0,00%</div>
+  <div class="abs lei" style="left:140px;top:610px"><div class="t" style="font-size:52px">Lei nº 2.200</div><div class="d" style="margin-top:6px">7 de maio de 2025</div></div>
+  <div class="abs hist" style="left:140px;top:800px;display:flex;gap:18px;align-items:center"><span class="chip" style="margin:0">2023 · 5,79%</span><span class="chip" style="margin:0">2024 · 4,62%</span><span class="pill">2025 · 4,83%</span></div>`);
+  const kk=$(sc,'.k .mk'),big=$(sc,'.big'),lei=$(sc,'.lei'),hist=$(sc,'.hist');
+  F[f]=lt=>{entrada(sc,lt,'esq');rev(kk,P(lt,-.45,.6),130);
+    const a=qf(f,'quatro'),b=qf(f,'cento');conta(big,lt,a-.1,b+.2,4.83,2,'%');
+    sobe(lei,lt,qf(f,'lei')-.3);sobe(hist,lt,qf(f,'cento')+.2)};})();
+
+// 05 · Resolução 109
+(()=>{const f='05_res109',sc=S[f];selo(sc,-300,-200,820,.28);
+  const c=cartao(sc,130,190,640,560,'Resolução','nº 109','Maio de 2025','Avaliação de desempenho',150);
+  H(sc,`<div class="abs ef" style="left:900px;top:300px;width:880px">
+    <div class="t" style="font-size:70px">para a <em>progressão</em></div><div class="t" style="font-size:70px;margin-top:10px">dos servidores efetivos</div>
+    <div class="abs degraus" style="left:0;top:270px">${[0,1,2,3].map(i=>`<i style="position:absolute;left:${i*150}px;top:${(3-i)*50}px;width:130px;height:${50+i*50}px;background:${i==3?'var(--ouro)':'rgba(191,242,211,.35)'};border-radius:6px;transform-origin:50% 100%"></i>`).join('')}</div></div>`);
+  const ef=$(sc,'.ef'),dg=$$(sc,'.degraus i');
+  F[f]=lt=>{entrada(sc,lt,'marca');cartUpd(c,lt,.05,-1.2);sobe(ef,lt,qf(f,'progressao')-.4);
+    dg.forEach((e,i)=>{const p=spr(lt-(qf(f,'servidores')-.3+i*.15),11,.55);T(e,`scaleY(${Math.max(0,p)})`)})};})();
+
+// 06 · sede do Condege em Brasília
+(()=>{const f='06_condege_sede',sc=S[f];selo(sc,1080,-80,1100,.3);
+  H(sc,`<div class="abs retrato" style="left:1180px;top:170px;width:560px;height:560px;border-radius:50%;overflow:hidden;border:6px solid var(--ouro);box-shadow:0 30px 80px rgba(0,0,0,.4)">
+     <div class="foto" style="left:-210px;top:-60px;width:1000px;height:667px;background-image:url(fotos/condege_entrevista.jpg)"></div></div>`);
+  const tit=titulo(sc,130,170,980,'23 de junho · Brasília',['Sede definitiva','do <em>Condege</em>'],100,
+   `<div class="d ds" style="margin-top:28px;width:860px">Estruturada durante a presidência do Dr. Oleno no conselho</div><div class="pill pp" style="margin-top:40px;font-size:32px">Presidência 2023–2025</div>`);
+  const ds=$(sc,'.ds'),pp=$(sc,'.pp'),ret=$(sc,'.retrato');
+  F[f]=lt=>{entrada(sc,lt,'dir');titUpd(tit,lt);pop(ret,lt,.3);O(ds,E.o3(P(lt,qf(f,'estruturada')-.3,.5)));pop(pp,lt,qf(f,'presidencia')-.1)};})();
+
+// 06b · a sede: reformada, mobiliada e estruturada
+(()=>{const f='06b_condege_espaco',sc=S[f];selo(sc,-300,400,900,.24);
+  const st='fill="none" stroke="#F2EFE6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"';
+  const PL=[['Reformado','reformado'],['Mobiliado','mobiliado'],['<em>Estruturado</em>','estruturado']];
+  H(sc,`<div class="abs" style="left:130px;top:140px"><div class="k">${mk('Sede do Condege · o espaço')}</div></div>
+   <div class="abs t pl" style="left:130px;top:215px;font-size:112px;line-height:1.1">${PL.map(([a])=>mk(a)).join('<br>')}</div>
+   <div class="abs d pt" style="left:134px;top:640px;width:860px;font-size:38px">Ponto permanente de representação e apoio às Defensorias</div>
+   <svg class="abs pr" viewBox="0 0 460 340" style="left:1160px;top:230px;width:600px"><path ${st} d="M20 320 H440"/><path ${st} d="M70 320 V150 H390 V320"/><path ${st} d="M40 150 H420"/><path ${st} d="M40 150 L230 50 L420 150"/><path ${st} d="M130 320 V190 M190 320 V190 M270 320 V190 M330 320 V190"/><path ${st} d="M230 50 V16 H270 V34 H230"/></svg>
+   <div class="abs pill cf" style="left:1280px;top:740px;font-size:36px">Brasília · capital federal</div>`);
+  const kk=$(sc,'.k .mk'),pl=$$(sc,'.pl .mk'),pt=$(sc,'.pt'),pr=$(sc,'.pr'),cf=$(sc,'.cf');
+  F[f]=lt=>{entrada(sc,lt,'esq');rev(kk,P(lt,-.45,.6),130);PL.forEach(([,w],i)=>rev(pl[i],P(lt,qf(f,w)-.2,.6),130));
+    const p=E.o3(P(lt,qf(f,'reformado')-.4,qf(f,'estruturado')-qf(f,'reformado')+.9));pr.style.clipPath=`inset(${(1-p)*100}% 0 0 0)`;
+    sobe(pt,lt,qf(f,'ponto')-.3);pop(cf,lt,qf(f,'capital')-.2)};})();
+
+// 07 · o que mudou no Condege
+(()=>{const f='07_condege_legado',sc=S[f];selo(sc,1150,-140,1000,.28);
+  const tit=titulo(sc,130,130,1600,'Condege · dois mandatos',['O que mudou no <em>conselho</em>'],80);
+  const IT=[['Estatuto atualizado','estatuto'],['CNPJ regularizado','cnpj'],['Conta bancária própria','conta'],['Financiamento compartilhado','financiamento']];
+  H(sc,IT.map(([n],i)=>`<div class="abs tile it${i}" style="left:${130+i*415}px;top:400px;width:385px;height:380px">
+     <div class="num" style="font-size:96px;color:var(--ouro);line-height:1">${i+1}</div>
+     <div style="height:3px;width:56px;background:var(--acento);margin-top:26px"></div>
+     <div class="t" style="font-size:44px;margin-top:22px">${n}</div></div>`).join('')+`<div class="abs cap fin" style="left:130px;top:830px">R$ 50 mil por ano de cada Defensoria que firma convênio</div>`);
+  const its=IT.map((_,i)=>$(sc,'.it'+i)),fin=$(sc,'.fin');
+  F[f]=lt=>{entrada(sc,lt,'cima');titUpd(tit,lt);
+    IT.forEach(([,w],i)=>{const t0=qf(f,w)-.3,p=spr(lt-t0,11,.55);V(its[i],lt>=t0);T(its[i],`translateY(${(1-p)*260}px) scale(${L(.9,1,C(p))})`)});
+    O(fin,E.o3(P(lt,qf(f,'financiamento')+.4,.5)))};})();
+
+// 07b · articulação: Anadep, DPU e Aidef; dois mandatos consecutivos
+(()=>{const f='07b_condege_articulacao',sc=S[f];selo(sc,1250,-240,1000,.24);
+  const NO=[['ANADEP','Associação Nacional das Defensoras e Defensores Públicos','anadep'],['DPU','Defensoria Pública da União','defensoria'],['AIDEF','Associação Interamericana de Defensorias Públicas','aidef']];
+  const CX=330,CY=470,R=124,TX=830,TY=i=>250+i*150;
+  H(sc,`<div class="abs" style="left:130px;top:120px"><div class="k">${mk('Condege · articulação')}</div></div>
+   <svg class="abs" viewBox="0 0 1920 1080" style="left:0;top:0;width:1920px;height:1080px">${NO.map((_,i)=>`<path class="ln${i}" pathLength="1" d="M${CX+R} ${CY} C ${CX+R+200} ${CY}, ${TX-220} ${TY(i)+58}, ${TX} ${TY(i)+58}" fill="none" stroke="#BFF2D3" stroke-width="5" stroke-linecap="round" stroke-dasharray="1" stroke-dashoffset="1"/>`).join('')}</svg>
+   <div class="abs cd" style="left:${CX-R}px;top:${CY-R}px;width:${R*2}px;height:${R*2}px;border-radius:50%;background:var(--ouro);display:flex;align-items:center;justify-content:center"><span class="t" style="font-size:52px;color:var(--fundo)">Condege</span></div>
+   ${NO.map(([a,b],i)=>`<div class="abs no${i}" style="left:${TX}px;top:${TY(i)}px;width:940px;height:116px;border-radius:14px;background:rgba(6,40,28,.5);border:2px solid rgba(246,196,69,.55);transform-origin:0 50%">
+     <div class="t" style="position:absolute;left:30px;top:26px;font-size:54px;color:var(--ouro);width:230px">${a}</div><div style="position:absolute;left:270px;top:${b.length>40?18:38}px;right:22px;font-size:29px;line-height:1.25">${b}</div></div>`).join('')}
+   <div class="abs cen" style="left:${TX}px;top:716px;display:flex;align-items:center;gap:16px"><span class="d" style="font-size:30px">no cenário</span><span class="chip c0" style="margin:0">nacional</span><span class="chip c1" style="margin:0">internacional</span></div>
+   <div class="abs md" style="left:130px;top:700px"><div style="display:flex;align-items:baseline;gap:18px"><span class="num" style="font-size:150px;line-height:1;color:var(--ouro)">2</span><span class="t" style="font-size:46px">mandatos<br>consecutivos</span></div></div>
+   <div class="abs an" style="left:560px;top:800px;display:flex;align-items:center;gap:18px"><span class="num a0" style="font-size:64px">2023</span>
+     <i class="tr" style="display:block;width:150px;height:5px;border-radius:3px;background:var(--acento);transform-origin:0 50%"></i><span class="num a1" style="font-size:64px;color:var(--ouro)">2025</span></div>`);
+  const kk=$(sc,'.k .mk'),cd=$(sc,'.cd'),ln=NO.map((_,i)=>$(sc,'.ln'+i)),no=NO.map((_,i)=>$(sc,'.no'+i)),cen=$(sc,'.cen'),c0=$(sc,'.c0'),c1=$(sc,'.c1'),md=$(sc,'.md'),a0=$(sc,'.a0'),a1=$(sc,'.a1'),tr=$(sc,'.tr');
+  F[f]=lt=>{entrada(sc,lt,'dir');rev(kk,P(lt,-.45,.6),130);pop(cd,lt,qf(f,'condege')-.5);
+    NO.forEach(([, ,w],i)=>{const t0=qf(f,w)-.45;ln[i].style.strokeDashoffset=1-E.o3(P(lt,t0,.5));const p=spr(lt-(t0+.3),11,.6);V(no[i],lt>=t0+.3);T(no[i],`scaleX(${Math.max(0,Math.min(p,1.04))})`)});
+    O(cen,E.o3(P(lt,qf(f,'cenario')-.2,.4)));pop(c0,lt,qf(f,'nacional')-.15);pop(c1,lt,qf(f,'internacional')-.15);
+    sobe(md,lt,qf(f,'mandatos')-.5);pop(a0,lt,qf(f,'dois',1)-.15);T(tr,`scaleX(${E.o3(P(lt,qf(f,'dois',1)+.5,qf(f,'dois',2)-qf(f,'dois',1)))})`);pop(a1,lt,qf(f,'dois',2)-.1)};})();
+
+// 08 · II Mutirão da Inclusão
+(()=>{const f='08_mutirao',sc=S[f];
+  const d=docEsq(sc,'rel929-1.png',[[60,462,295,24],[60,640,730,24]],620,140,90,910);
+  const tit=titulo(sc,900,140,920,'28 e 29 de junho · Inclusão',['2º Mutirão','da <em>Inclusão</em>'],92,
+   `<div class="v1" style="margin-top:40px;display:flex;align-items:baseline;gap:22px"><span class="num n1" style="font-size:170px;line-height:1;color:var(--ouro)">0</span><span class="d">atendimentos<br>em dois dias</span></div>
+    <div class="v2" style="margin-top:14px;display:flex;align-items:baseline;gap:22px"><span class="num" style="font-size:92px;color:var(--acento)">490</span><span class="d">pessoas atendidas</span></div>`);
+  const n1=$(sc,'.n1'),v1=$(sc,'.v1'),v2=$(sc,'.v2');
+  F[f]=lt=>{entrada(sc,lt,'dir');docUpd(d,lt);titUpd(tit,lt);
+    const a=qf(f,'oitocentos'),b=qf(f,'sete');sobe(v1,lt,a-.3);conta(n1,lt,a-.1,b+.2,847);
+    markUpd(d.mks[0],lt,qf(f,'junho'));markUpd(d.mks[1],lt,a);sobe(v2,lt,qf(f,'quatrocentas')-.3)};})();
+
+// 09 · total das duas edições
+(()=>{const f='09_mutirao_total',sc=S[f],K=.62;
+  const fp=fotoDir(sc,'mutirao_2025','50% 35%',1000);
+  const tit=titulo(sc,130,150,860,'Mutirão da Inclusão',['Duas <em>edições</em>'],88);
+  H(sc,`${[['2024 · 1ª edição',250],['2025 · 2ª edição',847]].map(([n,v],i)=>`<div class="abs ed${i}" style="left:130px;top:${430+i*140}px;width:860px">
+     <div class="d" style="font-size:27px">${n}</div>
+     <div class="abs barra" style="left:0;top:48px;height:44px;width:${v*K}px;background:${i?'var(--acento)':'rgba(242,239,230,.85)'};border-radius:3px;transform-origin:0 50%"></div>
+     <div class="abs num" style="left:${v*K+20}px;top:34px;font-size:56px;color:var(--ouro)">${fmt(v)}</div></div>`).join('')}
+   <div class="abs tot" style="left:130px;top:740px;display:flex;align-items:baseline;gap:20px"><span class="num" style="font-size:130px;color:var(--ouro)">≈ 1.097</span><span class="d">atendimentos</span></div>`);
+  const eds=[0,1].map(i=>({el:$(sc,'.ed'+i),b:$(sc,`.ed${i} .barra`)})),tot=$(sc,'.tot');
+  F[f]=lt=>{entrada(sc,lt,'marca');T(fp,`scale(${L(1.1,1,E.o3(C(lt/6)))})`);titUpd(tit,lt);
+    eds.forEach((o,i)=>{const t0=qf(f,'duas')-.1+i*.5;O(o.el,E.o3(P(lt,t0,.4)));T(o.b,`scaleX(${E.o3(P(lt,t0,1))})`)});
+    sobe(tot,lt,qf(f,'mil')-.3)};})();
+
+// 10 · Liberdade Conectada 2025
+(()=>{const f='10_liberdade',sc=S[f],K=0.27;
+  selo(sc,1100,-150,1050,.3);
+  H(sc,`<div class="abs" style="left:130px;top:150px"><div class="k">${mk('Liberdade Conectada · 2025')}</div></div>
+  <div class="abs num big" style="left:110px;top:220px;font-size:280px;line-height:1;letter-spacing:-.03em;color:var(--ouro)">0</div>
+  <div class="abs t lab" style="left:130px;top:520px;font-size:56px">${mk('atendimentos jurídicos')}</div>
+  ${[['Penitenciária Agrícola de Monte Cristo',2707],['Cadeia Pública Masculina de Boa Vista',2825]].map(([n,v],i)=>`
+   <div class="abs u${i}" style="left:130px;top:${660+i*120}px;width:1200px">
+    <div class="d" style="font-size:27px">${n}</div>
+    <div class="abs barra" style="left:0;top:46px;height:38px;width:${v*K}px;background:${i?'var(--acento)':'rgba(242,239,230,.85)'};border-radius:3px;transform-origin:0 50%"></div>
+    <div class="abs num v" style="left:${v*K+20}px;top:32px;font-size:52px;color:var(--ouro)">${fmt(v)}</div></div>`).join('')}
+  <div class="abs cap" style="left:130px;top:925px">Fonte: Relatório 1252/2026 (soma dos dois semestres de 2025, nas duas unidades)</div>`);
+  const kk=$(sc,'.k .mk'),big=$(sc,'.big'),lab=$(sc,'.lab .mk'),us=[0,1].map(i=>({el:$(sc,'.u'+i),b:$(sc,`.u${i} .barra`),v:$(sc,`.u${i} .v`)})),cap=$(sc,'.cap');
+  F[f]=lt=>{entrada(sc,lt,'esq');rev(kk,P(lt,-.45,.6),130);
+    const p=E.ioe(P(lt,-.2,qf(f,'quinhentos')+.6));big.textContent=fmt(Math.round(5532*p));
+    rev(lab,P(lt,qf(f,'atendimentos')-.15,.6),130);
+    [qf(f,'juridicos'),qf(f,'juridicos')+.5].forEach((t0,i)=>{O(us[i].el,E.o3(P(lt,t0,.4)));T(us[i].b,`scaleX(${E.o3(P(lt,t0,1.1))})`);O(us[i].v,E.o3(P(lt,t0+.7,.4)))});
+    O(cap,E.o3(P(lt,qf(f,'ano'),.6)))};})();
+
+// 11 · II Prêmio de Jornalismo
+(()=>{const f='11_premio',sc=S[f];const sl=selo(sc,1000,-60,1150,.34);
+  H(sc,`<div class="abs num g25" style="left:1060px;top:180px;font-size:520px;line-height:1;color:var(--ouro);letter-spacing:-.04em">25</div>
+   <div class="abs t jp" style="left:1090px;top:700px;font-size:58px">Jubileu de <em>Prata</em></div>`);
+  const tit=titulo(sc,130,170,900,'19 de dezembro · Comunicação',['2º Prêmio','de <em>Jornalismo</em>'],96,
+    `<div class="d dd" style="margin-top:30px;width:760px">Tema: os 25 anos da Defensoria</div><div class="pill gp" style="margin-top:40px;font-size:32px">Novo: Grande Prêmio Defensorial</div>`);
+  const g=$(sc,'.g25'),jp=$(sc,'.jp'),dd=$(sc,'.dd'),gp=$(sc,'.gp');
+  F[f]=lt=>{entrada(sc,lt,'marca');titUpd(tit,lt);T(sl,`rotate(${lt*3}deg)`);
+    const t0=qf(f,'jubileu')-.3;pop(g,lt,t0);sobe(jp,lt,qf(f,'prata')-.3);O(dd,E.o3(P(lt,qf(f,'vinte')-.2,.5)));pop(gp,lt,qf(f,'grande')-.2)};})();
+
+// 12 · Caminho da Escola, 3ª edição
+(()=>{const f='12_escola',sc=S[f];selo(sc,-250,380,900,.26);
+  const st='fill="none" stroke="#F2EFE6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"';
+  const tit=titulo(sc,130,260,900,'Projetos sociais',['DPE a Caminho','<em>da Escola</em>'],100,`<div class="pill ed" style="margin-top:44px;font-size:34px">3ª edição</div><div class="kt" style="margin-top:34px;display:flex;align-items:baseline;gap:20px"><span class="num" style="font-size:150px;line-height:1;color:var(--ouro)">300</span><span class="d" style="font-size:40px">kits escolares</span></div>`);
+  H(sc,`<svg class="abs mochila" viewBox="0 0 300 340" style="left:1180px;top:250px;width:460px"><path ${st} d="M60 110 Q60 60 150 60 Q240 60 240 110 V300 Q240 320 220 320 H80 Q60 320 60 300 Z"/><path ${st} d="M110 60 V40 Q110 20 150 20 Q190 20 190 40 V60"/><path ${st} d="M90 190 H210 V260 H90 Z"/><path ${st} d="M90 220 H210"/></svg>
+   <div class="abs edc" style="left:1250px;top:800px;display:flex;gap:20px">${['1ª','2ª','3ª'].map((e,i)=>`<span class="${i==2?'pill':'chip'}" style="margin:0">${e}</span>`).join('')}</div>`);
+  const ed=$(sc,'.ed'),mo=$(sc,'.mochila'),edc=$(sc,'.edc');
+  F[f]=lt=>{entrada(sc,lt,'circ');titUpd(tit,lt);pop(ed,lt,qf(f,'terceira')-.1);
+    const p=spr(lt-.2,9,.6);T(mo,`translateY(${(1-p)*300}px) rotate(${Math.sin(lt*1.6)*2}deg)`);sobe(edc,lt,qf(f,'chegou')-.2);sobe($(sc,'.kt'),lt,qf(f,'trezentos')-.25)};})();
+
+// 13 · placar
+(()=>{const f='13_placar',sc=S[f];selo(sc,1050,-180,1150,.32);
+  const TL=[['1','novo prédio','predio'],['4,83%','revisão anual','revisao'],['Sede','do Condege em Brasília','sede'],['847','atendimentos no Mutirão da Inclusão','oitocentos']];
+  H(sc,`<div class="abs" style="left:112px;top:150px"><div class="k">${mk('Em resumo')}</div>
+    <div class="t" style="font-size:120px;margin-top:10px">${mk('2025')}</div></div>
+  ${TL.map(([n,l],i)=>`<div class="abs tile tile${i}" style="left:${112+i*430}px;top:470px;width:400px;height:360px">
+     <div class="num" style="font-size:${n.length>4?86:104}px;line-height:1.1;color:var(--ouro);height:126px;display:flex;align-items:flex-end">${n}</div>
+     <div style="height:3px;width:56px;background:var(--acento);margin-top:22px"></div>
+     <div style="font-size:31px;line-height:1.3;margin-top:18px">${l}</div></div>`).join('')}`);
+  const kk=$(sc,'.k .mk'),tt=$(sc,'.t .mk'),ts=TL.map((_,i)=>$(sc,'.tile'+i));
+  F[f]=lt=>{entrada(sc,lt,'cima');rev(kk,P(lt,-.45,.6),130);rev(tt,P(lt,qf(f,'dois')-.1,.7),130);
+    TL.forEach(([, , w],i)=>{const t0=qf(f,w)-.25,p=spr(lt-t0,11,.55);V(ts[i],lt>=t0);T(ts[i],`translateY(${(1-p)*260}px) scale(${L(.9,1,C(p))})`)})};})();
+
+// 14 · gancho
+(()=>{const f='14_gancho',sc=S[f];selo(sc,1000,-100,1250,.34);
+  H(sc,`<div class="abs t ano" style="left:110px;top:240px;font-size:280px;color:rgba(242,239,230,.92)">${mk('2026')}</div>
+  <div class="abs t vc" style="left:118px;top:580px;font-size:90px">${mk('o ano das')} <em>${mk('carreiras')}</em></div>`);
+  const ano=$(sc,'.ano .mk'),vc=$$(sc,'.vc .mk');
+  const fim=fechoLogo(sc,f,()=>qf(f,'carreiras')+1.4);
+  F[f]=lt=>{entrada(sc,lt,'esq');rev(ano,P(lt,qf(f,'dois')-.2,.7),130);rev(vc[0],P(lt,qf(f,'ano')-.2,.6),130);rev(vc[1],P(lt,qf(f,'carreiras')-.2,.6),130);fim(lt)};})();
+
+const regua=montarRegua({ano:'2025',prox:['2026'],fim:['14_gancho','carreiras',1.4],
+  KR:[[qq('01_ano','defensoria'),mx(0),'JAN'],[qq('02_orcamento','comecou'),mx(0),'JAN'],[qq('02_orcamento','fechou'),mx(11),'DEZ'],
+   [B['03_canta']-AN,mx(3),'ABR'],[B['04_revisao']-AN,mx(4),'MAI'],[B['06_condege_sede']-AN,mx(5),'JUN'],[B['07_condege_legado'],null,''],
+   [B['08_mutirao']-AN,mx(5),'JUN'],[B['10_liberdade'],null,''],[B['11_premio']-AN,mx(11),'DEZ'],[B['12_escola'],null,''],
+   [qq('13_placar','resumo'),mx(11),'DEZ'],[qq('14_gancho','dois'),yx(0),'2026']]});
+iniciar(regua);
+</script></body></html>
