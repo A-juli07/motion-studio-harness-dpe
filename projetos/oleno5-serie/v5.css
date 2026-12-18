@@ -1,0 +1,17 @@
+/* v5 (18/12/2026): classes usadas pelas cenas do v5.js; repete algumas do serie.css porque ep1 e ep2 têm o estilo inline */
+.tile{border-radius:14px;background:rgba(6,40,28,.42);border:2px solid rgba(246,196,69,.55);color:var(--papel);padding:36px 30px;transform-origin:50% 100%}
+.fade-l{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)}
+.fade-r{-webkit-mask-image:linear-gradient(270deg,transparent 0,#000 22%);mask-image:linear-gradient(270deg,transparent 0,#000 22%)}
+.pol{border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.45);border:6px solid var(--papel)}
+.docc{position:absolute;top:0;width:196px;height:236px;padding:22px 20px;background:var(--papel);color:var(--tinta);border-radius:8px;box-shadow:0 22px 50px rgba(0,0,0,.4);transform-origin:50% 100%}
+.docc i{display:block;height:9px;border-radius:5px;background:rgba(16,38,28,.16);margin-bottom:13px}
+.docc b{position:absolute;left:20px;right:10px;bottom:20px;font-size:31px;line-height:1.12;font-weight:700}
+.docc u{display:block;width:46px;height:46px;border-radius:50%;border:5px solid var(--acentoEsc);margin-bottom:18px}
+.lug{display:flex;align-items:center;gap:22px;font-family:var(--disp);font-size:56px;line-height:1.25}
+.lug:before{content:"";width:22px;height:22px;border-radius:50%;background:var(--acento);flex:none}
+.row{position:relative}
+.v5card{position:absolute;border-radius:14px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);transform-origin:50% 100%}
+.v5it{position:absolute;border-radius:14px;background:rgba(6,40,28,.5);border:2px solid rgba(191,242,211,.4);transform-origin:0 50%}
+.v5box{position:absolute;border-radius:10px;border:2px solid rgba(191,242,211,.5);background:rgba(6,40,28,.55);color:var(--papel);display:flex;align-items:center;justify-content:center;text-align:center;padding:10px 14px;font-size:24px;line-height:1.15}
+.v5box.on{background:var(--ouro);border-color:var(--ouro);color:var(--fundo);font-weight:700}
+.v5logo{position:absolute;border-radius:28px;background:var(--papel);display:flex;align-items:center;justify-content:center;box-shadow:0 30px 80px rgba(0,0,0,.4)}

@@ -26,7 +26,7 @@ import { abrirNavegador } from '../../motor/navegador.mjs';
 const AQUI = path.dirname(fileURLToPath(import.meta.url)), PROJ = path.resolve(AQUI, '..'), RAIZ = path.resolve(PROJ, '..');
 const OUT = path.join(AQUI, 'out', 'filme'), ENTREGAS = path.join(RAIZ, 'entregas');
 const ESTILO = process.env.OLENO_ESTILO || 'alegre', FPS = 30, XF = .2;
-const PARTES = ['oleno5-ep0-abertura', 'oleno5-ep1-2023', 'oleno5-ep2-2024', 'oleno5-ep3-2025', 'oleno5-ep4-2026', 'oleno5-ep5-itinerante', 'oleno5-ep6-comparativo'];
+const PARTES = ['oleno5-ep0-abertura', 'oleno5-ep1-2023', 'oleno5-ep2-2024', 'oleno5-ep3-2025', 'oleno5-ep4-2026', 'oleno5-ep6-comparativo', 'oleno5-ep5-itinerante'];
 const run = (cmd, args, env = {}) => new Promise((ok, falha) => spawn(cmd, args, { stdio: 'inherit', env: { ...process.env, ...env } }).on('close', c => c ? falha(new Error(cmd + ' saiu com ' + c)) : ok()));
 const r3 = x => Math.round(x * 1000) / 1000;
 

@@ -245,3 +245,16 @@ Registro do que a pessoa corrigiu e do que deu errado. Leia antes de começar um
   por segundo antes de escolher: vídeo de rede social costuma ter legenda queimada, que entra no meio do trecho.
 - Pasta do Drive: nomes com emoji e muito longos fazem o gdown falhar no Windows (caminho longo). Baixar arquivo por arquivo encurtando o nome.
 - Fotos que chegam "para o item X" podem não servir: conferir banner e EXIF. As do Caminho da Escola vieram como 3ª edição e eram da 2ª.
+
+## 18/12/2026 · Oleno v5: montar sobre o v4 sem quebrar
+- `projetos/oleno5-serie/aplicar_v5.py` reconstrói cada `film.html` a partir do `film_v4.html` com diretivas no `cenas_v5.js`
+  (`//@APAGAR`, `//@TROCA`, `//@SUBST`, `//@TIRA`, `//@KR`, `//@REGUA`). Rodar de novo sempre parte do v4: nada se acumula.
+- Cena sem fala gravada não existe em `S`: os construtores `v5*` só avisam e não montam, e a régua usa `v5kr()`, que pula a cena ausente.
+  Assim o episódio renderiza com cota de voz esgotada e a cena entra sozinha quando o wav chega.
+- Os `trilha.mjs` também citam falas pelo nome: ao renomear ou tirar fala, a trilha quebrava ("palavra não achada"). Agora o efeito
+  cuja palavra sumiu é pulado com aviso (`trilha_base.mjs`), e os nomes são trocados a partir do `rename_v5.json` (cópia em `trilha_v4.mjs`).
+- Fala que é trecho de vídeo (voz do Dr. Oleno no balanço do Condege) também tem tempo medido: Whisper só naquele wav, juntando ao
+  `palavras.json` (rodar `motor/palavras.py` inteiro regravaria os tempos de todas as falas).
+- Ao mudar um número na fonte (Cadeia Pública 2025: 11 → 20), procurar o mesmo total nas outras partes: o 1.873 da parte final
+  ficou diferente do 1.882 do gráfico de 2026 até a folha de contato mostrar.
+- ElevenLabs: chave com permissão restrita responde 401 `missing_permissions` em `/v1/user/subscription`, mas grava normalmente.

@@ -2,7 +2,7 @@
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { tocar } from '../oleno5-serie/trilha_base.mjs';
-tocar(path.dirname(fileURLToPath(import.meta.url)), { seed: 2305, mioloDe: '02_itinerante_cresce', mioloAte: '14_escola_kits',
+tocar(path.dirname(fileURLToPath(import.meta.url)), { seed: 2305, mioloDe: '02_itinerante_cresce', mioloAte: '15_encerramento',
   hits: ({ q, m }) => { const { bell, tick, whoosh, impact, sweep } = m;
     [0, 1, 2, 3].forEach(i => tick(q('01_abertura', 'anos') - .1 + i * .14, 2200 + i * 200, .08)); bell(q('01_abertura', 'pessoas') - .2, 81, .07, 1.8);
     sweep(q('02_itinerante_cresce', 'seis') - .15, q('02_itinerante_cresce', 'um') + .3, 300, 1800, .05); bell(q('02_itinerante_cresce', 'um') + .3, 76, .06, 1.4);
@@ -20,9 +20,9 @@ tocar(path.dirname(fileURLToPath(import.meta.url)), { seed: 2305, mioloDe: '02_i
     ['aposentadorias', 'bpc', 'outros'].forEach((w, i) => tick(q('06_previdenciario', w) - .15, 2300 + i * 200, .09));
     ['sao', 'caroebe', 'pacaraima'].forEach((w, i) => bell(q('06_previdenciario', w) - .2, [76, 79, 83][i], .06, 1.2));
     bell(q('06b_previdenciario_servicos', 'resolve') - .3, 81, .07, 1.6); ['salario', 'pensao', 'beneficio', 'extratos', 'desbloqueio'].forEach((w, i) => tick(q('06b_previdenciario_servicos', w) - .3, 2100 + i * 160, .09));
-    [['tribunal'], ['justica', 1], ['policia'], ['receita'], ['inss'], ['funai'], ['sebrae'], ['tribunal', 1], ['cras'], ['correios']].forEach(([w, n], i) => tick(q('07_parcerias', w, n || 0) - .25, 2000 + i * 110, .1));
-    bell(q('08_casados', 'enfim') - .2, 78, .07, 1.6); bell(q('08_casados', 'casados') - .2, 83, .07, 1.8);
-    sweep(q('08_casados', 'mais') - .15, q('08_casados', 'oitocentos') + .6, 300, 3400, .06); impact(q('08_casados', 'oitocentos') + .6, .3);
+    [['tribunal'], ['justica', 1], ['policia'], ['receita'], ['inss'], ['funai'], ['sebrae'], ['tribunal', 1], ['cras'], ['correios']].forEach(([w, n], i) => tick(q('04_parcerias', w, n || 0) - .25, 2000 + i * 110, .1));
+    bell(q('05_casados', 'enfim') - .2, 78, .07, 1.6); bell(q('05_casados', 'casados') - .2, 83, .07, 1.8);
+    sweep(q('05_casados', 'mais') - .15, q('05_casados', 'oitocentos') + .6, 300, 3400, .06); impact(q('05_casados', 'oitocentos') + .6, .3);
     ['formaliza', 'da', 'protege'].forEach((w, i) => bell(q('08b_casados_direitos', w) - .2, [76, 79, 83][i], .06, 1.4));
     sweep(q('09_casados_2023', 'quinhentos') - .15, q('09_casados_2023', 'dois', 1) + .45, 400, 2800, .05); bell(q('09_casados_2023', 'dois', 1) + .45, 81, .07, 1.6);
     ['rorainopolis', 'boa', 'sao', 'sem'].forEach((w, i) => tick(q('09_casados_2023', w) - .2, 2200 + i * 200, .09)); whoosh(q('09_casados_2023', 'sem') - .3, .7, .12);
@@ -32,6 +32,6 @@ tocar(path.dirname(fileURLToPath(import.meta.url)), { seed: 2305, mioloDe: '02_i
     for (let i = 0; i < 7; i++) tick(q('11_casados_2025', 'sete') - .15 + i * .16, 2000 + i * 160, .07); whoosh(q('11_casados_2025', 'boa') - .3, .7, .12);
     sweep(q('12_casados_2026', 'quatrocentos') - .15, q('12_casados_2026', 'quatrocentos') + 1.0, 400, 2800, .05); bell(q('12_casados_2026', 'quatrocentos') + 1.0, 84, .07, 1.6);
     ['quarta', 'terceira', 'dezessete'].forEach((w, i) => tick(q('12_casados_2026', w) - .2, 2300 + i * 200, .09)); bell(q('12_casados_2026', 'prisional') + .55, 86, .08, 2);
-    ['capital', 'migrantes', 'sistema', 'populacao'].forEach((w, i) => bell(q('13_casados_edicoes', w) - .3, [74, 78, 81, 86][i], .07, 1.3)); impact(q('13_casados_edicoes', 'lgbtqia') + .9, .22);
-    sweep(q('14_escola_kits', 'mil') - .15, q('14_escola_kits', 'setenta') + .5, 400, 3000, .05); bell(q('14_escola_kits', 'setenta') + .5, 83, .08, 1.8);
-    [0, 1, 2, 3].forEach(i => tick(q('14_escola_kits', 'quatro') - .2 + i * .16, 2200 + i * 200, .08)); } });
+    ['capital', 'migrantes', 'sistema', 'populacao'].forEach((w, i) => bell(q('06_casados_edicoes', w) - .3, [74, 78, 81, 86][i], .07, 1.3)); impact(q('06_casados_edicoes', 'lgbtqia') + .9, .22);
+    sweep(q('08_escola_kits', 'mil') - .15, q('08_escola_kits', 'setenta') + .5, 400, 3000, .05); bell(q('08_escola_kits', 'setenta') + .5, 83, .08, 1.8);
+    [0, 1, 2, 3].forEach(i => tick(q('08_escola_kits', 'quatro') - .2 + i * .16, 2200 + i * 200, .08)); } });

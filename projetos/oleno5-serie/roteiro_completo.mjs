@@ -8,7 +8,7 @@ const AQUI = path.dirname(fileURLToPath(import.meta.url)), PROJ = path.resolve(A
 const saida = process.argv[2] || path.join(AQUI, 'roteiro_completo.md');
 const FILME = JSON.parse(fs.readFileSync(path.join(AQUI, 'out', 'filme', 'filme.json')));
 const TIT = { 'oleno5-ep0-abertura': 'Episódio 0 · Abertura', 'oleno5-ep1-2023': 'Episódio 1 · 2023', 'oleno5-ep2-2024': 'Episódio 2 · 2024', 'oleno5-ep3-2025': 'Episódio 3 · 2025',
-  'oleno5-ep4-2026': 'Episódio 4 · 2026', 'oleno5-ep5-itinerante': 'Episódio 5 · Itinerante e projetos sociais', 'oleno5-ep6-comparativo': 'Episódio 6 · 2023 × 2026' };
+  'oleno5-ep4-2026': 'Episódio 4 · 2026', 'oleno5-ep5-itinerante': 'Parte final 2 · Itinerante, projetos sociais e Condege', 'oleno5-ep6-comparativo': 'Parte final 1 · 2023 × 2026' };
 const mmss = t => Math.floor(t / 60) + ':' + String(Math.floor(t % 60)).padStart(2, '0');
 const out = [];
 for (const p of FILME.partes) {
@@ -22,8 +22,8 @@ for (const p of FILME.partes) {
     out.push(`| ${mmss(p.inicio + T.falas[k] - p.ini)} | ${txt} |`);
   }
 }
-const cab = ['# Roteiro completo — Prestação de contas · Gestão 2023–2026 · versão 4 (fotos e vídeos novos de 17/12)', '',
-  `Filme contínuo em sete partes (vinheta só na abertura, logo só no encerramento). Duração total: ${mmss(FILME.total)}. Voz: Lucas (ElevenLabs).`,
+const cab = ['# Roteiro completo — Prestação de contas · Gestão 2023–2026 · versão 5 (cada ação no seu ano; comparativos e Condege no fim · 18/12/2026)', '',
+  `Filme contínuo em sete partes (vinheta só na abertura, logo só no encerramento). Duração total: ${mmss(FILME.total)}. Voz: Lucas (ElevenLabs); as duas falas do Dr. Oleno são trechos do vídeo de balanço do Condege.`,
   'Os tempos são os do filme montado, medidos na voz gravada. Os números estão por extenso porque é assim que a voz lê.'];
 fs.writeFileSync(saida, cab.concat(out).join('\n') + '\n');
 console.log(cab.join('\n'), '\n', out.filter(l => l.startsWith('##')).join('\n'));

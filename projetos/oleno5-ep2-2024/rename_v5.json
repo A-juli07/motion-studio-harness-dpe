@@ -1,0 +1,19 @@
+{
+ "01_ano": "ep2-2024:01_ano",
+ "02_orcamento": "ep2-2024:02_orcamento",
+ "03_receita": "ep2-2024:03_receita",
+ "04_receita_doacoes": "ep2-2024:04_receita_doacoes",
+ "04b_receita_frota": "ep2-2024:04b_receita_frota",
+ "07_revisao": "ep2-2024:06_revisao",
+ "09_mutirao_servicos": "ep2-2024:07b_mutirao_servicos",
+ "14_lei2008": "ep2-2024:10_lei2008",
+ "15_carreta": "ep5-itinerante:04_carreta",
+ "16_liberdade": "ep2-2024:11_liberdade",
+ "16b_liberdade_numeros": "ep2-2024:12_liberdade_numeros",
+ "19_predios": "ep2-2024:13_predios",
+ "20_rumo_certo": "ep2-2024:14_rumo_certo",
+ "21_casados_ano": "ep5-itinerante:10_casados_2024",
+ "22_res102": "ep2-2024:15_res102",
+ "24_escola": "ep2-2024:16_escola",
+ "26_placar": "ep2-2024:17_placar"
+}

@@ -2,7 +2,7 @@
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { tocar } from '../oleno5-serie/trilha_base.mjs';
-tocar(path.dirname(fileURLToPath(import.meta.url)), { seed: 2027, mioloDe: '02_orcamento', mioloAte: '11_encerramento',
+tocar(path.dirname(fileURLToPath(import.meta.url)), { seed: 2027, mioloDe: '02_orcamento', mioloAte: '11_atend_total',
   hits: ({ q, m }) => { const { bell, tick, whoosh, impact, sweep } = m;
     bell(q('01_abertura', 'dois') - .2, 74, .08, 1.6); bell(q('01_abertura', 'dois', 1) - .2, 86, .08, 1.8);
     sweep(q('02_orcamento', 'cento') - .3, q('02_orcamento', 'cento') + 1.2, 300, 2600, .05); bell(q('02_orcamento', 'quarenta') - .1, 86, .09, 1.8);

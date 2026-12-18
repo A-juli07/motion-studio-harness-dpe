@@ -137,7 +137,11 @@ export function tocar(DIR, cfg) {
   (cfg.cortesRegua || []).forEach(k => { tick(B[k] - 1 + .75, 2800, .1); bell(B[k] - 1 + .8, 88, .035, 1); });
   CENAS.slice(1).forEach(k => whoosh(B[k] - .12, .5, .22));
   // efeitos nas palavras medidas
-  if (cfg.hits) cfg.hits({ q, B, m, TEMPO });
+  // v5: efeito cuja fala/palavra não existe mais é pulado (aviso), em vez de derrubar a trilha
+  if (cfg.hits) { let falta = 0; const qs = (...a) => { try { return q(...a) } catch (e) { falta++; return NaN } };
+    const ms = Object.assign(Object.create(m), Object.fromEntries(['bell', 'tick', 'whoosh', 'impact', 'click', 'sweep'].filter(k => m[k]).map(k => [k, (t, ...r) => {
+      if (!Number.isFinite(t) || (k === 'sweep' && !Number.isFinite(r[0]))) return; m[k](t, ...r) }])));
+    cfg.hits({ q: qs, B, m: ms, TEMPO }); if (falta) console.warn('trilha: ' + falta + ' efeito(s) pulados (palavra não achada)'); }
   m.reverbar();
   mixar(m, process.env.OLENO_SAIDA || DIR, { TEMPO, trilha: .75, linhas: path.join(DIR, 'audio', 'linhas') });
 }

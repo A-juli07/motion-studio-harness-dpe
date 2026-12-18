@@ -3,28 +3,21 @@
 <title>Gestão Oleno · Episódio 3 · 2025</title>
 <link rel="stylesheet" href="../../motor/base.css">
 <link rel="stylesheet" href="../oleno5-serie/serie.css">
+<link rel="stylesheet" href="../oleno5-serie/v5.css">
 </head>
 <body><div id="stage"></div>
+<div style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0"><img src="fotos/canta_obra.jpg"><img src="fotos/canta_predio.jpg"><img src="fotos/carreta.jpg"><img src="fotos/casados_noivos.jpg"><img src="fotos/condege_entrevista.jpg"><img src="fotos/condege_fim.jpg"><img src="fotos/corrida.jpg"><img src="fotos/doblo.jpg"><img src="fotos/existir_dentro.jpg"><img src="fotos/existir_doc.jpg"><img src="fotos/existir_fila.jpg"><img src="fotos/fronteiras_2025.jpg"><img src="fotos/liberdade_atendimento.jpg"><img src="fotos/meu_pai_2025.jpg"><img src="fotos/mutirao_2025.jpg"><img src="fotos/mutirao_2025_atende.jpg"><img src="fotos/mutirao_atendimento.jpg"><img src="fotos/mutirao_mascote.jpg"><img src="fotos/mutirao_parceiro.jpg"><img src="fotos/papai_noel.jpg"><img src="fotos/posse_2025.jpg"><img src="fotos/premio_2025.jpg"><img src="fotos/premio_vencedores.jpg"><img src="fotos/prev_dentro.jpg"><img src="fotos/prev_dupla.jpg"><img src="fotos/prev_tenda.jpg"><img src="fotos/selo_2025.jpg"><img src="fotos/solidaria_2025.jpg"><img src="fotos/solidaria_2025_b.jpg"></div>
 <div style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0"><img src="fotos/canta_predio.jpg"><img src="fotos/mutirao_2025.jpg"><img src="fotos/mutirao_2025_atende.jpg"><img src="fotos/mutirao_parceiro.jpg"><img src="fotos/liberdade_atendimento.jpg"><img src="fotos/condege_entrevista.jpg"><img src="img/rel929-1.png"></div>
 <svg id="regua" viewBox="0 0 1920 1080"></svg>
 <script src="dados.js"></script>
 <script src="../../motor/seek.js"></script>
+<script src="../oleno5-serie/v5.js"></script>
 <script src="../oleno5-serie/serie.js"></script>
 <script>
 vinheta('Episódio 3 · 2025');
 
 // 01 · ano: 25 gigante ao fundo
-(()=>{const f='01_ano',sc=S[f];const sl=selo(sc,880,-60,1200,.36);
-  H(sc,`<div class="abs num g25" style="right:-40px;top:40px;font-size:900px;line-height:1;color:rgba(246,196,69,.14);letter-spacing:-.05em">25</div>
-  <div class="abs t num ano" style="left:110px;top:150px;font-size:280px;color:var(--papel)">${['2','0','2','5'].map(mk).join('')}</div>
-  <div class="abs t sub" style="left:118px;top:470px;font-size:78px">${mk('O ano dos')} <em>${mk('25 anos')}</em></div>
-  <div class="abs t sub2" style="left:118px;top:570px;font-size:78px">${mk('da Defensoria')}</div>`);
-  const dg=$$(sc,'.ano .mk'),sub=$$(sc,'.sub .mk'),s2=$(sc,'.sub2 .mk'),g=$(sc,'.g25');
-  const ws=[['dois',0],['mil',0],['vinte',0],['cinco',0]];
-  F[f]=lt=>{entrada(sc,lt,'circ');T(sl,`rotate(${lt*2}deg)`);
-    dg.forEach((e,i)=>rev(e,P(lt,qf(f,...ws[i])-.12,.55),120));
-    rev(sub[0],P(lt,qf(f,'ano')-.15,.6),130);rev(sub[1],P(lt,qf(f,'vinte',1)-.15,.6),130);rev(s2,P(lt,qf(f,'defensoria')-.15,.6),130);
-    const p=E.o3(P(lt,qf(f,'vinte',1)-.3,1.2));O(g,p);T(g,`scale(${L(1.15,1,p)})`)};})();
+// (01_ano: cena do v4 refeita no v5)
 
 // 02 · orçamento
 (()=>{const f='02_orcamento',sc=S[f],K=10.5,X0=160;selo(sc,1180,-160,1100,.32);
@@ -43,7 +36,7 @@ vinheta('Episódio 3 · 2025');
     pop(exe,lt,qf(f,'executado'));O(cap,E.o3(P(lt,ts[0],.6))*.95)};})();
 
 // 03 · Cantá
-(()=>{const f='03_canta',sc=S[f];
+(()=>{const f='06_canta',sc=S[f];
   const fp=fotoDir(sc,'canta_predio','45% 45%',820);
   const tit=titulo(sc,130,200,760,'Abril · Interior',['Novo prédio','no <em>Cantá</em>'],104,
     `<div class="d dd" style="margin-top:30px;width:640px">Unidade da Defensoria no município do Cantá</div><div class="pill pl" style="margin-top:40px;font-size:32px">Inaugurado em abril de 2025</div>`);
@@ -51,7 +44,7 @@ vinheta('Episódio 3 · 2025');
   F[f]=lt=>{entrada(sc,lt,'marca');T(fp,`scale(${L(1.12,1,E.o3(C(lt/6)))})`);titUpd(tit,lt);O(dd,E.o3(P(lt,qf(f,'inaugurou')-.2,.5)));pop(pl,lt,qf(f,'canta')-.1)};})();
 
 // 04 · revisão 4,83%
-(()=>{const f='04_revisao',sc=S[f];selo(sc,1100,-120,1050,.3);
+(()=>{const f='10_revisao',sc=S[f];selo(sc,1100,-120,1050,.3);
   H(sc,`<div class="abs" style="left:140px;top:150px"><div class="k">${mk('Revisão geral anual')}</div></div>
   <div class="abs num big" style="left:120px;top:250px;font-size:300px;line-height:1;letter-spacing:-.03em;color:var(--ouro)">0,00%</div>
   <div class="abs lei" style="left:140px;top:610px"><div class="t" style="font-size:52px">Lei nº 2.200</div><div class="d" style="margin-top:6px">7 de maio de 2025</div></div>
@@ -62,7 +55,7 @@ vinheta('Episódio 3 · 2025');
     sobe(lei,lt,qf(f,'lei')-.3);sobe(hist,lt,qf(f,'cento')+.2)};})();
 
 // 05 · Resolução 109
-(()=>{const f='05_res109',sc=S[f];selo(sc,-300,-200,820,.28);
+(()=>{const f='11_res109',sc=S[f];selo(sc,-300,-200,820,.28);
   const c=cartao(sc,130,190,640,560,'Resolução','nº 109','Maio de 2025','Avaliação de desempenho',150);
   H(sc,`<div class="abs ef" style="left:900px;top:300px;width:880px">
     <div class="t" style="font-size:70px">para a <em>progressão</em></div><div class="t" style="font-size:70px;margin-top:10px">dos servidores efetivos</div>
@@ -72,7 +65,7 @@ vinheta('Episódio 3 · 2025');
     dg.forEach((e,i)=>{const p=spr(lt-(qf(f,'servidores')-.3+i*.15),11,.55);T(e,`scaleY(${Math.max(0,p)})`)})};})();
 
 // 08 · II Mutirão da Inclusão
-(()=>{const f='08_mutirao',sc=S[f];
+(()=>{const f='13_mutirao',sc=S[f];
   selo(sc,-320,-200,900,.24);H(sc,`<div class="abs fq" style="left:110px;top:250px;width:720px;height:480px;border-radius:16px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);transform-origin:50% 100%"><div class="foto" style="left:0;top:0;width:720px;height:480px;background-image:url(fotos/mutirao_2025_atende.jpg);background-position:50% 45%"></div></div>`);const fq=$(sc,'.fq'),fqi=$(fq,'.foto');
   const tit=titulo(sc,900,140,920,'28 e 29 de junho · Inclusão',['2º Mutirão','da <em>Inclusão</em>'],92,
    `<div class="v1" style="margin-top:40px;display:flex;align-items:baseline;gap:22px"><span class="num n1" style="font-size:170px;line-height:1;color:var(--ouro)">0</span><span class="d">atendimentos<br>em dois dias</span></div>
@@ -83,7 +76,7 @@ vinheta('Episódio 3 · 2025');
     sobe(v2,lt,qf(f,'quatrocentas')-.3)};})();
 
 // 09 · total das duas edições
-(()=>{const f='09_mutirao_total',sc=S[f],K=.62;
+(()=>{const f='13b_mutirao_total',sc=S[f],K=.62;
   H(sc,`<div class="abs fp" style="left:1060px;top:190px;width:760px;height:507px;border-radius:16px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);transform-origin:50% 100%"><div class="foto" style="left:0;top:0;width:760px;height:507px;background-image:url(fotos/mutirao_parceiro.jpg);background-position:50% 50%"></div></div>`);const fp=$(sc,'.fp'),fpi=$(fp,'.foto');
   const tit=titulo(sc,130,150,860,'Mutirão da Inclusão',['Duas <em>edições</em>'],88);
   H(sc,`${[['2024 · 1ª edição',250],['2025 · 2ª edição',847]].map(([n,v],i)=>`<div class="abs ed${i}" style="left:130px;top:${430+i*140}px;width:860px">
@@ -97,7 +90,7 @@ vinheta('Episódio 3 · 2025');
     sobe(tot,lt,qf(f,'mil')-.3)};})();
 
 // 10 · Liberdade Conectada 2025
-(()=>{const f='10_liberdade',sc=S[f],K=0.27;
+(()=>{const f='21_liberdade',sc=S[f],K=0.27;
   selo(sc,1100,-150,1050,.3);
   H(sc,`<div class="abs" style="left:130px;top:150px"><div class="k">${mk('Liberdade Conectada · 2025')}</div></div>
   <div class="abs num big" style="left:110px;top:220px;font-size:280px;line-height:1;letter-spacing:-.03em;color:var(--ouro)">0</div>
@@ -117,17 +110,17 @@ vinheta('Episódio 3 · 2025');
     O(cap,E.o3(P(lt,qf(f,'ano'),.6)))};})();
 
 // 11 · II Prêmio de Jornalismo
-(()=>{const f='11_premio',sc=S[f];const sl=selo(sc,1000,-60,1150,.34);
-  H(sc,`<div class="abs num g25" style="left:1060px;top:180px;font-size:520px;line-height:1;color:var(--ouro);letter-spacing:-.04em">25</div>
-   <div class="abs t jp" style="left:1090px;top:700px;font-size:58px">Jubileu de <em>Prata</em></div>`);
+(()=>{const f='25_premio',sc=S[f];const sl=selo(sc,1000,-60,1150,.34);
+  H(sc,`<div class="abs num g25" style="left:1060px;top:180px;font-size:520px;line-height:1;color:var(--ouro);letter-spacing:-.04em"></div>
+   <div class="abs t jp" style="left:1090px;top:330px;font-size:120px;line-height:1.08">Jubileu<br>de <em>Prata</em></div>`);
   const tit=titulo(sc,130,170,900,'19 de dezembro · Comunicação',['2º Prêmio','de <em>Jornalismo</em>'],96,
-    `<div class="d dd" style="margin-top:30px;width:760px">Tema: os 25 anos da Defensoria</div><div class="pill gp" style="margin-top:40px;font-size:32px">Novo: Grande Prêmio Defensorial</div>`);
+    `<div class="d dd" style="margin-top:30px;width:760px">Tema: Jubileu de Prata da Defensoria</div><div class="pill gp" style="margin-top:40px;font-size:32px">Novo: Grande Prêmio Defensorial</div>`);
   const g=$(sc,'.g25'),jp=$(sc,'.jp'),dd=$(sc,'.dd'),gp=$(sc,'.gp');
   F[f]=lt=>{entrada(sc,lt,'marca');titUpd(tit,lt);T(sl,`rotate(${lt*3}deg)`);
-    const t0=qf(f,'jubileu')-.3;pop(g,lt,t0);sobe(jp,lt,qf(f,'prata')-.3);O(dd,E.o3(P(lt,qf(f,'vinte')-.2,.5)));pop(gp,lt,qf(f,'grande')-.2)};})();
+    const t0=qf(f,'jubileu')-.3;pop(g,lt,t0);sobe(jp,lt,qf(f,'prata')-.3);O(dd,E.o3(P(lt,qf(f,'defensoria')-.2,.5)));pop(gp,lt,qf(f,'grande')-.2)};})();
 
 // 12 · Caminho da Escola, 3ª edição
-(()=>{const f='12_escola',sc=S[f];selo(sc,-250,380,900,.26);
+(()=>{const f='26_escola',sc=S[f];selo(sc,-250,380,900,.26);
   const st='fill="none" stroke="#F2EFE6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"';
   const tit=titulo(sc,130,260,900,'Projetos sociais',['DPE a Caminho','<em>da Escola</em>'],100,`<div class="pill ed" style="margin-top:44px;font-size:34px">3ª edição</div><div class="kt" style="margin-top:34px;display:flex;align-items:baseline;gap:20px"><span class="num" style="font-size:150px;line-height:1;color:var(--ouro)">300</span><span class="d" style="font-size:40px">kits escolares</span></div>`);
   H(sc,`<svg class="abs mochila" viewBox="0 0 300 340" style="left:1180px;top:250px;width:460px"><path ${st} d="M60 110 Q60 60 150 60 Q240 60 240 110 V300 Q240 320 220 320 H80 Q60 320 60 300 Z"/><path ${st} d="M110 60 V40 Q110 20 150 20 Q190 20 190 40 V60"/><path ${st} d="M90 190 H210 V260 H90 Z"/><path ${st} d="M90 220 H210"/></svg>
@@ -137,22 +130,52 @@ vinheta('Episódio 3 · 2025');
     const p=spr(lt-.2,9,.6);T(mo,`translateY(${(1-p)*300}px) rotate(${Math.sin(lt*1.6)*2}deg)`);sobe(edc,lt,qf(f,'chegou')-.2);sobe($(sc,'.kt'),lt,qf(f,'trezentos')-.25)};})();
 
 // 13 · placar
-(()=>{const f='13_placar',sc=S[f];selo(sc,1050,-180,1150,.32);
-  const TL=[['1','novo prédio','predio'],['4,83%','revisão anual','revisao'],['847','atendimentos no Mutirão da Inclusão','oitocentos']];
-  H(sc,`<div class="abs" style="left:112px;top:150px"><div class="k">${mk('Em resumo')}</div>
-    <div class="t" style="font-size:120px;margin-top:10px">${mk('2025')}</div></div>
-  ${TL.map(([n,l],i)=>`<div class="abs tile tile${i}" style="left:${112+i*574}px;top:470px;width:548px;height:360px">
-     <div class="num" style="font-size:${n.length>4?86:104}px;line-height:1.1;color:var(--ouro);height:126px;display:flex;align-items:flex-end">${n}</div>
-     <div style="height:3px;width:56px;background:var(--acento);margin-top:22px"></div>
-     <div style="font-size:31px;line-height:1.3;margin-top:18px">${l}</div></div>`).join('')}`);
-  const kk=$(sc,'.k .mk'),tt=$(sc,'.t .mk'),ts=TL.map((_,i)=>$(sc,'.tile'+i));
-  F[f]=lt=>{entrada(sc,lt,'cima');rev(kk,P(lt,-.45,.6),130);rev(tt,P(lt,qf(f,'dois')-.1,.7),130);
-    TL.forEach(([, , w],i)=>{const t0=qf(f,w)-.25,p=spr(lt-t0,11,.55);V(ts[i],lt>=t0);T(ts[i],`translateY(${(1-p)*260}px) scale(${L(.9,1,C(p))})`)})};})();
+// (29_placar: cena do v4 refeita no v5)
 
-const regua=montarRegua({ano:'2025',prox:['2026'],fim:['13_placar','inclusao',99],
+
+// ======================= v5: cenas novas =======================
+v5ano('01_ano','2025',['dois','mil','vinte','cinco'],'O ano do <em>Jubileu de Prata</em>','da Defensoria','jubileu','defensoria');
+v5cena('03_adm_superior',{selo:[1150,-160,1050,.28],k:'2 de janeiro de 2025',t:['Nova Administração','<em>Superior</em>'],fs:110,tw:['nova','superior'],w:1500,pill:['Biênio 2025–2027','bienio']});
+v5cena('04_posse',{fotos:[['posse_2025','50% 35%']],k:'Fevereiro de 2025',t:['Três novos','<em>defensores</em>'],fs:100,tw:['tres','defensores'],d:'para chefiar as Defensorias de',dw:'chefiar',
+  chips:[['São Luiz do Anauá','sao'],['Pacaraima','pacaraima'],['Rorainópolis','rorainopolis']]});
+v5cena('05_carreta_ano',{lay:'full',fotos:[['carreta','50% 50%']],k:'2025 · Carreta dos Direitos',t:['Nove semanas','<em>de ação</em>'],fs:100,tw:['nove','acao'],w:900,
+  chips:[['Nova Cidade','nova'],['Pedra Pintada','pedra'],['Cruviana','cruviana'],['Pintolândia','pintolandia']],num:{v:1200,pre:'≈ ',l:'atendimentos',w0:'mil',w1:'duzentos',fs:120}});
+v5existir('07_existir');
+v5existirServ('08_existir_servicos');
+v5cena('09_mutirao_indigena',{fotos:[['liberdade_atendimento','50% 40%']],k:'28 e 29 de abril de 2025',t:['Mutirão para','<em>presos indígenas</em>'],fs:92,tw:['mutirao','indigenas'],
+  d:'1º Mutirão Interinstitucional · pessoas de diferentes etnias · Penitenciária Agrícola de Monte Cristo',dw:'diferentes'});
+v5cena('12_solidaria',{lay:'cards',fotos:[['solidaria_2025','50% 40%'],['solidaria_2025_b','50% 45%','centro']],k:'31 de maio · fecha o Maio Verde',t:['Defensoria','<em>Solidária</em>'],tw:['defensoria','solidaria'],w:820,
+  num:{v:3290,pre:'≈ ',l:'atendimentos em um só dia',w0:'tres',w1:'noventa',fs:130},d:'Centro Universitário Estácio da Amazônia',dw:'centro'});
+v5cena('14_condege_sede',{k:'Junho de 2025 · Brasília',t:['Sede','<em>definitiva</em>'],fs:120,tw:['sede','definitiva'],w:700,d:'do Condege, o conselho nacional das Defensorias',dw:'condege',
+  clip:['c_predio',74,'condege',.75],cx:760,cy:300,cwid:1060,chei:456});
+v5oleno('14b_oleno_sede',{clip:['c_sede',335],k:'Doutor Oleno · Condege',fs:40,dur:11,lt:[0,1.98,2.96,4.76,7.0,8.7,10.3],
+  frase:['“E agora, um marco','muito esperado:','a entrega da sede própria','do Condege em Brasília,','símbolo da força institucional','da Defensoria Pública','nacional.”']});
+v5cena('15_cem_milhoes',{k:'2025 · Defensoria em Todos os Cantos',t:['Mais de','<em>R$ 100 milhões</em>'],fs:96,tw:['mais','milhoes'],w:700,d:'para ampliar o acesso à justiça',dw:'ampliar',
+  clip:['c_cem',135,'defensoria',1],cx:860,cy:330,cwid:960,chei:421});
+v5cena('16_carreira_risco',{k:'Conquista nacional · 2025',t:['Lei 15.134','<em>carreira de risco</em>'],fs:90,tw:['lei','risco'],w:700,d:'Defensoras e defensores públicos passam a ser carreira de risco',dw:'defensoras',
+  clip:['c_risco',53,'conquista',.45],cx:860,cy:330,cwid:960,chei:421});
+v5prev('17_previdenciario');
+v5prevServ('17b_prev_servicos');
+v5cena('18_meu_pai',{fotos:[['meu_pai_2025','50% 40%']],k:'16 de agosto de 2025',t:['Meu Pai','<em>Tem Nome</em>'],fs:104,tw:['meu','nome'],
+  num:{v:237,l:'acordos de paternidade e maternidade',w0:'duzentos',w1:'sete',fs:140},chips:[['≈ 960 pessoas beneficiadas','novecentas']]});
+v5cena('19_doblo',{fotos:[['doblo','50% 50%']],k:'Setembro de 2025 · Receita Cidadã',t:['Doblô','para o <em>COEDE</em>'],fs:110,tw:['doblo','coede'],
+  d:'Conselho Estadual dos Direitos da Pessoa com Deficiência · Termo de Doação nº 02/2025',dw:'coede'});
+v5cena('20_existir_rorainopolis',{lay:'full',fotos:[['existir_dentro','50% 40%']],k:'Outubro de 2025',t:['Direito de Existir','em <em>Rorainópolis</em>'],fs:100,tw:['direito','rorainopolis'],w:1000,pill:['2ª edição','rorainopolis']});
+v5anoCasados('22_casados_ano',2,{w0:'quinhentos',w1:'quarenta',cascata:'sete',fotos:[['casados_noivos','42% 40%'],['fronteiras_2025','50% 40%','boa']],
+  rows:[['Boa Vista','3ª edição',267,0],['Sem Fronteiras','2ª edição',123,1],['Rorainópolis','2ª edição',50,2],['Igreja Lagoinha','edição especial',41,3],['Direito de Amar','PAMC',36,4],['Direito de Amar','Cadeia Pública',20,5],['Toda Forma de Amar','2ª edição',2,6]]});
+v5cena('23_corrida',{lay:'full',fotos:[['corrida','50% 40%']],k:'9 de novembro de 2025 · Canarinho',t:['6ª Corrida','da <em>Defensoria</em>'],fs:100,tw:['sexta','defensoria'],w:900,
+  num:{v:700,l:'corredores',w0:'setecentos',w1:'corredores',fs:140},chips:[['Corrida Kids · 200 crianças','kids']]});
+v5cena('24_selo',{lay:'cards',fotos:[['selo_2025','50% 40%']],k:'Transparência · 2025',t:['Selo Diamante','<em>pelo 2º ano</em>'],fs:100,tw:['selo','segundo'],w:820,
+  d:'O nível mais alto do Programa Nacional de Transparência Pública',dw:'nivel'});
+v5cena('27_papai_noel',{fotos:[['papai_noel','50% 40%']],k:'Natal de 2025',t:['Papai Noel','<em>dos Correios</em>'],fs:104,tw:['papai','correios'],pill:['3º ano','terceiro']});
+v5cena('28_condege_fim',{lay:'cards',fotos:[['condege_fim','50% 40%']],k:'Fim de 2025 · atuação nacional',t:['Dois mandatos','à frente do <em>Condege</em>'],fs:90,tw:['dois','condege'],w:820,
+  d:'2023 a 2025 na presidência do Conselho Nacional das Defensoras e Defensores Públicos-Gerais',dw:'mandatos'});
+v5placar('29_placar','2025',[['3','novos defensores','novos'],['1','novo prédio','predio'],['1ª','edição do Direito de Existir','direito'],['1º','Mutirão Previdenciário','previdenciario'],['+3 mil','atendimentos na Defensoria Solidária',['tres',1]],['4,83%','revisão anual','quatro']]);
+v5atend('30_atendimentos',2025,{v:231749,w0:'duzentos',w1:'nove',sub:'o maior volume da série',wsub:'maior'});
+const regua=montarRegua({ano:'2025',prox:['2026'],fim:['29_placar','resumo',99],
   KR:[[qq('01_ano','defensoria'),mx(0),'JAN'],[qq('02_orcamento','comecou'),mx(0),'JAN'],[qq('02_orcamento','fechou'),mx(11),'DEZ'],
-   [B['03_canta']-AN,mx(3),'ABR'],[B['04_revisao']-AN,mx(4),'MAI'],
-   [B['08_mutirao']-AN,mx(5),'JUN'],[B['10_liberdade'],null,''],[B['11_premio']-AN,mx(11),'DEZ'],[B['12_escola'],null,''],
-   [qq('13_placar','resumo'),mx(11),'DEZ']]});
+   [B['03_adm_superior']-AN,mx(0),'JAN'],[B['04_posse']-AN,mx(1),'FEV'],[B['05_carreta_ano'],null,''],[B['06_canta']-AN,mx(3),'ABR'],[B['10_revisao']-AN,mx(4),'MAI'],
+   [B['13_mutirao']-AN,mx(5),'JUN'],[B['15_cem_milhoes'],null,''],[B['17_previdenciario']-AN,mx(7),'AGO'],[B['19_doblo']-AN,mx(8),'SET'],[B['20_existir_rorainopolis']-AN,mx(9),'OUT'],
+   [B['21_liberdade'],null,''],[B['23_corrida']-AN,mx(10),'NOV'],[B['25_premio']-AN,mx(11),'DEZ'],[qq('29_placar','resumo'),mx(11),'DEZ']]});
 iniciar(regua);
 </script></body></html>

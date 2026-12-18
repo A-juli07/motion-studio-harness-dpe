@@ -23,12 +23,15 @@ body{font-family:var(--ui);color:var(--papel);-webkit-font-smoothing:antialiased
 .cap{font-size:26px;color:rgba(242,239,230,.8);letter-spacing:.01em}
 .num{font-family:var(--disp);font-variant-numeric:lining-nums tabular-nums}
 #regua{position:absolute;left:0;top:0;width:1920px;height:1080px;z-index:50;pointer-events:none}
-</style></head>
+</style><link rel="stylesheet" href="../oleno5-serie/v5.css">
+</head>
 <body><div id="stage"></div>
+<div style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0"><img src="fotos/ale_homenagem.jpg"><img src="fotos/amar_casal.jpg"><img src="fotos/camara_fachada.jpg"><img src="fotos/camara_inauguracao.jpg"><img src="fotos/carreta.jpg"><img src="fotos/casados_publico.jpg"><img src="fotos/condege_conv.jpg"><img src="fotos/condege_entrevista.jpg"><img src="fotos/condege_rr_a.jpg"><img src="fotos/condege_rr_b.jpg"><img src="fotos/escola_entrega.jpg"><img src="fotos/liberdade_equipe.jpg"><img src="fotos/liberdade_reuniao.jpg"><img src="fotos/meu_pai_2024.jpg"><img src="fotos/mutirao_atendimento.jpg"><img src="fotos/mutirao_equipe.jpg"><img src="fotos/mutirao_mascote.jpg"><img src="fotos/mutirao_v5.jpg"><img src="fotos/papai_noel.jpg"><img src="fotos/prisional_mesa.jpg"><img src="fotos/receita_caixas.jpg"><img src="fotos/receita_calcados.jpg"><img src="fotos/receita_caminhonete.jpg"><img src="fotos/receita_entrega.jpg"><img src="fotos/receita_reuniao.jpg"><img src="fotos/receita_rf.jpg"><img src="fotos/rumo_grupo.jpg"><img src="fotos/rumo_jovens.jpg"><img src="fotos/rumo_roda.jpg"><img src="fotos/sede_projeto.jpg"><img src="fotos/selo_2024_cert.jpg"><img src="fotos/selo_2024_equipe.jpg"><img src="fotos/site_apresentacao.jpg"><img src="fotos/site_notebook.jpg"><img src="fotos/site_novo.jpg"><img src="fotos/solidaria_2024.jpg"><img src="fotos/solidaria_2024_b.jpg"></div>
 <div style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0"><img src="fotos/ale_homenagem.jpg"><img src="fotos/receita_reuniao.jpg"><img src="fotos/mutirao_atendimento.jpg"><img src="fotos/camara_inauguracao.jpg"><img src="fotos/liberdade_equipe.jpg"><img src="fotos/sede_projeto.jpg"><img src="fotos/escola_entrega.jpg"><img src="fotos/mutirao_mascote.jpg"><img src="fotos/camara_fachada.jpg"><img src="fotos/receita_entrega.jpg"><img src="fotos/receita_calcados.jpg"><img src="fotos/mutirao_equipe.jpg"><img src="fotos/rumo_grupo.jpg"><img src="fotos/rumo_jovens.jpg"><img src="fotos/rumo_roda.jpg"></div>
 <svg id="regua" viewBox="0 0 1920 1080"></svg>
 <script src="dados.js"></script>
 <script src="../../motor/seek.js"></script>
+<script src="../oleno5-serie/v5.js"></script>
 <script>
 const ST=document.getElementById('stage');
 const ORD=Object.keys(TEMPO.cenas);
@@ -155,7 +158,7 @@ const MODO_FILME=window.MODO_FILME||{};
     sobe(rc,lt,qf(f,'roupas')-.3);O(vul,E.o3(P(lt,qf(f,'quem')-.2,.5)))};})();
 
 // ======================= 06 · revisão =======================
-(()=>{const f='06_revisao',sc=S[f];selo(sc,1100,-120,1050,.3);
+(()=>{const f='07_revisao',sc=S[f];selo(sc,1100,-120,1050,.3);
   H(sc,`<div class="abs" style="left:140px;top:150px"><div class="k">${mk('Revisão geral anual')}</div></div>
   <div class="abs num big" style="left:120px;top:250px;font-size:300px;line-height:1;letter-spacing:-.03em;color:var(--ouro)">0,00%</div>
   <div class="abs lei" style="left:140px;top:610px"><div class="t" style="font-size:52px">Lei nº 1.979</div><div class="d" style="margin-top:6px">25 de abril de 2024</div></div>
@@ -166,21 +169,10 @@ const MODO_FILME=window.MODO_FILME||{};
     sobe(lei,lt,qf(f,'lei')-.3);sobe(hist,lt,qf(f,'cento')+.2)};})();
 
 // ======================= 07 · Mutirão da Inclusão =======================
-(()=>{const f='07_mutirao',sc=S[f];
-  H(sc,`<div class="foto fp" style="left:980px;top:0;width:940px;height:1080px;background-image:url(fotos/mutirao_atendimento.jpg);background-position:40% 50%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)"></div>
-  <div class="abs" style="left:130px;top:130px;width:900px">
-    <div class="k">${mk('Maio · Inclusão')}</div>
-    <div class="t" style="font-size:92px;margin-top:16px">${mk('1º Mutirão')}<br>${mk('da <em>Inclusão</em>')}</div>
-    <div class="parc" style="margin-top:34px">${['Prefeitura','DPU','INSS','e outros parceiros'].map(c=>`<span class="chip">${c}</span>`).join('')}</div>
-    <div class="d pub" style="margin-top:10px;width:820px">Famílias de pessoas com autismo e com deficiência</div>
-    <div class="tot" style="margin-top:34px;display:flex;align-items:baseline;gap:20px"><span class="num" style="font-size:140px;color:var(--ouro)">≈ 250</span><span class="d">atendimentos em um só dia<br><span style="font-size:26px;opacity:.85">04/05/2024</span></span></div></div>`);
-  const fp=$(sc,'.fp'),kk=$(sc,'.k .mk'),tt=$$(sc,'.t .mk'),ch=$$(sc,'.parc .chip'),pub=$(sc,'.pub'),tot=$(sc,'.tot');
-  F[f]=lt=>{entrada(sc,lt,'marca');T(fp,`scale(${L(1.1,1,E.o3(C(lt/12)))})`);rev(kk,P(lt,-.45,.6),130);tt.forEach((e,i)=>rev(e,P(lt,-.3+i*.4,.7),140));
-    ['prefeitura','dpu','inss','outros'].forEach((w,i)=>pop(ch[i],lt,qf(f,w)-.15));
-    O(pub,E.o3(P(lt,qf(f,'autismo')-.4,.5)));sobe(tot,lt,qf(f,'duzentos')-.3)};})();
+// (07_mutirao: cena do v4 refeita no v5)
 
 // ======================= 07b · o que as famílias encontraram no mutirão =======================
-(()=>{const f='07b_mutirao_servicos',sc=S[f];selo(sc,-300,-220,820,.24);
+(()=>{const f='09_mutirao_servicos',sc=S[f];selo(sc,-300,-220,820,.24);
   const IT=[['Assistência jurídica','','assistencia'],['Inscrição no Cadastro Único','','inscricao'],['Orientação do INSS sobre o BPC','','orientacao'],['Carteira de identificação','da pessoa com autismo','carteira'],['Atendimento imediato da DPU','para quem teve o benefício negado','atendimento']];
   H(sc,`<div class="abs" style="left:130px;top:140px;width:700px"><div class="k">${mk('1º Mutirão da Inclusão')}</div>
     <div class="t tit" style="font-size:108px;margin-top:16px">${mk('Num só')}<br>${mk('<em>lugar</em>')}</div></div>
@@ -192,23 +184,23 @@ const MODO_FILME=window.MODO_FILME||{};
   const kk=$(sc,'.k .mk'),tt=$$(sc,'.tit .mk'),ret=$(sc,'.ret'),fm=$(sc,'.fm'),it=IT.map((_,i)=>$(sc,'.it'+i));
   F[f]=lt=>{entrada(sc,lt,'dir');rev(kk,P(lt,-.45,.6),130);tt.forEach((e,i)=>rev(e,P(lt,-.25+i*.35,.7),130));
     const pr=spr(lt-(qf(f,'familias')-.3),10,.62);V(ret,lt>=qf(f,'familias')-.3);T(ret,`translateY(${(1-pr)*300}px) rotate(${(1-C(pr))*-5-1.5}deg)`);T(fm,`scale(${L(1.14,1.02,E.o3(C(lt/14)))})`);
-    IT.forEach(([, ,w],i)=>{const t0=qf(f,w)-.3,p=spr(lt-t0,11,.6);V(it[i],lt>=t0);T(it[i],`translateX(${(1-p)*420}px)`)})};})();
+    IT.forEach(([, ,w],i)=>{const t0=v5t(f,w==='inscricao'?'cadastro':w,1)-.3,p=spr(lt-t0,11,.6);V(it[i],lt>=t0);T(it[i],`translateX(${(1-p)*420}px)`)})};})();
 
 // ======================= 10 · Lei 2.008 =======================
-(()=>{const f='10_lei2008',sc=S[f];selo(sc,1150,-160,1050,.3);
+(()=>{const f='14_lei2008',sc=S[f];selo(sc,1150,-160,1050,.3);
   H(sc,`<div class="abs" style="left:140px;top:150px"><div class="k">${mk('Julho · Estrutura')}</div></div>
   <div class="abs num big" style="left:120px;top:240px;font-size:330px;line-height:1;color:var(--ouro)">+11</div>
   <div class="abs t cg" style="left:140px;top:590px;font-size:64px">${mk('cargos em comissão')}</div>
   <div class="abs papel cart" style="left:1050px;top:240px;width:680px;height:520px;padding:56px 56px">
     <div class="k" style="color:var(--acentoEsc)">Lei</div><div class="t num" style="font-size:130px;margin-top:4px;white-space:nowrap">nº 2.008</div>
     <div style="font-size:30px;margin-top:10px;color:#3c4d44">4 de julho de 2024</div>
-    <div style="height:3px;background:var(--acentoEsc);margin:28px 0 18px"></div><div class="t ro" style="font-size:38px">Reorganiza a estrutura administrativa</div></div>`);
+    <div style="height:3px;background:var(--acentoEsc);margin:28px 0 18px"></div><div class="t ro" style="font-size:38px">Cria a Diretoria de Compras e Licitações</div></div>`);
   const kk=$(sc,'.k .mk'),big=$(sc,'.big'),cg=$(sc,'.cg .mk'),cart=$(sc,'.cart'),ro=$(sc,'.ro');
   F[f]=lt=>{entrada(sc,lt,'marca');rev(kk,P(lt,-.45,.6),130);const p=spr(lt-qf(f,'lei')+.3,9,.7);T(cart,`translateY(${(1-p)*500}px) rotate(${(1-C(p))*6+1.2}deg)`);
-    O(ro,E.o3(P(lt,qf(f,'reorganizou')-.2,.5)));pop(big,lt,qf(f,'onze')-.2);rev(cg,P(lt,qf(f,'cargos')-.2,.6),130)};})();
+    O(ro,E.o3(P(lt,qf(f,'criou')-.2,.5)));pop(big,lt,qf(f,'onze')-.2);rev(cg,P(lt,qf(f,'cargos')-.2,.6),130)};})();
 
 // ======================= 11 · Liberdade Conectada (equipamentos) =======================
-(()=>{const f='11_liberdade',sc=S[f],DW=700,DS=DW/909;
+(()=>{const f='16_liberdade',sc=S[f],DW=700,DS=DW/909;
   const IT=[['1','van (Renault Master)','van',118],['15','computadores','computadores',250],['10','notebooks','notebooks',137],['10','tablets','tablets',156]];
   H(sc,`<div class="abs doc" style="left:150px;top:80px;width:${DW}px;transform-origin:50% 0">
      <img src="img/rel1252p2-2.png" style="position:absolute;left:0;top:0;width:${DW}px;border-radius:4px;box-shadow:0 30px 90px rgba(0,0,0,.5)">
@@ -224,7 +216,7 @@ const MODO_FILME=window.MODO_FILME||{};
     IT.forEach(([, ,w],i)=>{const t0=qf(f,w)-.2;sobe(lis[i],lt,t0);markUpd(mks[i],lt,t0+.1)});pop(tot,lt,qf(f,'quinhentos')-.2)};})();
 
 // ======================= 12 · números do Liberdade =======================
-(()=>{const f='12_liberdade_numeros',sc=S[f],K=0.34;
+(()=>{const f='16b_liberdade_numeros',sc=S[f],K=0.34;
   H(sc,`<div class="foto fp" style="left:1080px;top:0;width:840px;height:1080px;background-image:url(fotos/liberdade_equipe.jpg);background-position:62% 45%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%);mask-image:linear-gradient(90deg,transparent 0,#000 30%)"></div>
   <div class="abs" style="left:130px;top:150px"><div class="k">${mk('Liberdade Conectada · 2024')}</div></div>
   <div class="abs num big" style="left:110px;top:220px;font-size:280px;line-height:1;letter-spacing:-.03em;color:var(--ouro)">0</div>
@@ -243,7 +235,7 @@ const MODO_FILME=window.MODO_FILME||{};
     O(cap,E.o3(P(lt,qf(f,'ano'),.6)))};})();
 
 // ======================= 13 · novos prédios =======================
-(()=>{const f='13_predios',sc=S[f];
+(()=>{const f='19_predios',sc=S[f];
   const PR=[['sede_projeto','Sede Administrativa','Setembro de 2024','sede','42% 40%'],['camara_fachada','Câmara de Conciliação','Outubro de 2024','camara','50% 55%']];
   H(sc,`<div class="abs" style="left:130px;top:110px"><div class="k">${mk('Segundo semestre')}</div>
     <div class="t" style="font-size:84px;margin-top:12px">${mk('Novos <em>prédios</em>')}</div></div>
@@ -256,7 +248,7 @@ const MODO_FILME=window.MODO_FILME||{};
     PR.forEach(([, , , w],i)=>{const t0=qf(f,w)-.45,p=spr(lt-t0,10,.62);V(cs[i],lt>=t0);T(cs[i],`translateY(${(1-p)*420}px) rotate(${(1-C(p))*(i?4:-4)}deg)`)})};})();
 
 // ======================= 14 · Rumo Certo =======================
-(()=>{const f='14_rumo_certo',sc=S[f],DW=640,DS=DW/909;
+(()=>{const f='20_rumo_certo',sc=S[f],DW=640,DS=DW/909;
   H(sc,`<div class="abs doc" style="left:150px;top:80px;width:${DW}px;transform-origin:50% 0">
      <img src="img/rumo-1.png" style="position:absolute;left:0;top:0;width:${DW}px;border-radius:4px;box-shadow:0 30px 90px rgba(0,0,0,.5)">
      <div class="mark" style="left:${300*DS}px;top:${376*DS}px;width:${300*DS}px;height:${22*DS}px"></div>
@@ -276,7 +268,7 @@ const MODO_FILME=window.MODO_FILME||{};
     rmf.forEach((e,i)=>{const p=spr(lt-tf[i],10,.62),sai=i<2?E.io3(P(lt,tf[i+1]+.35,.45)):0;V(e,lt>=tf[i]&&sai<1);T(e,`translateY(${(1-p)*520}px) translateX(${-sai*900}px) rotate(${(1-C(p))*-6+(+e.dataset.r)}deg)`)});sobe(vag,lt,qf(f,'trinta')-.3);pop(bol,lt,qf(f,'bolsa')-.1);sobe($(sc,'.inv'),lt,qf(f,'investimento')-.3)};})();
 
 // ======================= 15 · Resolução 102 =======================
-(()=>{const f='15_res102',sc=S[f];selo(sc,-300,-200,820,.28);
+(()=>{const f='22_res102',sc=S[f];selo(sc,-300,-200,820,.28);
   H(sc,`<div class="abs papel cart" style="left:130px;top:170px;width:640px;height:640px">
     <img class="abs" src="../../marca/dpe-rr/brasao-rr.png" style="left:60px;top:56px;width:72px;height:72px">
     <div class="abs k" style="left:60px;top:166px;color:var(--acentoEsc)">Resolução</div>
@@ -293,7 +285,7 @@ const MODO_FILME=window.MODO_FILME||{};
     ['deficiencia','doenca','dependente'].forEach((w,i)=>sobe(it[i],lt,qf(f,w)-.35))};})();
 
 // ======================= 16 · Caminho da Escola =======================
-(()=>{const f='16_escola',sc=S[f];
+(()=>{const f='24_escola',sc=S[f];
   H(sc,`<div class="foto fp" style="left:960px;top:0;width:960px;height:1080px;background-image:url(fotos/escola_entrega.jpg);background-position:42% 40%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)"></div>
   <div class="abs" style="left:130px;top:260px;width:900px">
     <div class="k">${mk('Projetos sociais')}</div>
@@ -304,18 +296,40 @@ const MODO_FILME=window.MODO_FILME||{};
   F[f]=lt=>{entrada(sc,lt,'circ');T(fp,`scale(${L(1.1,1,E.o3(C(lt/6)))})`);rev(kk,P(lt,-.45,.6),130);tt.forEach((e,i)=>rev(e,P(lt,-.3+i*.4,.7),140));pop(ed,lt,qf(f,'segunda')-.1);sobe($(sc,'.kt'),lt,qf(f,'duzentos')-.25)};})();
 
 // ======================= 17 · placar =======================
-(()=>{const f='17_placar',sc=S[f];selo(sc,1050,-180,1150,.32);
-  const TL=[['2','leis','leis'],['2','prédios inaugurados','predios'],['2','novas parcerias','parcerias'],['1º','Mutirão da Inclusão','mutirao'],['4.736','atendimentos no sistema prisional','mil',1]];
-  H(sc,`<div class="abs" style="left:112px;top:150px"><div class="k">${mk('Em resumo')}</div>
-    <div class="t" style="font-size:120px;margin-top:10px">${mk('2024')}</div></div>
-  ${TL.map(([n,l],i)=>`<div class="abs tile${i}" style="left:${112+i*344}px;top:470px;width:320px;height:360px;border-radius:14px;background:rgba(6,40,28,.42);border:2px solid rgba(246,196,69,.55);color:var(--papel);padding:36px 30px;transform-origin:50% 100%">
-     <div class="num" style="font-size:${n.length>5?60:n.length>3?80:104}px;line-height:1.1;color:var(--ouro);height:126px;display:flex;align-items:flex-end">${n}</div>
-     <div style="height:3px;width:56px;background:var(--acento);margin-top:22px"></div>
-     <div style="font-size:30px;line-height:1.3;margin-top:18px">${l}</div></div>`).join('')}`);
-  const kk=$(sc,'.k .mk'),tt=$(sc,'.t .mk'),ts=TL.map((_,i)=>$(sc,'.tile'+i));
-  F[f]=lt=>{entrada(sc,lt,'cima');rev(kk,P(lt,-.45,.6),130);rev(tt,P(lt,qf(f,'dois')-.1,.7),130);
-    TL.forEach(([, , w,n],i)=>{const t0=qf(f,w,n||0)-.25,p=spr(lt-t0,11,.55);V(ts[i],lt>=t0);T(ts[i],`translateY(${(1-p)*260}px) scale(${L(.9,1,C(p))})`)})};})();
+// (26_placar: cena do v4 refeita no v5)
 
+
+// ======================= v5: cenas novas =======================
+v5lista('05_caminhao',{foto:['receita_rf','50% 40%'],k:'Receita Cidadã · o caminhão-baú',t:['Receita','<em>por Elas</em>'],fs:96,
+  itens:[['Ação nacional da Receita Federal','','acao'],['Defensoria Especializada da Mulher','','mulher'],['Pertences de quem sai de casa','por causa da violência','pertences'],['Doações para os abrigos','','abrigos']]});
+v5cena('06_condege_convenio',{lay:'cards',fotos:[['condege_conv','50% 0%']],cw:560,chh:760,k:'Abril de 2024 · Condege',t:['Convênio com','o <em>Condege</em>'],tw:['convenio','condege'],w:820,
+  num:{v:50,pre:'R$ ',suf:' mil',l:'por ano para manter o conselho',w0:'cinquenta',w1:'ano',fs:130}});
+v5cena('08_mutirao',{fotos:[['mutirao_v5','45% 40%']],k:'Maio Verde · Inclusão',t:['1º Mutirão','da <em>Inclusão</em>'],tw:['mutirao','inclusao'],
+  num:{v:250,pre:'≈ ',l:'atendimentos em um só dia',w0:'duzentos',w1:'cinquenta',fs:140}});
+v5cena('10_condege_reuniao',{lay:'cards',fotos:[['condege_rr_a','50% 40%'],['condege_rr_b','50% 45%','defensores']],k:'Maio de 2024 · Boa Vista',t:['O Condege','em <em>Roraima</em>'],tw:['condege','roraima'],w:820,
+  d:'Defensoras e defensores públicos-gerais de todo o país',dw:'defensores'});
+v5cena('11_plano_nacional',{k:'Com o Ministério da Justiça',t:['Defensoria em','<em>Todos os Cantos</em>'],fs:84,tw:['defensoria','cantos'],w:700,
+  d:'Plano Nacional para levar a Defensoria a lugares sem atendimento',dw:'levar',clip:['c_plano',180,'plano',1],cx:860,cy:330,cwid:960,chei:421});
+v5cena('11b_rio_grande',{k:'2024 · enchentes',t:['Rio Grande','<em>do Sul</em>'],fs:96,tw:['rio','sul'],w:700,
+  d:'O Condege une as Defensorias do país numa ação nacional de apoio',dw:'uniu',clip:['c_rs',90,'enchentes',.8],cx:860,cy:330,cwid:960,chei:404});
+v5cena('12_solidaria',{lay:'cards',fotos:[['solidaria_2024','50% 30%'],['solidaria_2024_b','50% 50%','atendimentos']],cw:600,chh:600,k:'Maio Verde · Boa Vista',t:['Defensoria','<em>Solidária</em>'],tw:['defensoria','solidaria'],w:820,
+  d:'A ação que fecha o mês da Defensoria: a equipe inteira, com a Associação dos Defensores, num dia de atendimentos',dw:'equipe'});
+v5cena('13_site',{lay:'cards',fotos:[['site_novo','50% 0%'],['site_notebook','50% 50%','moderno'],['site_apresentacao','50% 40%','libras']],k:'3 de julho de 2024',t:['Site','<em>novo</em>'],fs:120,tw:['site','novo'],w:800,
+  chips:[['Moderno','moderno'],['Fácil de usar','facil'],['Acessibilidade em Libras','libras'],['Novos recursos','recursos'],['Programa Nacional de Transparência Pública','transparencia']]});
+v5dcl('14b_dcl');
+v5carreta('15_carreta');
+v5cena('17_meu_pai',{fotos:[['meu_pai_2024','50% 30%']],k:'Agosto de 2024',t:['Meu Pai','<em>Tem Nome</em>'],fs:110,tw:['meu','nome'],
+  d:'Reconhecimento de paternidade para quem nunca teve o nome do pai no registro',dw:'reconhecimento'});
+v5cena('18_reeleicao',{selo:[1150,-160,1050,.28],k:'Atuação nacional',t:['Reeleito','para a presidência do <em>Condege</em>'],fs:90,tw:['reeleito','presidencia'],w:1500,
+  num:{v:2,suf:'º mandato',l:'2024–2025',w0:'reeleito',w1:'condege',fs:170}});
+v5anoCasados('21_casados_ano',1,{w0:'trezentos',w1:'nove',fotos:[['casados_publico','50% 50%'],['amar_casal','50% 30%','toda'],['prisional_mesa','45% 50%','direito']],
+  rows:[['Boa Vista','2ª edição',252,'boa'],['Caracaraí','',60,'caracarai'],['Toda Forma de Amar','1ª edição',3,'toda'],['Direito de Amar','Cadeia Pública 19 + PAMC 35',54,'direito']]});
+v5cena('23_selo',{lay:'cards',fotos:[['selo_2024_cert','50% 50%'],['selo_2024_equipe','50% 40%','reconhecida']],k:'Transparência · 2024',t:['Selo','<em>Diamante</em>'],fs:130,tw:['selo','diamante'],w:820,
+  d:'Programa Nacional de Transparência Pública',dw:'qualidade'});
+v5cena('25_papai_noel',{fotos:[['papai_noel','60% 40%']],k:'Natal de 2024',t:['Papai Noel','<em>dos Correios</em>'],fs:104,tw:['papai','correios'],
+  chips:[['Bicicletas','bicicletas'],['Uma beliche','beliche'],['Presentes das cartinhas','presentes']]});
+v5placar('26_placar','2024',[['2','leis','leis'],['2','prédios inaugurados','predios'],['1','Receita Cidadã','receita'],['1','site novo','site'],['1','Carreta dos Direitos','carreta'],['1º','Mutirão da Inclusão','mutirao'],['Selo','Diamante de Transparência','selo'],['4.736','atendimentos no sistema prisional',['mil',1]]]);
+v5atend('27_atendimentos',2024,{v:201,pre:'+ ',suf:' mil',w0:'duzentos',w1:'mil'});
 // ======================= régua do tempo (sobre todas as cenas) =======================
 const RG=document.getElementById('regua');
 const X0=150,X1=1390,X2=1780,Y=1006,MW=(X1-X0)/12;
@@ -334,11 +348,7 @@ RG.innerHTML=`<g class="rg">
 const rg=RG.querySelector('.rg'),prog=RG.querySelector('.prog'),mkr=RG.querySelector('.mk2'),mt=RG.querySelector('.mt'),mtg=RG.querySelector('.mtg'),halo=RG.querySelector('.halo'),mls=[...RG.querySelectorAll('.ml')],yls=[...RG.querySelectorAll('.yl')];
 // chaves: [instante, x, rótulo]. Nas cenas de mês novo o marcador anda ANTES do corte e a cena nasce dele.
 const qq=(f,w,n)=>q(f,w,n||0),AN=1.0;
-const KR=[[qq('01_ano','estrutura'),mx(0),'JAN'],[qq('02_orcamento','comecou'),mx(0),'JAN'],[qq('02_orcamento','fechou'),mx(11),'DEZ'],
-  [B['03_receita']-AN,mx(0),'JAN'],[B['04_receita_doacoes'],null,''],[B['06_revisao']-AN,mx(3),'ABR'],
-  [B['07_mutirao']-AN,mx(4),'MAI'],[B['10_lei2008']-AN,mx(6),'JUL'],[B['11_liberdade'],null,''],
-  [B['13_predios']-AN,mx(8),'SET'],[qq('13_predios','outubro'),mx(9),'OUT'],[B['15_res102']-AN,mx(10),'NOV'],[B['16_escola'],null,''],
-  [qq('17_placar','resumo'),mx(11),'DEZ']];
+const KR=[[qq('01_ano','estrutura'),mx(0),'JAN'],[qq('02_orcamento','comecou'),mx(0),'JAN'],[qq('02_orcamento','fechou'),mx(11),'DEZ'],[B['03_receita']-AN,mx(0),'JAN'],[B['04_receita_doacoes'],null,''],[B['06_condege_convenio']-AN,mx(3),'ABR'],[B['08_mutirao']-AN,mx(4),'MAI'],[B['12_solidaria'],null,''],[B['13_site']-AN,mx(6),'JUL'],[B['16_liberdade'],null,''],[B['17_meu_pai']-AN,mx(7),'AGO'],[B['18_reeleicao'],null,''],[B['19_predios']-AN,mx(8),'SET'],[qq('19_predios','outubro'),mx(9),'OUT'],[B['21_casados_ano'],null,''],[B['22_res102']-AN,mx(10),'NOV'],[B['24_escola']-AN,mx(11),'DEZ'],[qq('26_placar','resumo'),mx(11),'DEZ']];
 function posAt(t){let i=-1;for(let j=0;j<KR.length;j++){if(t>=KR[j][0])i=j}
   let cx=mx(0),op=0,lab='',ta=-9;
   if(i>=0){const [tk,xk,lk]=KR[i];let px=mx(0);for(let j=i-1;j>=0;j--){if(KR[j][1]!=null){px=KR[j][1];break}}

@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Gestão Oleno · Episódio 2 · 2024</title>
+<link rel="stylesheet" href="../../motor/base.css">
+<style>
+:root{--fundo:#0b4d35;--fundo2:#0b784e;--grad:linear-gradient(135deg,#0b784e 0%,#0b4d35 100%);--papel:#F2EFE6;--tinta:#10261C;--acento:#BFF2D3;--acentoEsc:#2E7D57;--ouro:#F6C445;--sol:#BFF2D3;
+  --disp:Georgia,Gelasio,"Times New Roman",serif;--ui:"Segoe UI","Open Sans",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--fundo)}
+body{font-family:var(--ui);color:var(--papel);-webkit-font-smoothing:antialiased}
+#stage{position:absolute;inset:0;overflow:hidden}
+.scene{position:absolute;inset:0;overflow:hidden;display:none;background:var(--grad)}
+.selo{position:absolute;mix-blend-mode:soft-light;opacity:.4;pointer-events:none}
+.abs{position:absolute}
+.foto{position:absolute;background-size:cover;background-position:center;transform-origin:50% 40%}
+.k{font-family:var(--ui);font-weight:700;font-size:26px;letter-spacing:.22em;text-transform:uppercase;color:var(--acento)}
+.t{font-family:var(--disp);line-height:1.04;letter-spacing:-.015em}
+.t em{font-style:italic;color:var(--acento)}
+.d{font-size:33px;line-height:1.4;color:rgba(242,239,230,.92)}
+.papel{background:var(--papel);color:var(--tinta);border-radius:6px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.pill{display:inline-block;padding:12px 26px;border-radius:999px;background:var(--ouro);color:var(--fundo);font-weight:700;font-size:28px;letter-spacing:.02em;transform-origin:0 50%}
+.chip{display:inline-block;padding:12px 22px;border-radius:999px;border:2px solid rgba(191,242,211,.6);color:var(--papel);font-size:29px;margin:0 12px 14px 0;transform-origin:0 50%}
+.cap{font-size:26px;color:rgba(242,239,230,.8);letter-spacing:.01em}
+.num{font-family:var(--disp);font-variant-numeric:lining-nums tabular-nums}
+#regua{position:absolute;left:0;top:0;width:1920px;height:1080px;z-index:50;pointer-events:none}
+</style></head>
+<body><div id="stage"></div>
+<div style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0"><img src="fotos/ale_homenagem.jpg"><img src="fotos/receita_reuniao.jpg"><img src="fotos/mutirao_atendimento.jpg"><img src="fotos/camara_inauguracao.jpg"><img src="fotos/liberdade_equipe.jpg"><img src="fotos/sede_projeto.jpg"><img src="fotos/escola_entrega.jpg"><img src="fotos/mutirao_mascote.jpg"><img src="fotos/camara_fachada.jpg"><img src="fotos/receita_entrega.jpg"><img src="fotos/receita_calcados.jpg"><img src="fotos/mutirao_equipe.jpg"><img src="fotos/rumo_grupo.jpg"><img src="fotos/rumo_jovens.jpg"><img src="fotos/rumo_roda.jpg"></div>
+<svg id="regua" viewBox="0 0 1920 1080"></svg>
+<script src="dados.js"></script>
+<script src="../../motor/seek.js"></script>
+<script>
+const ST=document.getElementById('stage');
+const ORD=Object.keys(TEMPO.cenas);
+const S={},F={};ORD.forEach(k=>{const s=document.createElement('section');s.className='scene';s.dataset.k=k;ST.appendChild(s);S[k]=s});
+const qf=(f,w,n)=>q(f,w,n||0)-B[f];
+const fmt=(v,d=0)=>v.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
+// entra com mola e máscara de baixo para cima
+function sobe(el,lt,t0,dy=40){const p=spr(lt-t0,11,.62);V(el,lt>=t0);T(el,`translateY(${(1-p)*dy}px)`);el.style.clipPath=`inset(0 0 ${(1-E.o3(C((lt-t0)*2.4)))*100}% 0)`}
+function pop(el,lt,t0){const p=spr(lt-t0,12,.5);V(el,lt>=t0);T(el,`scale(${Math.max(0,p)})`)}
+// transição de entrada da cena: cortina lateral (dir 1 = da direita) ou círculo
+let MARCA=()=>[960,1006];
+function entrada(sc,lt,tipo='dir'){const p=E.ioe(P(lt,-.42,.5));
+  if(tipo==='marca'){const [mx0,my0]=sc._m||(sc._m=MARCA(sc));sc.style.clipPath=`circle(${E.ioe(P(lt,-.45,.75))*2300}px at ${mx0}px ${my0}px)`;return}
+  sc.style.clipPath=tipo==='circ'?`circle(${p*1250}px at 960px 540px)`:tipo==='esq'?`inset(0 ${(1-p)*100}% 0 0)`:tipo==='cima'?`inset(0 0 ${(1-p)*100}% 0)`:`inset(0 0 0 ${(1-p)*100}%)`}
+const H=(sc,html)=>{sc.insertAdjacentHTML('beforeend',html)};
+// selo da DPE como marca d'água (gira devagar, função pura do tempo)
+const selo=(sc,x,y,w,op=.4)=>{sc.insertAdjacentHTML('afterbegin',`<img class="selo" src="img/selo-dpe.png" style="left:${x}px;top:${y}px;width:${w}px;opacity:${op}">`);return sc.querySelector('.selo')};
+const PRE={};ORD.slice(1).forEach(k=>PRE[k]=.45);
+
+
+
+// ======================= 00 · vinheta da série =======================
+// modo filme (ver ../oleno5-serie/serie.js): fundo = último quadro do episódio anterior; semFecho = sem o logo no fim
+const MODO_FILME=window.MODO_FILME||{};
+(()=>{const f='00_vinheta',sc=S[f];
+  if(MODO_FILME.fundo){H(sc,`<img src="${MODO_FILME.fundo}" style="position:absolute;left:0;top:0;width:1920px;height:1080px">`);F[f]=()=>{};return}
+  const sl=selo(sc,860,-120,1320,.42);
+  H(sc,`<div class="abs" style="left:130px;top:300px;width:900px">
+    <div class="k">${mk('Prestação de contas')}</div>
+    <div class="t" style="font-size:112px;margin-top:18px">${mk('Gestão')}<br>${mk('<em>2023–2026</em>')}</div>
+    <div class="pill ep" style="margin-top:46px;font-size:32px">Episódio 2 · 2024</div></div>
+  <img class="abs logo" src="img/logo-dpe-contraste.png" style="left:130px;top:900px;width:${498*.9}px">`);
+  const kk=$(sc,'.k .mk'),tt=$$(sc,'.t .mk'),ep=$(sc,'.ep'),lg=$(sc,'.logo');
+  F[f]=lt=>{const p=E.o3(C(lt/1.6));T(sl,`scale(${L(1.25,1,p)}) rotate(${L(-12,0,p)}deg)`);sl.style.opacity=.42*E.o3(C(lt/.8));
+    rev(kk,P(lt,.15,.6),130);tt.forEach((e,i)=>rev(e,P(lt,.35+i*.3,.7),140));pop(ep,lt,1.25);
+    O(lg,E.o3(P(lt,1.6,.6)));T(lg,`translateY(${(1-E.o3(P(lt,1.6,.6)))*20}px)`)};})();
+
+// ======================= 01 · ano =======================
+(()=>{const f='01_ano',sc=S[f];
+  H(sc,`<div class="foto" style="left:420px;top:-80px;width:1920px;height:1280px;background-image:url(fotos/ale_homenagem.jpg);background-position:50% 30%"></div>
+  <div class="abs" style="inset:0;background:linear-gradient(90deg,rgba(11,77,53,1) 0%,rgba(11,77,53,.96) 24%,rgba(11,77,53,.55) 40%,rgba(11,77,53,.05) 56%)"></div>
+  <div class="abs t num ano" style="left:110px;top:150px;font-size:280px;color:var(--papel)">${['2','0','2','4'].map(mk).join('')}</div>
+  <div class="abs t sub" style="left:118px;top:470px;font-size:78px">${mk('O ano da')} <em>${mk('estrutura')}</em></div>
+  <div class="abs cap legenda" style="left:118px;top:820px;width:640px">Menção honrosa da Assembleia Legislativa à Defensoria pelos 24 anos de atuação · 23/05/2024</div>`);
+  const foto=$(sc,'.foto'),dg=$$(sc,'.ano .mk'),sub=$$(sc,'.sub .mk'),leg=$(sc,'.legenda');
+  const ws=['dois','mil','vinte','quatro'];
+  F[f]=lt=>{entrada(sc,lt,'circ');const z=L(1.04,1.12,C(lt/6));T(foto,`scale(${z}) translateX(${-lt*6}px)`);
+    dg.forEach((e,i)=>rev(e,P(lt,qf(f,ws[i])-.12,.55),120));
+    rev(sub[0],P(lt,qf(f,'ano')-.15,.6),130);rev(sub[1],P(lt,qf(f,'estrutura')-.15,.6),130);O(leg,E.o3(P(lt,qf(f,'estrutura')+.3,.6))*.95)};})();
+
+// ======================= 02 · orçamento =======================
+(()=>{const f='02_orcamento',sc=S[f],K=11.5,X0=160;selo(sc,1180,-160,1100,.32);
+  H(sc,`<div class="abs" style="left:${X0}px;top:120px"><div class="k">${mk('Orçamento da Defensoria')}</div>
+    <div class="t" style="font-size:84px;margin-top:14px">${mk('2024, do início')}<br>${mk('<em>ao fim do ano</em>')}</div></div>
+  ${[['Orçamento inicial',95.343],['Orçamento final',111.343]].map(([n,v],i)=>`
+   <div class="abs lin${i}" style="left:${X0}px;top:${500+i*190}px">
+    <div class="d" style="font-size:26px;letter-spacing:.06em;text-transform:uppercase;color:rgba(242,239,230,.75)">${n}</div>
+    <div class="abs barra" style="left:0;top:50px;height:64px;width:${v*K}px;border-radius:4px;background:${i?'var(--acento)':'rgba(242,239,230,.85)'};transform-origin:0 50%"></div>
+    <div class="abs num val" style="left:${v*K+28}px;top:46px;font-size:60px;white-space:nowrap;color:var(--ouro)">R$ 0,0 mi</div></div>`).join('')}
+  <div class="abs pill exec" style="left:${X0+111.343*K-280}px;top:390px">99,97% executado</div>
+  <div class="abs cap" style="left:${X0}px;top:900px">Fonte: execução orçamentária da DPE-RR, exercício 2024</div>`);
+  const kk=$(sc,'.k .mk'),tt=$$(sc,'.t .mk'),ls=[0,1].map(i=>({b:$(sc,`.lin${i} .barra`),v:$(sc,`.lin${i} .val`),l:$(sc,`.lin${i} .d`)})),exe=$(sc,'.exec'),cap=$(sc,'.cap');
+  const alvo=[95.343,111.343];
+  F[f]=lt=>{entrada(sc,lt,'dir');rev(kk,P(lt,-.45,.6),130);tt.forEach((e,i)=>rev(e,P(lt,-.35+i*.3,.7),130));
+    const ts=[qf(f,'noventa'),qf(f,'cento')];
+    ls.forEach((o,i)=>{const p=E.o3(P(lt,ts[i]-.3,1.6));O(o.l,E.o3(P(lt,ts[i]-.6,.4)));T(o.b,`scaleX(${p})`);O(o.v,p>0?1:0);o.v.textContent='R$ '+fmt(alvo[i]*p,1)+' mi';T(o.v,`translateX(${(p-1)*alvo[i]*K}px)`)});
+    pop(exe,lt,qf(f,'executado'));O(cap,E.o3(P(lt,ts[0],.6))*.95)};})();
+
+// ======================= 03 · Receita Cidadã =======================
+(()=>{const f='03_receita',sc=S[f];
+  H(sc,`<div class="foto fp" style="left:1000px;top:0;width:920px;height:1080px;background-image:url(fotos/receita_reuniao.jpg);background-position:30% 40%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)"></div>
+  <div class="abs" style="left:130px;top:160px;width:860px">
+    <div class="k">${mk('Janeiro · Receita Federal')}</div>
+    <div class="t" style="font-size:104px;margin-top:16px">${mk('Receita')}<br>${mk('<em>Cidadã</em>')}</div>
+    <div class="d ac" style="margin-top:26px">Acordo de Cooperação Técnica · 17/01/2024</div>
+    <div class="fluxo" style="margin-top:56px;display:flex;align-items:center;gap:22px">
+      <span class="chip c1" style="margin:0;font-size:31px">bens apreendidos</span>
+      <svg class="seta" width="90" height="30" viewBox="0 0 90 30"><path d="M2 15 H80 M66 3 L82 15 L66 27" fill="none" stroke="#F6C445" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="pill c2" style="font-size:31px">ações sociais</span></div></div>`);
+  const fp=$(sc,'.fp'),kk=$(sc,'.k .mk'),tt=$$(sc,'.t .mk'),ac=$(sc,'.ac'),c1=$(sc,'.c1'),c2=$(sc,'.c2'),seta=$(sc,'.seta');
+  F[f]=lt=>{entrada(sc,lt,'marca');T(fp,`scale(${L(1.1,1,E.o3(C(lt/9)))})`);rev(kk,P(lt,-.45,.6),130);
+    const tr=qf(f,'receita',1);tt.forEach((e,i)=>rev(e,P(lt,-.3+i*.35,.7),140));O(ac,E.o3(P(lt,qf(f,'acordo')-.2,.6)));
+    pop(c1,lt,qf(f,'bens')-.1);seta.style.clipPath=`inset(0 ${(1-E.o3(P(lt,qf(f,'destinados')-.3,.5)))*100}% 0 0)`;pop(c2,lt,qf(f,'acoes')-.1)};})();
+
+// ======================= 04 · o que a parceria trouxe =======================
+(()=>{const f='04_receita_doacoes',sc=S[f];selo(sc,1150,-140,1000,.28);
+  const st='fill="none" stroke="#F2EFE6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"';
+  const VEI=[['Fiat Doblò',`<path ${st} d="M20 110 V70 L50 40 H150 L170 70 V110 Z"/><path ${st} d="M60 45 V70 H160"/><circle ${st} cx="55" cy="112" r="16"/><circle ${st} cx="140" cy="112" r="16"/>`],
+   ['VW Saveiro',`<path ${st} d="M15 110 V78 L45 50 H95 V78 H180 V110 Z"/><path ${st} d="M50 55 V78"/><circle ${st} cx="52" cy="112" r="16"/><circle ${st} cx="148" cy="112" r="16"/>`],
+   ['Caminhão-baú',`<path ${st} d="M15 110 V30 H125 V110 Z"/><path ${st} d="M125 60 H160 L180 85 V110 H125"/><circle ${st} cx="50" cy="112" r="16"/><circle ${st} cx="155" cy="112" r="16"/>`]];
+  H(sc,`<div class="abs" style="left:130px;top:140px"><div class="k">${mk('Ao longo da gestão')}</div>
+    <div class="t" style="font-size:80px;margin-top:14px">${mk('O que a parceria trouxe')}</div></div>
+  ${VEI.map(([n,svg],i)=>`<div class="abs vei${i}" style="left:${130+i*330}px;top:400px;width:300px;height:250px;border-radius:14px;background:rgba(6,40,28,.42);border:2px solid rgba(191,242,211,.35);padding:26px;transform-origin:50% 100%">
+     <svg viewBox="0 0 200 140" style="width:248px;height:150px">${svg}</svg><div style="font-size:28px;margin-top:10px">${n}</div></div>`).join('')}
+  <div class="abs bike" style="left:130px;top:700px;display:flex;align-items:center;gap:18px">
+     <svg viewBox="0 0 120 70" style="width:130px;height:76px"><circle ${st} cx="22" cy="48" r="18"/><circle ${st} cx="98" cy="48" r="18"/><path ${st} d="M22 48 L45 20 H80 L98 48 M45 20 L62 48 H22 M80 20 L74 8 H86"/></svg>
+     <span style="font-size:34px">bicicletas elétricas</span></div>
+  <div class="abs ton" style="left:1110px;top:400px"><div class="num" style="font-size:230px;line-height:1;color:var(--ouro)">+2 t</div>
+     <div class="d" style="margin-top:10px;width:620px">de roupas e calçados</div></div>`);
+  const kk=$(sc,'.k .mk'),tt=$(sc,'.t .mk'),vs=[0,1,2].map(i=>$(sc,'.vei'+i)),bike=$(sc,'.bike'),ton=$(sc,'.ton');
+  F[f]=lt=>{entrada(sc,lt,'dir');rev(kk,P(lt,-.45,.6),130);rev(tt,P(lt,-.3,.7),130);
+    vs.forEach((v,i)=>{const t0=qf(f,'tres')-.2+i*.22,p=spr(lt-t0,11,.55);V(v,lt>=t0);T(v,`translateY(${(1-p)*200}px)`)});
+    sobe(bike,lt,qf(f,'bicicletas')-.3);pop(ton,lt,qf(f,'toneladas')-.3)};})();
+
+// ======================= 04b · os veículos reforçam a frota; roupas e calçados para quem precisa =======================
+(()=>{const f='04b_receita_frota',sc=S[f];selo(sc,1200,-200,1000,.24);
+  const st='fill="none" stroke="#F2EFE6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"';
+  const VEI=[['Fiat Doblò','doblo',`<path ${st} d="M20 110 V70 L50 40 H150 L170 70 V110 Z"/><path ${st} d="M60 45 V70 H160"/><circle ${st} cx="55" cy="112" r="16"/><circle ${st} cx="140" cy="112" r="16"/>`],
+   ['VW Saveiro','saveiro',`<path ${st} d="M15 110 V78 L45 50 H95 V78 H180 V110 Z"/><path ${st} d="M50 55 V78"/><circle ${st} cx="52" cy="112" r="16"/><circle ${st} cx="148" cy="112" r="16"/>`],
+   ['Caminhão-baú','caminhao',`<path ${st} d="M15 110 V30 H125 V110 Z"/><path ${st} d="M125 60 H160 L180 85 V110 H125"/><circle ${st} cx="50" cy="112" r="16"/><circle ${st} cx="155" cy="112" r="16"/>`]];
+  H(sc,`<div class="abs" style="left:130px;top:130px"><div class="k">${mk('Receita Cidadã · os veículos')}</div>
+    <div class="t tit" style="font-size:88px;margin-top:14px">${mk('Reforço')} ${mk('<em>na frota</em>')}</div></div>
+  <div class="abs via" style="left:130px;top:612px;width:1660px;height:5px;border-radius:3px;background:rgba(191,242,211,.6);transform-origin:0 50%"></div>
+  ${VEI.map(([n,,svg],i)=>`<div class="abs vei${i}" style="left:${170+i*560}px;top:370px;width:400px">
+     <svg viewBox="0 0 200 132" style="display:block;width:370px;height:244px">${svg}</svg><div style="font-size:32px;margin-top:22px;color:rgba(242,239,230,.92)">${n}</div></div>`).join('')}
+  ${[['receita_entrega','50% 40%',330,300,-2.5],['receita_calcados','50% 55%',1010,315,2]].map(([img,pos,x,y,r],i)=>`<div class="abs rf rf${i}" style="left:${x}px;top:${y}px;width:600px;height:400px;border-radius:14px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);transform-origin:50% 100%" data-r="${r}"><div class="foto" style="inset:0;background-image:url(fotos/${img}.jpg);background-position:${pos}"></div></div>`).join('')}
+  <div class="abs rc" style="left:130px;top:740px;width:1500px;display:flex;align-items:baseline;gap:26px"><span class="t" style="font-size:62px;white-space:nowrap">Roupas e <em>calçados</em></span><span class="d vul">para quem está em situação de vulnerabilidade</span></div>`);
+  const kk=$(sc,'.k .mk'),tt=$$(sc,'.tit .mk'),via=$(sc,'.via'),vs=[0,1,2].map(i=>$(sc,'.vei'+i)),rc=$(sc,'.rc'),vul=$(sc,'.vul'),rfs=$$(sc,'.rf');
+  F[f]=lt=>{entrada(sc,lt,'esq');rev(kk,P(lt,-.45,.6),130);tt.forEach((e,i)=>rev(e,P(lt,qf(f,'reforcaram')-.3+i*.3,.7),130));
+    const tR=qf(f,'roupas')-.75,sai=E.io3(P(lt,tR,.55));
+    T(via,`scaleX(${E.o3(P(lt,-.1,1.4))*(1-sai)})`);
+    VEI.forEach(([,w],i)=>{const t0=qf(f,w)-.45,p=E.o4(P(lt,t0,.9));V(vs[i],lt>=t0&&sai<1);T(vs[i],`translateX(${(p-1)*(700+i*560)-sai*(800+i*560)}px)`)});
+    rfs.forEach((e,i)=>{const t0=tR+.35+i*.3,p=spr(lt-t0,10,.6);V(e,lt>=t0);T(e,`translateY(${(1-p)*420}px) rotate(${(1-C(p))*(i?6:-6)+(+e.dataset.r)}deg)`)});
+    sobe(rc,lt,qf(f,'roupas')-.3);O(vul,E.o3(P(lt,qf(f,'quem')-.2,.5)))};})();
+
+// ======================= 06 · revisão =======================
+(()=>{const f='06_revisao',sc=S[f];selo(sc,1100,-120,1050,.3);
+  H(sc,`<div class="abs" style="left:140px;top:150px"><div class="k">${mk('Revisão geral anual')}</div></div>
+  <div class="abs num big" style="left:120px;top:250px;font-size:300px;line-height:1;letter-spacing:-.03em;color:var(--ouro)">0,00%</div>
+  <div class="abs lei" style="left:140px;top:610px"><div class="t" style="font-size:52px">Lei nº 1.979</div><div class="d" style="margin-top:6px">25 de abril de 2024</div></div>
+  <div class="abs hist" style="left:140px;top:800px;display:flex;gap:18px;align-items:center"><span class="chip" style="margin:0">2023 · 5,79%</span><span class="pill">2024 · 4,62%</span></div>`);
+  const kk=$(sc,'.k .mk'),big=$(sc,'.big'),lei=$(sc,'.lei'),hist=$(sc,'.hist');
+  F[f]=lt=>{entrada(sc,lt,'esq');rev(kk,P(lt,-.45,.6),130);
+    const a=qf(f,'quatro'),b=qf(f,'cento');const p=E.o4(P(lt,a-.1,b-a+.3));big.textContent=fmt(4.62*p,2)+'%';O(big,lt>a-.2?1:.18);
+    sobe(lei,lt,qf(f,'lei')-.3);sobe(hist,lt,qf(f,'cento')+.2)};})();
+
+// ======================= 07 · Mutirão da Inclusão =======================
+(()=>{const f='07_mutirao',sc=S[f];
+  H(sc,`<div class="foto fp" style="left:980px;top:0;width:940px;height:1080px;background-image:url(fotos/mutirao_atendimento.jpg);background-position:40% 50%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)"></div>
+  <div class="abs" style="left:130px;top:130px;width:900px">
+    <div class="k">${mk('Maio · Inclusão')}</div>
+    <div class="t" style="font-size:92px;margin-top:16px">${mk('1º Mutirão')}<br>${mk('da <em>Inclusão</em>')}</div>
+    <div class="parc" style="margin-top:34px">${['Prefeitura','DPU','INSS','e outros parceiros'].map(c=>`<span class="chip">${c}</span>`).join('')}</div>
+    <div class="d pub" style="margin-top:10px;width:820px">Famílias de pessoas com autismo e com deficiência</div>
+    <div class="tot" style="margin-top:34px;display:flex;align-items:baseline;gap:20px"><span class="num" style="font-size:140px;color:var(--ouro)">≈ 250</span><span class="d">atendimentos em um só dia<br><span style="font-size:26px;opacity:.85">04/05/2024</span></span></div></div>`);
+  const fp=$(sc,'.fp'),kk=$(sc,'.k .mk'),tt=$$(sc,'.t .mk'),ch=$$(sc,'.parc .chip'),pub=$(sc,'.pub'),tot=$(sc,'.tot');
+  F[f]=lt=>{entrada(sc,lt,'marca');T(fp,`scale(${L(1.1,1,E.o3(C(lt/12)))})`);rev(kk,P(lt,-.45,.6),130);tt.forEach((e,i)=>rev(e,P(lt,-.3+i*.4,.7),140));
+    ['prefeitura','dpu','inss','outros'].forEach((w,i)=>pop(ch[i],lt,qf(f,w)-.15));
+    O(pub,E.o3(P(lt,qf(f,'autismo')-.4,.5)));sobe(tot,lt,qf(f,'duzentos')-.3)};})();
+
+// ======================= 07b · o que as famílias encontraram no mutirão =======================
+(()=>{const f='07b_mutirao_servicos',sc=S[f];selo(sc,-300,-220,820,.24);
+  const IT=[['Assistência jurídica','','assistencia'],['Inscrição no Cadastro Único','','inscricao'],['Orientação do INSS sobre o BPC','','orientacao'],['Carteira de identificação','da pessoa com autismo','carteira'],['Atendimento imediato da DPU','para quem teve o benefício negado','atendimento']];
+  H(sc,`<div class="abs" style="left:130px;top:140px;width:700px"><div class="k">${mk('1º Mutirão da Inclusão')}</div>
+    <div class="t tit" style="font-size:108px;margin-top:16px">${mk('Num só')}<br>${mk('<em>lugar</em>')}</div></div>
+  <div class="abs ret" style="left:130px;top:480px;width:560px;height:370px;border-radius:16px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.4);transform-origin:50% 100%">
+    <div class="foto fm" style="left:0;top:0;width:560px;height:370px;background-image:url(fotos/mutirao_equipe.jpg);background-position:50% 35%"></div></div>
+  ${IT.map(([a,b],i)=>`<div class="abs it${i}" style="left:850px;top:${150+i*142}px;width:940px;height:122px;border-radius:14px;background:rgba(6,40,28,.5);border:2px solid rgba(191,242,211,.4);transform-origin:0 50%">
+     <div class="num" style="position:absolute;left:28px;top:26px;font-size:62px;line-height:1;color:var(--ouro)">${i+1}</div>
+     <div style="position:absolute;left:104px;top:${b?16:34}px;right:20px"><div class="t" style="font-size:44px">${a}</div>${b?`<div style="font-size:27px;margin-top:4px;color:rgba(242,239,230,.88)">${b}</div>`:''}</div></div>`).join('')}`);
+  const kk=$(sc,'.k .mk'),tt=$$(sc,'.tit .mk'),ret=$(sc,'.ret'),fm=$(sc,'.fm'),it=IT.map((_,i)=>$(sc,'.it'+i));
+  F[f]=lt=>{entrada(sc,lt,'dir');rev(kk,P(lt,-.45,.6),130);tt.forEach((e,i)=>rev(e,P(lt,-.25+i*.35,.7),130));
+    const pr=spr(lt-(qf(f,'familias')-.3),10,.62);V(ret,lt>=qf(f,'familias')-.3);T(ret,`translateY(${(1-pr)*300}px) rotate(${(1-C(pr))*-5-1.5}deg)`);T(fm,`scale(${L(1.14,1.02,E.o3(C(lt/14)))})`);
+    IT.forEach(([, ,w],i)=>{const t0=qf(f,w)-.3,p=spr(lt-t0,11,.6);V(it[i],lt>=t0);T(it[i],`translateX(${(1-p)*420}px)`)})};})();
+
+// ======================= 10 · Lei 2.008 =======================
+(()=>{const f='10_lei2008',sc=S[f];selo(sc,1150,-160,1050,.3);
+  H(sc,`<div class="abs" style="left:140px;top:150px"><div class="k">${mk('Julho · Estrutura')}</div></div>
+  <div class="abs num big" style="left:120px;top:240px;font-size:330px;line-height:1;color:var(--ouro)">+11</div>
+  <div class="abs t cg" style="left:140px;top:590px;font-size:64px">${mk('cargos em comissão')}</div>
+  <div class="abs papel cart" style="left:1050px;top:240px;width:680px;height:520px;padding:56px 56px">
+    <div class="k" style="color:var(--acentoEsc)">Lei</div><div class="t num" style="font-size:130px;margin-top:4px;white-space:nowrap">nº 2.008</div>
+    <div style="font-size:30px;margin-top:10px;color:#3c4d44">4 de julho de 2024</div>
+    <div style="height:3px;background:var(--acentoEsc);margin:28px 0 18px"></div><div class="t ro" style="font-size:38px">Reorganiza a estrutura administrativa</div></div>`);
+  const kk=$(sc,'.k .mk'),big=$(sc,'.big'),cg=$(sc,'.cg .mk'),cart=$(sc,'.cart'),ro=$(sc,'.ro');
+  F[f]=lt=>{entrada(sc,lt,'marca');rev(kk,P(lt,-.45,.6),130);const p=spr(lt-qf(f,'lei')+.3,9,.7);T(cart,`translateY(${(1-p)*500}px) rotate(${(1-C(p))*6+1.2}deg)`);
+    O(ro,E.o3(P(lt,qf(f,'reorganizou')-.2,.5)));pop(big,lt,qf(f,'onze')-.2);rev(cg,P(lt,qf(f,'cargos')-.2,.6),130)};})();
+
+// ======================= 11 · Liberdade Conectada (equipamentos) =======================
+(()=>{const f='11_liberdade',sc=S[f],DW=700,DS=DW/909;
+  const IT=[['1','van (Renault Master)','van',118],['15','computadores','computadores',250],['10','notebooks','notebooks',137],['10','tablets','tablets',156]];
+  H(sc,`<div class="abs doc" style="left:150px;top:80px;width:${DW}px;transform-origin:50% 0">
+     <img src="img/rel1252p2-2.png" style="position:absolute;left:0;top:0;width:${DW}px;border-radius:4px;box-shadow:0 30px 90px rgba(0,0,0,.5)">
+     ${IT.map(([,, ,y])=>`<div class="mark" style="left:${48*DS}px;top:${(y-2)*DS}px;width:${650*DS}px;height:${17*DS}px"></div>`).join('')}</div>
+  <div class="abs" style="left:960px;top:140px;width:860px">
+    <div class="k">${mk('Sistema prisional')}</div>
+    <div class="t" style="font-size:90px;margin-top:16px">${mk('Liberdade')}<br>${mk('<em>Conectada</em>')}</div>
+    <div class="lista" style="margin-top:34px">${IT.map(([n,l])=>`<div class="li" style="display:flex;align-items:baseline;gap:22px;margin-bottom:12px"><span class="num" style="font-size:64px;color:var(--ouro);width:90px;text-align:right">${n}</span><span style="font-size:34px">${l}</span></div>`).join('')}</div>
+    <div class="pill tot" style="margin-top:22px;font-size:34px">R$ 573,6 mil em bens</div></div>`);
+  const doc=$(sc,'.doc'),mks=$$(sc,'.mark'),kk=$(sc,'.k .mk'),tt=$$(sc,'.t .mk'),lis=$$(sc,'.li'),tot=$(sc,'.tot');
+  F[f]=lt=>{entrada(sc,lt,'dir');const p=spr(lt+.15,8,.72);T(doc,`translateY(${(1-p)*700}px) rotate(${-2.5+(1-C(p))*-5}deg)`);
+    rev(kk,P(lt,-.45,.6),130);tt.forEach((e,i)=>rev(e,P(lt,-.3+i*.4,.7),140));
+    IT.forEach(([, ,w],i)=>{const t0=qf(f,w)-.2;sobe(lis[i],lt,t0);markUpd(mks[i],lt,t0+.1)});pop(tot,lt,qf(f,'quinhentos')-.2)};})();
+
+// ======================= 12 · números do Liberdade =======================
+(()=>{const f='12_liberdade_numeros',sc=S[f],K=0.34;
+  H(sc,`<div class="foto fp" style="left:1080px;top:0;width:840px;height:1080px;background-image:url(fotos/liberdade_equipe.jpg);background-position:62% 45%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%);mask-image:linear-gradient(90deg,transparent 0,#000 30%)"></div>
+  <div class="abs" style="left:130px;top:150px"><div class="k">${mk('Liberdade Conectada · 2024')}</div></div>
+  <div class="abs num big" style="left:110px;top:220px;font-size:280px;line-height:1;letter-spacing:-.03em;color:var(--ouro)">0</div>
+  <div class="abs t lab" style="left:130px;top:520px;font-size:56px">${mk('atendimentos jurídicos')}</div>
+  ${[['Penitenciária Agrícola de Monte Cristo',2191],['Cadeia Pública Masculina de Boa Vista',2545]].map(([n,v],i)=>`
+   <div class="abs u${i}" style="left:130px;top:${660+i*120}px;width:1000px">
+    <div class="d" style="font-size:27px">${n}</div>
+    <div class="abs barra" style="left:0;top:46px;height:38px;width:${v*K}px;background:${i?'var(--acento)':'rgba(242,239,230,.85)'};border-radius:3px;transform-origin:0 50%"></div>
+    <div class="abs num v" style="left:${v*K+20}px;top:32px;font-size:52px;color:var(--ouro)">${fmt(v)}</div></div>`).join('')}
+  <div class="abs cap" style="left:130px;top:925px">Fonte: Relatório 1252/2026 (soma dos dois semestres de 2024)</div>`);
+  const fp=$(sc,'.fp'),kk=$(sc,'.k .mk'),big=$(sc,'.big'),lab=$(sc,'.lab .mk'),us=[0,1].map(i=>({el:$(sc,'.u'+i),b:$(sc,`.u${i} .barra`),v:$(sc,`.u${i} .v`)})),cap=$(sc,'.cap');
+  F[f]=lt=>{entrada(sc,lt,'esq');rev(kk,P(lt,-.45,.6),130);T(fp,`scale(${L(1.08,1,E.o3(C(lt/8)))})`);
+    const a=-.2,b=qf(f,'setecentos')+.5,p=E.ioe(P(lt,a,b-a));big.textContent=fmt(Math.round(4736*p));
+    rev(lab,P(lt,qf(f,'atendimentos')-.15,.6),130);
+    [qf(f,'juridicos'),qf(f,'passaram')].forEach((t0,i)=>{O(us[i].el,E.o3(P(lt,t0,.4)));T(us[i].b,`scaleX(${E.o3(P(lt,t0,1.1))})`);O(us[i].v,E.o3(P(lt,t0+.7,.4)))});
+    O(cap,E.o3(P(lt,qf(f,'ano'),.6)))};})();
+
+// ======================= 13 · novos prédios =======================
+(()=>{const f='13_predios',sc=S[f];
+  const PR=[['sede_projeto','Sede Administrativa','Setembro de 2024','sede','42% 40%'],['camara_fachada','Câmara de Conciliação','Outubro de 2024','camara','50% 55%']];
+  H(sc,`<div class="abs" style="left:130px;top:110px"><div class="k">${mk('Segundo semestre')}</div>
+    <div class="t" style="font-size:84px;margin-top:12px">${mk('Novos <em>prédios</em>')}</div></div>
+  ${PR.map(([img,n,d,,pos],i)=>`<div class="abs card${i}" style="left:${130+i*850}px;top:300px;width:810px;height:560px;border-radius:14px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.35);transform-origin:50% 100%">
+     <div class="foto" style="inset:0;background-image:url(fotos/${img}.jpg);background-position:${pos}"></div>
+     <div class="abs" style="left:0;right:0;bottom:0;height:220px;background:linear-gradient(0deg,rgba(6,40,28,.92),rgba(6,40,28,0))"></div>
+     <div class="abs" style="left:36px;bottom:30px"><div class="t" style="font-size:50px">${n}</div><div style="font-size:28px;color:var(--ouro);margin-top:6px;font-weight:700">${d}</div></div></div>`).join('')}`);
+  const kk=$(sc,'.k .mk'),tt=$(sc,'.t .mk'),cs=[0,1].map(i=>$(sc,'.card'+i));
+  F[f]=lt=>{entrada(sc,lt,'marca');rev(kk,P(lt,-.45,.6),130);rev(tt,P(lt,qf(f,'novos')-.3,.7),130);
+    PR.forEach(([, , , w],i)=>{const t0=qf(f,w)-.45,p=spr(lt-t0,10,.62);V(cs[i],lt>=t0);T(cs[i],`translateY(${(1-p)*420}px) rotate(${(1-C(p))*(i?4:-4)}deg)`)})};})();
+
+// ======================= 14 · Rumo Certo =======================
+(()=>{const f='14_rumo_certo',sc=S[f],DW=640,DS=DW/909;
+  H(sc,`<div class="abs doc" style="left:150px;top:80px;width:${DW}px;transform-origin:50% 0">
+     <img src="img/rumo-1.png" style="position:absolute;left:0;top:0;width:${DW}px;border-radius:4px;box-shadow:0 30px 90px rgba(0,0,0,.5)">
+     <div class="mark" style="left:${300*DS}px;top:${376*DS}px;width:${300*DS}px;height:${22*DS}px"></div>
+     <div class="mark" style="left:${48*DS}px;top:${808*DS}px;width:${810*DS}px;height:${44*DS}px"></div></div>
+  ${[['rumo_grupo','50% 45%',90,250,-3],['rumo_jovens','55% 40%',130,300,2.5],['rumo_roda','50% 40%',100,280,-1.5]].map(([img,pos,x,y,r])=>`<div class="abs rmf" style="left:${x}px;top:${y}px;width:720px;height:480px;border-radius:14px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);transform-origin:50% 100%" data-r="${r}"><div class="foto" style="inset:0;background-image:url(fotos/${img}.jpg);background-position:${pos}"></div></div>`).join('')}
+  <div class="abs" style="left:900px;top:140px;width:920px">
+    <div class="k">${mk('Outubro · Prefeitura de Boa Vista')}</div>
+    <div class="t" style="font-size:96px;margin-top:16px">${mk('Programa')}<br>${mk('<em>Rumo Certo</em>')}</div>
+    <div class="vag" style="margin-top:40px;display:flex;align-items:baseline;gap:22px"><span class="num" style="font-size:190px;line-height:1;color:var(--ouro)">30</span><span class="d">vagas de aprendizagem<br>para adolescentes</span></div>
+    <div class="pill bol" style="margin-top:26px;font-size:34px">Bolsa de R$ 500 por mês</div>
+    <div class="inv" style="margin-top:22px;display:flex;align-items:baseline;gap:18px"><span class="d">Investimento inicial previsto</span><span class="num" style="font-size:76px;line-height:1;color:var(--ouro)">R$ 180 mil</span></div></div>`);
+  const doc=$(sc,'.doc'),mks=$$(sc,'.mark'),kk=$(sc,'.k .mk'),tt=$$(sc,'.t .mk'),vag=$(sc,'.vag'),bol=$(sc,'.bol'),rmf=$$(sc,'.rmf');
+  F[f]=lt=>{entrada(sc,lt,'dir');const p=spr(lt+.15,8,.72);T(doc,`translateY(${(1-p)*700-E.ioe(C(lt/12))*80}px) rotate(${-2.5+(1-C(p))*-5}deg)`);
+    rev(kk,P(lt,-.45,.6),130);tt.forEach((e,i)=>rev(e,P(lt,-.3+i*.4,.7),140));
+    markUpd(mks[0],lt,qf(f,'rumo'));markUpd(mks[1],lt,qf(f,'vagas'));
+    const tf=[qf(f,'adolescentes')-.2,qf(f,'bolsa')-.2,qf(f,'investimento')-.2];O(doc,1-E.io3(P(lt,tf[0]+.2,.5)));
+    rmf.forEach((e,i)=>{const p=spr(lt-tf[i],10,.62),sai=i<2?E.io3(P(lt,tf[i+1]+.35,.45)):0;V(e,lt>=tf[i]&&sai<1);T(e,`translateY(${(1-p)*520}px) translateX(${-sai*900}px) rotate(${(1-C(p))*-6+(+e.dataset.r)}deg)`)});sobe(vag,lt,qf(f,'trinta')-.3);pop(bol,lt,qf(f,'bolsa')-.1);sobe($(sc,'.inv'),lt,qf(f,'investimento')-.3)};})();
+
+// ======================= 15 · Resolução 102 =======================
+(()=>{const f='15_res102',sc=S[f];selo(sc,-300,-200,820,.28);
+  H(sc,`<div class="abs papel cart" style="left:130px;top:170px;width:640px;height:640px">
+    <img class="abs" src="../../marca/dpe-rr/brasao-rr.png" style="left:60px;top:56px;width:72px;height:72px">
+    <div class="abs k" style="left:60px;top:166px;color:var(--acentoEsc)">Resolução</div>
+    <div class="abs t num" style="left:56px;top:206px;font-size:160px;white-space:nowrap">nº 102</div>
+    <div class="abs" style="left:60px;top:396px;font-size:30px;color:#3c4d44">Novembro de 2024</div>
+    <div class="abs" style="left:60px;right:60px;top:470px;height:3px;background:var(--acentoEsc)"></div>
+    <div class="abs t" style="left:60px;top:500px;width:520px;font-size:42px;color:var(--tinta)">Condições especiais de trabalho</div></div>
+  ${[['Pessoa com deficiência','deficiencia'],['Doença grave','doenca'],['Responsável por dependente nessas situações','dependente']].map(([a],i)=>`
+   <div class="abs item${i}" style="left:880px;top:${250+i*190}px;width:900px">
+    <div class="abs num" style="left:0;top:-6px;font-size:64px;color:var(--ouro)">${i+1}</div>
+    <div class="t" style="margin-left:90px;font-size:50px">${a}</div></div>`).join('')}`);
+  const cart=$(sc,'.cart'),it=[0,1,2].map(i=>$(sc,'.item'+i));
+  F[f]=lt=>{entrada(sc,lt,'marca');const p=spr(lt+.1,9,.7);T(cart,`translateY(${(1-p)*500}px) rotate(${(1-C(p))*-6-1.2}deg)`);
+    ['deficiencia','doenca','dependente'].forEach((w,i)=>sobe(it[i],lt,qf(f,w)-.35))};})();
+
+// ======================= 16 · Caminho da Escola =======================
+(()=>{const f='16_escola',sc=S[f];
+  H(sc,`<div class="foto fp" style="left:960px;top:0;width:960px;height:1080px;background-image:url(fotos/escola_entrega.jpg);background-position:42% 40%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)"></div>
+  <div class="abs" style="left:130px;top:260px;width:900px">
+    <div class="k">${mk('Projetos sociais')}</div>
+    <div class="t" style="font-size:100px;margin-top:18px">${mk('DPE a Caminho')}<br>${mk('<em>da Escola</em>')}</div>
+    <div class="pill ed" style="margin-top:44px;font-size:34px">2ª edição</div>
+    <div class="kt" style="margin-top:30px;display:flex;align-items:baseline;gap:20px"><span class="num" style="font-size:150px;line-height:1;color:var(--ouro)">250</span><span class="d" style="font-size:40px">kits escolares</span></div></div>`);
+  const fp=$(sc,'.fp'),kk=$(sc,'.k .mk'),tt=$$(sc,'.t .mk'),ed=$(sc,'.ed');
+  F[f]=lt=>{entrada(sc,lt,'circ');T(fp,`scale(${L(1.1,1,E.o3(C(lt/6)))})`);rev(kk,P(lt,-.45,.6),130);tt.forEach((e,i)=>rev(e,P(lt,-.3+i*.4,.7),140));pop(ed,lt,qf(f,'segunda')-.1);sobe($(sc,'.kt'),lt,qf(f,'duzentos')-.25)};})();
+
+// ======================= 17 · placar =======================
+(()=>{const f='17_placar',sc=S[f];selo(sc,1050,-180,1150,.32);
+  const TL=[['2','leis','leis'],['2','prédios inaugurados','predios'],['2','novas parcerias','parcerias'],['1º','Mutirão da Inclusão','mutirao'],['4.736','atendimentos no sistema prisional','mil',1]];
+  H(sc,`<div class="abs" style="left:112px;top:150px"><div class="k">${mk('Em resumo')}</div>
+    <div class="t" style="font-size:120px;margin-top:10px">${mk('2024')}</div></div>
+  ${TL.map(([n,l],i)=>`<div class="abs tile${i}" style="left:${112+i*344}px;top:470px;width:320px;height:360px;border-radius:14px;background:rgba(6,40,28,.42);border:2px solid rgba(246,196,69,.55);color:var(--papel);padding:36px 30px;transform-origin:50% 100%">
+     <div class="num" style="font-size:${n.length>5?60:n.length>3?80:104}px;line-height:1.1;color:var(--ouro);height:126px;display:flex;align-items:flex-end">${n}</div>
+     <div style="height:3px;width:56px;background:var(--acento);margin-top:22px"></div>
+     <div style="font-size:30px;line-height:1.3;margin-top:18px">${l}</div></div>`).join('')}`);
+  const kk=$(sc,'.k .mk'),tt=$(sc,'.t .mk'),ts=TL.map((_,i)=>$(sc,'.tile'+i));
+  F[f]=lt=>{entrada(sc,lt,'cima');rev(kk,P(lt,-.45,.6),130);rev(tt,P(lt,qf(f,'dois')-.1,.7),130);
+    TL.forEach(([, , w,n],i)=>{const t0=qf(f,w,n||0)-.25,p=spr(lt-t0,11,.55);V(ts[i],lt>=t0);T(ts[i],`translateY(${(1-p)*260}px) scale(${L(.9,1,C(p))})`)})};})();
+
+// ======================= régua do tempo (sobre todas as cenas) =======================
+const RG=document.getElementById('regua');
+const X0=150,X1=1390,X2=1780,Y=1006,MW=(X1-X0)/12;
+const MES=['JAN','FEV','MAR','ABR','MAI','JUN','JUL','AGO','SET','OUT','NOV','DEZ'];
+const mx=i=>X0+(i+.5)*MW, yx=j=>X1+(j+.5)*((X2-X1)/2);
+RG.innerHTML=`<g class="rg">
+  <rect x="0" y="${Y-80}" width="1920" height="160" fill="url(#gr)"/>
+  <defs><linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b4d35" stop-opacity="0"/><stop offset=".5" stop-color="#0a4430" stop-opacity=".9"/></linearGradient></defs>
+  <line class="base" x1="${X0}" y1="${Y}" x2="${X2}" y2="${Y}" stroke="rgba(242,239,230,.35)" stroke-width="3"/>
+  <line class="prog" x1="${X0}" y1="${Y}" x2="${X0}" y2="${Y}" stroke="#BFF2D3" stroke-width="7" stroke-linecap="round"/>
+  ${MES.map((m,i)=>`<line x1="${mx(i)}" y1="${Y-9}" x2="${mx(i)}" y2="${Y+9}" stroke="rgba(242,239,230,.5)" stroke-width="2"/><text class="ml" x="${mx(i)}" y="${Y+44}" text-anchor="middle" font-family="Segoe UI,Open Sans,sans-serif" font-weight="600" font-size="21" letter-spacing="2" fill="rgba(242,239,230,.55)">${m}</text>`).join('')}
+  <text x="${X0-20}" y="${Y+10}" text-anchor="end" font-family="Georgia,Gelasio,serif" font-size="34" fill="#F2EFE6">2024</text>
+  ${['2025','2026'].map((a,j)=>`<line x1="${yx(j)-((X2-X1)/4)}" y1="${Y-14}" x2="${yx(j)-((X2-X1)/4)}" y2="${Y+14}" stroke="rgba(242,239,230,.4)" stroke-width="2"/><text class="yl" x="${yx(j)}" y="${Y+44}" text-anchor="middle" font-family="Georgia,Gelasio,serif" font-size="28" fill="rgba(242,239,230,.45)">${a}</text>`).join('')}
+  <g class="mk2"><circle class="halo" r="13" fill="none" stroke="#F6C445" stroke-width="3"/><circle r="13" fill="#F6C445"/>
+   <g class="mtg"><text class="mt" y="0" text-anchor="middle" font-family="Segoe UI,Open Sans,sans-serif" font-weight="800" font-size="24" letter-spacing="3" fill="#F6C445"></text></g></g></g>`;
+const rg=RG.querySelector('.rg'),prog=RG.querySelector('.prog'),mkr=RG.querySelector('.mk2'),mt=RG.querySelector('.mt'),mtg=RG.querySelector('.mtg'),halo=RG.querySelector('.halo'),mls=[...RG.querySelectorAll('.ml')],yls=[...RG.querySelectorAll('.yl')];
+// chaves: [instante, x, rótulo]. Nas cenas de mês novo o marcador anda ANTES do corte e a cena nasce dele.
+const qq=(f,w,n)=>q(f,w,n||0),AN=1.0;
+const KR=[[qq('01_ano','estrutura'),mx(0),'JAN'],[qq('02_orcamento','comecou'),mx(0),'JAN'],[qq('02_orcamento','fechou'),mx(11),'DEZ'],
+  [B['03_receita']-AN,mx(0),'JAN'],[B['04_receita_doacoes'],null,''],[B['06_revisao']-AN,mx(3),'ABR'],
+  [B['07_mutirao']-AN,mx(4),'MAI'],[B['10_lei2008']-AN,mx(6),'JUL'],[B['11_liberdade'],null,''],
+  [B['13_predios']-AN,mx(8),'SET'],[qq('13_predios','outubro'),mx(9),'OUT'],[B['15_res102']-AN,mx(10),'NOV'],[B['16_escola'],null,''],
+  [qq('17_placar','resumo'),mx(11),'DEZ']];
+function posAt(t){let i=-1;for(let j=0;j<KR.length;j++){if(t>=KR[j][0])i=j}
+  let cx=mx(0),op=0,lab='',ta=-9;
+  if(i>=0){const [tk,xk,lk]=KR[i];let px=mx(0);for(let j=i-1;j>=0;j--){if(KR[j][1]!=null){px=KR[j][1];break}}
+    const pv=i===0||KR[i-1][1]!=null;
+    if(xk==null){cx=px;op=1-E.o3(P(t,tk,.4))}
+    else{cx=L(px,xk,E.ioe(P(t,tk,.9)));op=pv?1:E.o3(P(t,tk,.4));lab=lk;ta=tk}}
+  return {cx,op,lab,ta}}
+MARCA=sc=>[posAt(B[sc.dataset.k]).cx,Y];
+function regua(t){const dIn=E.o3(P(t,KR[0][0]-.3,1.2));rg.style.opacity=dIn;
+  const {cx,op,lab,ta}=posAt(t);
+  mkr.setAttribute('transform',`translate(${cx},${Y})`);mkr.style.opacity=op;
+  mtg.style.display='none';
+  // o mês "chega": o próprio rótulo de baixo cresce em amarelo e volta (sem repetir o nome em cima)
+  const pin=E.o3(P(t,ta+.75,.35)),pout=E.ioe(P(t,ta+1.9,.6)),sc=1+.55*pin*(1-pout);
+  const hp=P(t,ta+.75,1.0);halo.setAttribute('r',13+hp*34);halo.style.opacity=hp>0?(1-hp):0;
+  const rot=[...mls,...yls];rot.forEach(m=>{m.style.transformBox='fill-box';m.style.transformOrigin='50% 0%'});
+  [...mls,...yls].forEach(m=>{m.style.transform='none'});
+  const ativo=rot.find(m=>Math.abs(+m.getAttribute('x')-cx)<MW*.5)&&op>.5?rot.find(m=>Math.abs(+m.getAttribute('x')-cx)<MW*.5):null;
+  if(ativo)ativo.style.transform=`scale(${sc})`;
+  prog.setAttribute('x2',Math.max(X0,cx));
+  mls.forEach((m,k)=>m.setAttribute('fill',Math.abs(mx(k)-cx)<MW*.5&&op>.5?'#F6C445':'rgba(242,239,230,.55)'));
+  yls.forEach((m,j)=>m.setAttribute('fill',Math.abs(yx(j)-cx)<MW*.5&&op>.5?'#F6C445':'rgba(242,239,230,.45)'));
+  const tf=1e9;RG.style.opacity=(1-E.o3(P(t,tf,.4)));}
+
+montar(S,F,ORD,PRE,{});
+const _seek=window.seek;window.seek=t=>{_seek(t);regua(t);return true};
+</script></body></html>

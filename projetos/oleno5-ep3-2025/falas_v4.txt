@@ -1,0 +1,12 @@
+# Episódio 3 — 2025. Uma fala por linha: <arquivo> | <texto>.
+01_ano | Dois mil e vinte e cinco. O ano dos vinte e cinco anos da Defensoria.
+02_orcamento | O orçamento começou o ano em cento e dois vírgula cinco milhões de reais e fechou em cento e vinte e dois vírgula cinco milhões, quase todo executado.
+03_canta | Em abril, a Defensoria inaugurou o seu prédio no município do Cantá.
+04_revisao | Em maio, a Lei dois mil e duzentos garantiu a revisão anual de quatro vírgula oitenta e três por cento.
+05_res109 | No mesmo mês, uma resolução criou a avaliação de desempenho para a progressão dos servidores efetivos.
+08_mutirao | Em junho, o segundo Mutirão da Inclusão fez oitocentos e quarenta e sete atendimentos em dois dias, para quatrocentas e noventa pessoas.
+09_mutirao_total | Somadas as duas edições, foram cerca de mil e noventa e sete atendimentos.
+10_liberdade | No sistema prisional, o Liberdade Conectada passou de cinco mil e quinhentos atendimentos jurídicos no ano.
+11_premio | Em dezembro, o segundo Prêmio de Jornalismo celebrou o Jubileu de Prata, os vinte e cinco anos da Defensoria, e criou o Grande Prêmio Defensorial.
+12_escola | E o DPE a Caminho da Escola chegou à terceira edição, com trezentos kits.
+13_placar | Dois mil e vinte e cinco em resumo: um novo prédio, a revisão de quatro vírgula oitenta e três por cento e oitocentos e quarenta e sete atendimentos no Mutirão da Inclusão.

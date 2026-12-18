@@ -3,15 +3,18 @@
 <title>Gestão Oleno · Episódio 6 · 2023 × 2026</title>
 <link rel="stylesheet" href="../../motor/base.css">
 <link rel="stylesheet" href="../oleno5-serie/serie.css">
+<link rel="stylesheet" href="../oleno5-serie/v5.css">
 </head>
 <body><div id="stage"></div>
+<div style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0"><img src="fotos/canta_predio.jpg"><img src="fotos/condege_posse.jpg"><img src="fotos/condege_reuniao.jpg"><img src="fotos/condege_roraima.jpg"><img src="fotos/grupo.jpg"><img src="fotos/oleno_2026_mesa.jpg"><img src="fotos/posse_a.jpg"><img src="fotos/posse_b.jpg"><img src="fotos/posse_c.jpg"><img src="fotos/sede_projeto.jpg"><img src="fotos/termo.jpg"></div>
 <div style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0"><img src="fotos/oleno_2026_mesa.jpg"><img src="fotos/condege_posse.jpg"><img src="fotos/condege_roraima.jpg"><img src="fotos/posse_a.jpg"><img src="fotos/posse_b.jpg"><img src="fotos/posse_c.jpg"><img src="img/logo-condege-branco.png"></div>
 <svg id="regua" viewBox="0 0 1920 1080"></svg>
 <script src="dados.js"></script>
 <script src="../../motor/seek.js"></script>
+<script src="../oleno5-serie/v5.js"></script>
 <script src="../oleno5-serie/serie.js"></script>
 <script>
-vinheta('Episódio 6 · 2023 × 2026');
+vinheta('Parte final · 2023 × 2026');
 
 // duas barras 2023 × 2026 + selo de variação
 function comparar(f,o){const sc=S[f];selo(sc,1150,-160,1050,.28);
@@ -128,73 +131,27 @@ function placar(f,k,t,TL){const sc=S[f];selo(sc,1050,-180,1150,.32);
   F[f]=lt=>{entrada(sc,lt,'cima');rev(kk,P(lt,-.45,.6),130);rev(tt,P(lt,-.3,.7),130);
     TL.forEach(([, ,w,n],i)=>{const t0=qf(f,w,n||0)-.25,p=spr(lt-t0,11,.55);V(ts[i],lt>=t0);T(ts[i],`translateY(${(1-p)*260}px) scale(${L(.9,1,C(p))})`)})}}
 placar('09_obras','Em quatro anos','A gestão em números',[['7','leis sancionadas','sete'],['4','prédios inaugurados','quatro',1]]);
-placar('10_social','Em quatro anos','Perto de quem precisa',[['16.158','atendimentos jurídicos no sistema prisional','dezesseis'],['≈ 1.097','atendimentos no Mutirão da Inclusão','cerca'],['3','edições do Prêmio de Jornalismo','tres'],['4','edições do Caminho da Escola','quatro']]);
+false&&placar('10_social','Em quatro anos','Perto de quem precisa',[['16.158','atendimentos jurídicos no sistema prisional','dezesseis'],['≈ 1.097','atendimentos no Mutirão da Inclusão','cerca'],['3','edições do Prêmio de Jornalismo','tres'],['4','edições do Caminho da Escola','quatro']]);
 
 // 10b · CONDEGE (bloco único, no fim): dois mandatos
-(()=>{const f='10b_condege',sc=S[f];
-  H(sc,[['condege_posse','50% 50%',1040,120,-2.5,'Posse na presidência do Condege'],['condege_roraima','50% 45%',1070,500,2,'Reunião do Condege em Roraima']].map(([img,pos,x,y,r,cap])=>`<div class="abs cf" style="left:${x}px;top:${y}px;width:760px;height:480px;border-radius:14px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);transform-origin:50% 100%" data-r="${r}"><div class="foto" style="inset:0;background-image:url(fotos/${img}.jpg);background-position:${pos}"></div><div class="abs" style="left:0;right:0;bottom:0;height:120px;background:linear-gradient(0deg,rgba(6,40,28,.9),rgba(6,40,28,0))"></div><div class="abs cap" style="left:26px;bottom:18px;color:var(--papel)">${cap}</div></div>`).join(''));
-  const cfs=$$(sc,'.cf');
-  const tit=titulo(sc,130,220,860,'Atuação nacional',['Dois mandatos','à frente do <em>Condege</em>'],92,
-   `<div class="an" style="margin-top:44px;display:flex;align-items:center;gap:20px"><span class="num a0" style="font-size:76px">2023</span>
-     <i class="tr" style="display:block;width:170px;height:5px;border-radius:3px;background:var(--acento);transform-origin:0 50%"></i><span class="num a1" style="font-size:76px;color:var(--ouro)">2025</span></div>
-    <img class="lg" src="img/logo-condege-branco.png" style="display:block;margin-top:56px;width:640px">`);
-  const a0=$(sc,'.a0'),a1=$(sc,'.a1'),tr=$(sc,'.tr'),lg=$(sc,'.lg');
-  F[f]=lt=>{entrada(sc,lt,'circ');titUpd(tit,lt,qf(f,'presidiu')-.5);
-    [qf(f,'presidiu')-.3,qf(f,'conselho')-.4].forEach((t0,i)=>{const p=spr(lt-t0,10,.6);V(cfs[i],lt>=t0);T(cfs[i],`translateY(${(1-p)*700}px) rotate(${(1-C(p))*(i?7:-7)+(+cfs[i].dataset.r)}deg)`)});
-    pop(a0,lt,qf(f,'dois',1)-.15);T(tr,`scaleX(${E.o3(P(lt,qf(f,'dois',1)+.4,qf(f,'dois',2)-qf(f,'dois',1)-.3))})`);pop(a1,lt,qf(f,'dois',2)-.1);
-    const pl=E.o3(P(lt,qf(f,'conselho')-.3,.7));O(lg,pl);T(lg,`translateY(${(1-pl)*26}px)`)};})();
+// (10b_condege: cena do v4 refeita no v5)
 
 // 10c · CONDEGE: o que mudou no conselho
-(()=>{const f='10c_condege_legado',sc=S[f];selo(sc,1150,-140,1000,.26);
-  const tit=titulo(sc,130,130,1200,'Condege · dois mandatos',['O que mudou no <em>conselho</em>'],80);
-  const IT=[['Estatuto atualizado','estatuto'],['CNPJ regularizado','cnpj'],['Conta bancária própria','conta'],['Financiamento compartilhado','financiamento']];
-  H(sc,IT.map(([n],i)=>`<div class="abs tile it${i}" style="left:${130+i*415}px;top:400px;width:385px;height:380px">
-     <div class="num" style="font-size:96px;color:var(--ouro);line-height:1">${i+1}</div>
-     <div style="height:3px;width:56px;background:var(--acento);margin-top:26px"></div>
-     <div class="t" style="font-size:44px;margin-top:22px">${n}</div></div>`).join('')+`<div class="abs cap fin" style="left:130px;top:830px">entre as Defensorias de todo o país</div>
-   <img class="abs lg" src="img/logo-condege-branco.png" style="left:1400px;top:150px;width:390px">`);
-  const its=IT.map((_,i)=>$(sc,'.it'+i)),fin=$(sc,'.fin'),lg=$(sc,'.lg');
-  F[f]=lt=>{entrada(sc,lt,'cima');titUpd(tit,lt);O(lg,E.o3(P(lt,.2,.6)));
-    IT.forEach(([,w],i)=>{const t0=qf(f,w)-.3,p=spr(lt-t0,11,.55);V(its[i],lt>=t0);T(its[i],`translateY(${(1-p)*260}px) scale(${L(.9,1,C(p))})`)});
-    O(fin,E.o3(P(lt,qf(f,'entre')-.2,.5)))};})();
+// (10c_condege_legado: cena do v4 refeita no v5)
 
 // 10d · CONDEGE: Plano Nacional e sede definitiva
-(()=>{const f='10d_condege_plano',sc=S[f];selo(sc,-320,380,900,.24);
-  H(sc,`<div class="abs c1" style="left:130px;top:240px;width:880px">
-    <div class="k">${mk('Com o Ministério da Justiça')}</div>
-    <div class="t" style="font-size:88px;margin-top:16px">${mk('Defensoria em')}<br>${mk('<em>Todos os Cantos</em>')}</div>
-    <div class="d pn" style="margin-top:28px">Plano Nacional · lançado em 20/05/2024</div>
-    <div class="pontos" style="margin-top:46px;width:760px">${Array.from({length:27},()=>'<i style="display:inline-block;width:18px;height:18px;border-radius:50%;margin:0 10px 10px 0;background:rgba(242,239,230,.18)"></i>').join('')}
-      <div class="cap pc" style="font-size:24px;margin-top:8px">para levar a Defensoria a quem ainda não tem acesso</div></div></div>
-   <i class="abs dv" style="left:1060px;top:250px;width:3px;height:600px;background:rgba(191,242,211,.45);display:block;transform-origin:50% 0"></i>
-   <div class="abs c2" style="left:1130px;top:240px;width:700px">
-    <div class="k k2">${mk('Brasília')}</div>
-    <div class="t t2" style="font-size:88px;margin-top:16px">${mk('Sede')}<br>${mk('<em>definitiva</em>')}</div>
-    <div class="pill ps" style="margin-top:40px;font-size:32px">Inaugurada em 23 de junho de 2025</div>
-    <img class="lg" src="img/logo-condege-branco.png" style="display:block;margin-top:70px;width:460px"></div>`);
-  const k1=$(sc,'.c1 .k .mk'),t1=$$(sc,'.c1 .t .mk'),pn=$(sc,'.pn'),pts=$$(sc,'.pontos i'),pc=$(sc,'.pc'),dv=$(sc,'.dv'),k2=$(sc,'.k2 .mk'),t2=$$(sc,'.t2 .mk'),ps=$(sc,'.ps'),lg=$(sc,'.lg');
-  F[f]=lt=>{entrada(sc,lt,'dir');rev(k1,P(lt,-.3,.6),130);t1.forEach((e,i)=>rev(e,P(lt,qf(f,'plano')-.35+i*.4,.7),140));O(pn,E.o3(P(lt,qf(f,'lancou')-.2,.5)));
-    const tp=qf(f,'todos')-.2;pts.forEach((e,i)=>{const p=E.o3(P(lt,tp+i*.05,.25));e.style.background=p>0?`rgba(246,196,69,${L(.18,1,p)})`:'rgba(242,239,230,.18)';T(e,`scale(${1+.4*Math.sin(Math.PI*p)})`)});
-    O(pc,E.o3(P(lt,qf(f,'cantos')+.2,.5)));
-    const tb=qf(f,'brasilia');T(dv,`scaleY(${E.o3(P(lt,tb-.6,.6))})`);rev(k2,P(lt,tb-.3,.6),130);t2.forEach((e,i)=>rev(e,P(lt,qf(f,'sede')-.5+i*.35,.7),140));pop(ps,lt,qf(f,'inaugurou')-.1);
-    const pl=E.o3(P(lt,qf(f,'definitiva')+.3,.6));O(lg,pl);T(lg,`translateY(${(1-pl)*24}px)`)};})();
+// (10d_condege_plano: cena do v4 refeita no v5)
 
 // 11 · encerramento
-(()=>{const f='11_encerramento',sc=S[f];
-  H(sc,`<div class="foto" style="left:0;top:-40px;width:1920px;height:1280px;background-image:url(fotos/oleno_2026_mesa.jpg);background-position:50% 30%"></div>
-  <div class="abs" style="inset:0;background:linear-gradient(0deg,rgba(11,77,53,1) 0%,rgba(11,77,53,.9) 38%,rgba(11,77,53,.25) 70%,rgba(11,77,53,.1) 100%)"></div>
-  <div class="abs t fr" style="left:130px;top:680px;font-size:80px;width:1660px">${mk('Uma Defensoria')} <em>${mk('maior,')}</em> ${mk('mais estruturada')}<br>${mk('e mais perto de')} <em>${mk('quem precisa.')}</em></div>`);
-  const foto=$(sc,'.foto'),ws=$$(sc,'.fr .mk');
-  const tw=[['uma'],['maior'],['mais',0],['mais',1],['quem']];
-  F[f]=lt=>{entrada(sc,lt,'circ');T(foto,`scale(${L(1.04,1.12,C(lt/7))})`);ws.forEach((e,i)=>rev(e,P(lt,qf(f,...tw[i])-.2,.6),130))};})();
+// (11_encerramento: cena do v4 refeita no v5)
 
 // 12 · assinatura
-(()=>{const f='12_assinatura',sc=S[f];const sl=selo(sc,560,60,800,.32);
-  H(sc,`<img class="abs logo" src="img/logo-dpe-contraste.png" style="left:${960-498*1.5/2}px;top:330px;width:${498*1.5}px">
-   <div class="abs t sl2" style="left:0;right:0;top:640px;text-align:center;font-size:66px">${mk('Onde há Defensoria,')}<br>${mk('há <em>justiça e cidadania.</em>')}</div>`);
-  const lg=$(sc,'.logo'),ss=$$(sc,'.sl2 .mk');
-  F[f]=lt=>{entrada(sc,lt,'circ');T(sl,`rotate(${lt*2}deg)`);const p=E.o3(P(lt,0,.9));O(lg,p);T(lg,`scale(${L(.92,1,p)})`);
-    ss.forEach((e,i)=>rev(e,P(lt,qf(f,'onde')-.2+i*.9,.7),130))};})();
+// (12_assinatura: cena do v4 refeita no v5)
 
+
+// ======================= v5: cenas novas =======================
+// v5 · parte final 1: comparativos; o Condege, o encerramento e a assinatura foram para a parte final 2 (oleno5-ep5-itinerante)
+v5painel('10_atend_cresce',0);
+v5painel('11_atend_total',1);
 iniciar(null);
 </script></body></html>

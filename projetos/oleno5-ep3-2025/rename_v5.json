@@ -1,0 +1,19 @@
+{
+ "01_ano": "ep3-2025:01_ano",
+ "02_orcamento": "ep3-2025:02_orcamento",
+ "06_canta": "ep3-2025:03_canta",
+ "07_existir": "ep5-itinerante:05_direito_existir",
+ "08_existir_servicos": "ep5-itinerante:05b_existir_servicos",
+ "10_revisao": "ep3-2025:04_revisao",
+ "11_res109": "ep3-2025:05_res109",
+ "13_mutirao": "ep3-2025:08_mutirao",
+ "13b_mutirao_total": "ep3-2025:09_mutirao_total",
+ "14b_oleno_sede": "CLIPE:305.4:316.55",
+ "17_previdenciario": "ep5-itinerante:06_previdenciario",
+ "17b_prev_servicos": "ep5-itinerante:06b_previdenciario_servicos",
+ "21_liberdade": "ep3-2025:10_liberdade",
+ "22_casados_ano": "ep5-itinerante:11_casados_2025",
+ "25_premio": "ep3-2025:11_premio",
+ "26_escola": "ep3-2025:12_escola",
+ "29_placar": "ep3-2025:13_placar"
+}

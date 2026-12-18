@@ -1,0 +1,13 @@
+# Episódio 1 — 2023. Uma fala por linha: <arquivo> | <texto>.
+01_ano | Dois mil e vinte e três. O primeiro ano da gestão do Defensor Público-Geral Oleno Inácio de Matos.
+02_orcamento | A Defensoria começou o ano com um orçamento de oitenta e um milhões de reais e terminou com noventa e seis vírgula sete milhões, quase todo executado.
+03_lc329 | Em fevereiro, a Lei Complementar trezentos e vinte e nove atualizou a carreira de defensor: retirou a exigência de inscrição na OAB para o ingresso, instituiu o regime de plantão e previu o auxílio-saúde.
+04_revisao | Em abril, a Lei mil oitocentos e nove garantiu a revisão geral anual de cinco vírgula setenta e nove por cento aos servidores.
+05_resolucoes | No mesmo semestre, três resoluções mudaram o dia a dia de quem trabalha na Defensoria: a regulamentação do plantão da capital, as condições especiais de trabalho para gestantes, lactantes e pais, e a criação da Comissão Permanente de Acessibilidade e Inclusão.
+07_liberdade | Em agosto, começaram os atendimentos do projeto Liberdade Conectada, em parceria com o Ministério da Justiça e Segurança Pública, para levar assistência jurídica e social às pessoas privadas de liberdade e às suas famílias.
+07b_liberdade_recurso | Com a Secretaria Nacional de Políticas Penais, o projeto contou com um milhão, seiscentos e vinte e dois mil reais para modernizar o atendimento nas unidades prisionais, comprar equipamentos e contratar uma equipe multidisciplinar.
+08_liberdade_numeros | Só em dois mil e vinte e três, foram mais de mil e seiscentos atendimentos jurídicos na Penitenciária Agrícola de Monte Cristo e na Cadeia Pública Masculina de Boa Vista.
+09_escola | Em dezembro, nasceu o projeto DPE a Caminho da Escola, que arrecada e distribui kits escolares para crianças e adolescentes em situação de vulnerabilidade. Na primeira edição, foram duzentos kits.
+10_jornalismo | Em dois mil e vinte e três, a Defensoria lançou o seu Prêmio de Jornalismo, para valorizar os profissionais da imprensa e incentivar reportagens sobre direitos humanos, cidadania, inclusão social e acesso à Justiça.
+10b_jornalismo_edicao | A primeira edição foi entregue em seis de novembro, com o tema: Onde há Defensoria, há justiça e cidadania, em cinco categorias: texto, áudio, vídeo, fotojornalismo e jornalismo universitário.
+11_placar | Dois mil e vinte e três em resumo: uma lei complementar, a primeira revisão salarial da gestão, três resoluções e mais de mil e seiscentos atendimentos no sistema prisional.

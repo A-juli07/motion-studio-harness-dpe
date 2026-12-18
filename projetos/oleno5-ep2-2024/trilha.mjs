@@ -3,8 +3,7 @@
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { tocar } from '../oleno5-serie/trilha_base.mjs';
-tocar(path.dirname(fileURLToPath(import.meta.url)), { seed: 2024, mioloDe: '02_orcamento', mioloAte: '17_placar',
-  cortesRegua: ['03_receita', '06_revisao', '07_mutirao', '10_lei2008', '13_predios', '15_res102'],
+tocar(path.dirname(fileURLToPath(import.meta.url)), { seed: 2024, mioloDe: '02_orcamento', mioloAte: '26_placar',
   hits: ({ q, m }) => { const { bell, tick, whoosh, impact, sweep } = m;
     ['dois', 'mil', 'vinte', 'quatro'].forEach((w, i) => bell(q('01_ano', w), [74, 78, 81, 86][i], .06, 1.6));
     sweep(q('02_orcamento', 'noventa') - .3, q('02_orcamento', 'noventa') + 1.3, 300, 2200, .05);
@@ -14,14 +13,14 @@ tocar(path.dirname(fileURLToPath(import.meta.url)), { seed: 2024, mioloDe: '02_o
     for (let i = 0; i < 3; i++) tick(q('04_receita_doacoes', 'tres') - .2 + i * .22, 2200 + i * 200, .08);
     tick(q('04_receita_doacoes', 'bicicletas') - .3, 2600, .08); bell(q('04_receita_doacoes', 'toneladas') - .3, 79, .09, 1.8);
     ['doblo', 'saveiro', 'caminhao'].forEach((w, i) => whoosh(q('04b_receita_frota', w) - .45, .5, .1)); tick(q('04b_receita_frota', 'roupas') - .3, 2400, .08);
-    sweep(q('06_revisao', 'quatro') - .1, q('06_revisao', 'cento') + .2, 400, 3000, .05); bell(q('06_revisao', 'cento') + .2, 81, .08, 1.8);
+    sweep(q('07_revisao', 'quatro') - .1, q('07_revisao', 'cento') + .2, 400, 3000, .05); bell(q('07_revisao', 'cento') + .2, 81, .08, 1.8);
     ['prefeitura', 'dpu', 'inss', 'outros'].forEach((w, i) => tick(q('07_mutirao', w) - .15, 2000 + i * 200, .08)); bell(q('07_mutirao', 'duzentos') - .3, 83, .08, 1.6);
-    ['assistencia', 'inscricao', 'orientacao', 'carteira', 'atendimento'].forEach((w, i) => tick(q('07b_mutirao_servicos', w) - .3, 2000 + i * 160, .09));
-    impact(q('10_lei2008', 'onze') - .2, .35);
-    ['van', 'computadores', 'notebooks', 'tablets'].forEach((w, i) => tick(q('11_liberdade', w) - .2, 2200 + i * 150, .08)); bell(q('11_liberdade', 'quinhentos') - .2, 83, .07, 1.5);
-    sweep(q('12_liberdade_numeros', 'atendimentos') - .3, q('12_liberdade_numeros', 'setecentos') + .5, 300, 3200, .05);
-    ['sede', 'camara'].forEach(w => whoosh(q('13_predios', w) - .4, .35, .14));
-    bell(q('14_rumo_certo', 'trinta') - .3, 81, .08, 1.6); tick(q('14_rumo_certo', 'bolsa') - .1, 2600, .08); bell(q('14_rumo_certo', 'investimento') - .3, 84, .07, 1.5);
-    ['deficiencia', 'doenca', 'dependente'].forEach(w => tick(q('15_res102', w) - .3, 2400, .1));
-    bell(q('16_escola', 'segunda') - .1, 83, .07, 1.4); tick(q('16_escola', 'duzentos') - .25, 2400, .08);
-    [['leis'], ['predios'], ['parcerias'], ['mutirao'], ['mil', 1]].forEach(([w, n], i) => bell(q('17_placar', w, n || 0) - .2, [74, 76, 78, 81, 83][i], .07, 1.3)); } });
+    ['assistencia', 'inscricao', 'orientacao', 'carteira', 'atendimento'].forEach((w, i) => tick(q('09_mutirao_servicos', w) - .3, 2000 + i * 160, .09));
+    impact(q('14_lei2008', 'onze') - .2, .35);
+    ['van', 'computadores', 'notebooks', 'tablets'].forEach((w, i) => tick(q('16_liberdade', w) - .2, 2200 + i * 150, .08)); bell(q('16_liberdade', 'quinhentos') - .2, 83, .07, 1.5);
+    sweep(q('16b_liberdade_numeros', 'atendimentos') - .3, q('16b_liberdade_numeros', 'setecentos') + .5, 300, 3200, .05);
+    ['sede', 'camara'].forEach(w => whoosh(q('19_predios', w) - .4, .35, .14));
+    bell(q('20_rumo_certo', 'trinta') - .3, 81, .08, 1.6); tick(q('20_rumo_certo', 'bolsa') - .1, 2600, .08); bell(q('20_rumo_certo', 'investimento') - .3, 84, .07, 1.5);
+    ['deficiencia', 'doenca', 'dependente'].forEach(w => tick(q('22_res102', w) - .3, 2400, .1));
+    bell(q('24_escola', 'segunda') - .1, 83, .07, 1.4); tick(q('24_escola', 'duzentos') - .25, 2400, .08);
+    [['leis'], ['predios'], ['parcerias'], ['mutirao'], ['mil', 1]].forEach(([w, n], i) => bell(q('26_placar', w, n || 0) - .2, [74, 76, 78, 81, 83][i], .07, 1.3)); } });

@@ -1,0 +1,15 @@
+{
+ "01_abertura": "ep5-itinerante:01_abertura",
+ "02_itinerante_cresce": "ep5-itinerante:02_itinerante_cresce",
+ "02b_itinerante_efetivos": "ep5-itinerante:02b_itinerante_efetivos",
+ "03_itinerante_total": "ep5-itinerante:03_itinerante_total",
+ "04_parcerias": "ep5-itinerante:07_parcerias",
+ "05_casados": "ep5-itinerante:08_casados",
+ "06_casados_edicoes": "ep5-itinerante:13_casados_edicoes",
+ "07_social": "ep6-comparativo:10_social",
+ "08_escola_kits": "ep5-itinerante:14_escola_kits",
+ "09_condege": "ep6-comparativo:10c_condege_legado",
+ "13_oleno_honra": "CLIPE:316.6:324.7",
+ "15_encerramento": "ep6-comparativo:11_encerramento",
+ "16_assinatura": "ep6-comparativo:12_assinatura"
+}
