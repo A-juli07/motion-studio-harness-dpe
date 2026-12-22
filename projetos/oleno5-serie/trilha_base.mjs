@@ -138,7 +138,7 @@ export function tocar(DIR, cfg) {
   CENAS.slice(1).forEach(k => whoosh(B[k] - .12, .5, .22));
   // efeitos nas palavras medidas
   // v5: efeito cuja fala/palavra não existe mais é pulado (aviso), em vez de derrubar a trilha
-  if (cfg.hits) { let falta = 0; const qs = (...a) => { try { return q(...a) } catch (e) { falta++; return NaN } };
+  if (cfg.hits) { let falta = 0; const qs = (...a) => { try { return q(...a) } catch (e) { falta++; if (process.env.OLENO_LISTA_FALTA) console.warn('  pulado:', a.join(' ')); return NaN } };
     const ms = Object.assign(Object.create(m), Object.fromEntries(['bell', 'tick', 'whoosh', 'impact', 'click', 'sweep'].filter(k => m[k]).map(k => [k, (t, ...r) => {
       if (!Number.isFinite(t) || (k === 'sweep' && !Number.isFinite(r[0]))) return; m[k](t, ...r) }])));
     cfg.hits({ q: qs, B, m: ms, TEMPO }); if (falta) console.warn('trilha: ' + falta + ' efeito(s) pulados (palavra não achada)'); }

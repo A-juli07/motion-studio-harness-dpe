@@ -1,21 +1,21 @@
 # Episódio 1 — 2023. v5 (18/12/2026). Uma fala por linha: <arquivo> | <texto>.
 01_ano | Dois mil e vinte e três. O primeiro ano da gestão do Defensor Público-Geral Oleno Inácio de Matos.
-02_orcamento | A Defensoria começou o ano com um orçamento de oitenta e um milhões de reais e terminou com noventa e seis vírgula sete milhões, quase todo executado.
+02_orcamento | A Defensoria começou o ano com um orçamento de noventa e um vírgula sete milhões de reais e terminou com noventa e oito vírgula dois milhões.
 03_jornalismo | Em janeiro, a Defensoria lançou o seu Prêmio de Jornalismo, para valorizar os profissionais da imprensa e incentivar reportagens sobre direitos humanos, cidadania, inclusão social e acesso à Justiça.
 04_lc329 | Em fevereiro, a Lei Complementar trezentos e vinte e nove atualizou a carreira de defensor: retirou a exigência de inscrição na OAB para o ingresso, instituiu o regime de plantão e previu o auxílio-saúde.
-05_posse_marco | Em março, novos defensores públicos tomaram posse.
+05_posse_marco | Em março, uma nova defensora pública tomou posse, para atuar em Pacaraima.
 06_revisao | Em abril, a Lei mil oitocentos e nove garantiu a revisão geral anual de cinco vírgula setenta e nove por cento aos servidores.
 07_maio_verde | Em maio, veio o primeiro Maio Verde da gestão: a programação anual que celebra o aniversário da Defensoria e o Dia Nacional da Defensora e do Defensor Público, em dezenove de maio, com cidadania, educação em direitos e acesso à justiça.
 08_casados_inicio | No Maio Verde, em Rorainópolis, começou a primeira edição da gestão do Enfim, Casados!
 09_casados_direitos | O casamento civil gratuito formaliza a união, dá segurança jurídica e protege os direitos da família.
-10_condege_eleicao | Também em maio, o Doutor Oleno foi eleito presidente do Conselho Nacional das Defensoras e Defensores Públicos-Gerais, o Condege.
 11_resolucoes | No mesmo semestre, três resoluções mudaram o dia a dia de quem trabalha na Defensoria: a regulamentação do plantão da capital, as condições especiais de trabalho para gestantes, lactantes e pais, e a criação da Comissão Permanente de Acessibilidade e Inclusão.
 12_liberdade | Em agosto, começaram os atendimentos do projeto Liberdade Conectada, em parceria com o Ministério da Justiça e Segurança Pública, para levar assistência jurídica e social às pessoas privadas de liberdade e às suas famílias.
 12b_liberdade_recurso | Com a Secretaria Nacional de Políticas Penais, o projeto contou com um milhão, seiscentos e vinte e dois mil reais para modernizar o atendimento nas unidades prisionais, comprar equipamentos e contratar uma equipe multidisciplinar.
 12c_liberdade_numeros | Só em dois mil e vinte e três, foram mais de mil e seiscentos atendimentos jurídicos na Penitenciária Agrícola de Monte Cristo e na Cadeia Pública Masculina de Boa Vista.
-13_posse_agosto | Em agosto, mais defensores públicos tomaram posse.
+13_posse_agosto | Em agosto, mais uma defensora pública tomou posse, para atuar em Rorainópolis.
+13b_redacao | Em outubro, o terceiro Concurso de Redação da Defensoria premiou estudantes que escreveram sobre os direitos da pessoa com deficiência.
 14_jornalismo_edicao | Em novembro, a primeira edição do Prêmio de Jornalismo foi entregue, com o tema: Onde há Defensoria, há justiça e cidadania, em cinco categorias: texto, áudio, vídeo, fotojornalismo e jornalismo universitário.
-15_escola | Em dezembro, nasceu o projeto DPE a Caminho da Escola, que arrecada e distribui kits escolares para crianças e adolescentes em situação de vulnerabilidade. Na primeira edição, foram duzentos kits.
+15_escola | Em dezembro, nasceu o projeto dê-pê-é a Caminho da Escola, que arrecada e distribui kits escolares para crianças e adolescentes em situação de vulnerabilidade. Na primeira edição, foram duzentos kits.
 16_casados_ano | E o Enfim, Casados! fechou o ano com quinhentos e setenta e dois casais: em Rorainópolis, em Boa Vista, em São João da Baliza e, em dezembro, na primeira edição Sem Fronteiras, para casais migrantes.
 17_papai_noel | No Natal, a Defensoria aderiu à campanha Papai Noel dos Correios, adotando cartinhas de crianças.
 18_placar | Dois mil e vinte e três em resumo: uma lei complementar, a primeira revisão salarial da gestão, três resoluções, quinhentos e setenta e dois casamentos e mais de mil e seiscentos atendimentos no sistema prisional.

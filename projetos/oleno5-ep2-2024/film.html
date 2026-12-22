@@ -26,7 +26,7 @@ body{font-family:var(--ui);color:var(--papel);-webkit-font-smoothing:antialiased
 </style><link rel="stylesheet" href="../oleno5-serie/v5.css">
 </head>
 <body><div id="stage"></div>
-<div style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0"><img src="fotos/ale_homenagem.jpg"><img src="fotos/amar_casal.jpg"><img src="fotos/camara_fachada.jpg"><img src="fotos/camara_inauguracao.jpg"><img src="fotos/carreta.jpg"><img src="fotos/casados_publico.jpg"><img src="fotos/condege_conv.jpg"><img src="fotos/condege_entrevista.jpg"><img src="fotos/condege_rr_a.jpg"><img src="fotos/condege_rr_b.jpg"><img src="fotos/escola_entrega.jpg"><img src="fotos/liberdade_equipe.jpg"><img src="fotos/liberdade_reuniao.jpg"><img src="fotos/meu_pai_2024.jpg"><img src="fotos/mutirao_atendimento.jpg"><img src="fotos/mutirao_equipe.jpg"><img src="fotos/mutirao_mascote.jpg"><img src="fotos/mutirao_v5.jpg"><img src="fotos/papai_noel.jpg"><img src="fotos/prisional_mesa.jpg"><img src="fotos/receita_caixas.jpg"><img src="fotos/receita_calcados.jpg"><img src="fotos/receita_caminhonete.jpg"><img src="fotos/receita_entrega.jpg"><img src="fotos/receita_reuniao.jpg"><img src="fotos/receita_rf.jpg"><img src="fotos/rumo_grupo.jpg"><img src="fotos/rumo_jovens.jpg"><img src="fotos/rumo_roda.jpg"><img src="fotos/sede_projeto.jpg"><img src="fotos/selo_2024_cert.jpg"><img src="fotos/selo_2024_equipe.jpg"><img src="fotos/site_apresentacao.jpg"><img src="fotos/site_notebook.jpg"><img src="fotos/site_novo.jpg"><img src="fotos/solidaria_2024.jpg"><img src="fotos/solidaria_2024_b.jpg"></div>
+<div style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0"><img src="fotos/ale_homenagem.jpg"><img src="fotos/amar_casal.jpg"><img src="fotos/camara_fachada.jpg"><img src="fotos/camara_inauguracao.jpg"><img src="fotos/carreta.jpg"><img src="fotos/casados_publico.jpg"><img src="fotos/condege_conv.jpg"><img src="fotos/condege_entrevista.jpg"><img src="fotos/condege_rr_a.jpg"><img src="fotos/condege_rr_b.jpg"><img src="fotos/escola_entrega.jpg"><img src="fotos/liberdade_2024.jpg"><img src="fotos/liberdade_equipe.jpg"><img src="fotos/liberdade_reuniao.jpg"><img src="fotos/meu_pai_2024.jpg"><img src="fotos/mutirao_2024_c.jpg"><img src="fotos/mutirao_2024_d.jpg"><img src="fotos/mutirao_atendimento.jpg"><img src="fotos/mutirao_equipe.jpg"><img src="fotos/mutirao_mascote.jpg"><img src="fotos/mutirao_v5.jpg"><img src="fotos/papai_noel.jpg"><img src="fotos/prisional_mesa.jpg"><img src="fotos/receita_caixas.jpg"><img src="fotos/receita_calcados.jpg"><img src="fotos/receita_caminhonete.jpg"><img src="fotos/receita_entrega.jpg"><img src="fotos/receita_reuniao.jpg"><img src="fotos/receita_rf.jpg"><img src="fotos/redacao_2024.jpg"><img src="fotos/rumo_grupo.jpg"><img src="fotos/rumo_jovens.jpg"><img src="fotos/rumo_roda.jpg"><img src="fotos/sede_projeto.jpg"><img src="fotos/selo_2024_cert.jpg"><img src="fotos/selo_2024_equipe.jpg"><img src="fotos/site_apresentacao.jpg"><img src="fotos/site_notebook.jpg"><img src="fotos/site_novo.jpg"><img src="fotos/solidaria_2024.jpg"><img src="fotos/solidaria_2024_b.jpg"><img src="fotos/solidaria_2024_c.jpg"><img src="fotos/solidaria_2024_d.jpg"></div>
 <div style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0"><img src="fotos/ale_homenagem.jpg"><img src="fotos/receita_reuniao.jpg"><img src="fotos/mutirao_atendimento.jpg"><img src="fotos/camara_inauguracao.jpg"><img src="fotos/liberdade_equipe.jpg"><img src="fotos/sede_projeto.jpg"><img src="fotos/escola_entrega.jpg"><img src="fotos/mutirao_mascote.jpg"><img src="fotos/camara_fachada.jpg"><img src="fotos/receita_entrega.jpg"><img src="fotos/receita_calcados.jpg"><img src="fotos/mutirao_equipe.jpg"><img src="fotos/rumo_grupo.jpg"><img src="fotos/rumo_jovens.jpg"><img src="fotos/rumo_roda.jpg"></div>
 <svg id="regua" viewBox="0 0 1920 1080"></svg>
 <script src="dados.js"></script>
@@ -74,31 +74,31 @@ const MODO_FILME=window.MODO_FILME||{};
   H(sc,`<div class="foto" style="left:420px;top:-80px;width:1920px;height:1280px;background-image:url(fotos/ale_homenagem.jpg);background-position:50% 30%"></div>
   <div class="abs" style="inset:0;background:linear-gradient(90deg,rgba(11,77,53,1) 0%,rgba(11,77,53,.96) 24%,rgba(11,77,53,.55) 40%,rgba(11,77,53,.05) 56%)"></div>
   <div class="abs t num ano" style="left:110px;top:150px;font-size:280px;color:var(--papel)">${['2','0','2','4'].map(mk).join('')}</div>
-  <div class="abs t sub" style="left:118px;top:470px;font-size:78px">${mk('O ano da')} <em>${mk('estrutura')}</em></div>
+  <div class="abs t sub" style="left:118px;top:470px;font-size:78px">${mk('O ano da')} <em>${mk('expansão')}</em></div>
   <div class="abs cap legenda" style="left:118px;top:820px;width:640px">Menção honrosa da Assembleia Legislativa à Defensoria pelos 24 anos de atuação · 23/05/2024</div>`);
   const foto=$(sc,'.foto'),dg=$$(sc,'.ano .mk'),sub=$$(sc,'.sub .mk'),leg=$(sc,'.legenda');
   const ws=['dois','mil','vinte','quatro'];
   F[f]=lt=>{entrada(sc,lt,'circ');const z=L(1.04,1.12,C(lt/6));T(foto,`scale(${z}) translateX(${-lt*6}px)`);
     dg.forEach((e,i)=>rev(e,P(lt,qf(f,ws[i])-.12,.55),120));
-    rev(sub[0],P(lt,qf(f,'ano')-.15,.6),130);rev(sub[1],P(lt,qf(f,'estrutura')-.15,.6),130);O(leg,E.o3(P(lt,qf(f,'estrutura')+.3,.6))*.95)};})();
+    rev(sub[0],P(lt,qf(f,'ano')-.15,.6),130);rev(sub[1],P(lt,qf(f,'expansao')-.15,.6),130);O(leg,E.o3(P(lt,qf(f,'expansao')+.3,.6))*.95)};})();
 
 // ======================= 02 · orçamento =======================
 (()=>{const f='02_orcamento',sc=S[f],K=11.5,X0=160;selo(sc,1180,-160,1100,.32);
   H(sc,`<div class="abs" style="left:${X0}px;top:120px"><div class="k">${mk('Orçamento da Defensoria')}</div>
     <div class="t" style="font-size:84px;margin-top:14px">${mk('2024, do início')}<br>${mk('<em>ao fim do ano</em>')}</div></div>
-  ${[['Orçamento inicial',95.343],['Orçamento final',111.343]].map(([n,v],i)=>`
+  ${[['Orçamento inicial',98.343],['Orçamento final',113.869]].map(([n,v],i)=>`
    <div class="abs lin${i}" style="left:${X0}px;top:${500+i*190}px">
     <div class="d" style="font-size:26px;letter-spacing:.06em;text-transform:uppercase;color:rgba(242,239,230,.75)">${n}</div>
     <div class="abs barra" style="left:0;top:50px;height:64px;width:${v*K}px;border-radius:4px;background:${i?'var(--acento)':'rgba(242,239,230,.85)'};transform-origin:0 50%"></div>
     <div class="abs num val" style="left:${v*K+28}px;top:46px;font-size:60px;white-space:nowrap;color:var(--ouro)">R$ 0,0 mi</div></div>`).join('')}
-  <div class="abs pill exec" style="left:${X0+111.343*K-280}px;top:390px">99,97% executado</div>
-  <div class="abs cap" style="left:${X0}px;top:900px">Fonte: execução orçamentária da DPE-RR, exercício 2024</div>`);
+  <div class="abs pill exec" style="left:${X0+113.869*K-280}px;top:390px">+15,79% no ano</div>
+  <div class="abs cap" style="left:${X0}px;top:900px">Fonte: SEPLAN-RR, Relatório de Avaliação do PPA 2024–2027, exercício 2024 · dotação sem o Fundo Especial</div>`);
   const kk=$(sc,'.k .mk'),tt=$$(sc,'.t .mk'),ls=[0,1].map(i=>({b:$(sc,`.lin${i} .barra`),v:$(sc,`.lin${i} .val`),l:$(sc,`.lin${i} .d`)})),exe=$(sc,'.exec'),cap=$(sc,'.cap');
-  const alvo=[95.343,111.343];
+  const alvo=[98.343,113.869];
   F[f]=lt=>{entrada(sc,lt,'dir');rev(kk,P(lt,-.45,.6),130);tt.forEach((e,i)=>rev(e,P(lt,-.35+i*.3,.7),130));
     const ts=[qf(f,'noventa'),qf(f,'cento')];
     ls.forEach((o,i)=>{const p=E.o3(P(lt,ts[i]-.3,1.6));O(o.l,E.o3(P(lt,ts[i]-.6,.4)));T(o.b,`scaleX(${p})`);O(o.v,p>0?1:0);o.v.textContent='R$ '+fmt(alvo[i]*p,1)+' mi';T(o.v,`translateX(${(p-1)*alvo[i]*K}px)`)});
-    pop(exe,lt,qf(f,'executado'));O(cap,E.o3(P(lt,ts[0],.6))*.95)};})();
+    pop(exe,lt,qf(f,'nove'));O(cap,E.o3(P(lt,ts[0],.6))*.95)};})();
 
 // ======================= 03 · Receita Cidadã =======================
 (()=>{const f='03_receita',sc=S[f];
@@ -159,7 +159,7 @@ const MODO_FILME=window.MODO_FILME||{};
 
 // ======================= 06 · revisão =======================
 (()=>{const f='07_revisao',sc=S[f];selo(sc,1100,-120,1050,.3);
-  H(sc,`<div class="abs" style="left:140px;top:150px"><div class="k">${mk('Revisão geral anual')}</div></div>
+  H(sc,`<div class="abs" style="left:140px;top:150px"><div class="k">${mk('Revisão geral anual')} · remuneração dos servidores</div></div>
   <div class="abs num big" style="left:120px;top:250px;font-size:300px;line-height:1;letter-spacing:-.03em;color:var(--ouro)">0,00%</div>
   <div class="abs lei" style="left:140px;top:610px"><div class="t" style="font-size:52px">Lei nº 1.979</div><div class="d" style="margin-top:6px">25 de abril de 2024</div></div>
   <div class="abs hist" style="left:140px;top:800px;display:flex;gap:18px;align-items:center"><span class="chip" style="margin:0">2023 · 5,79%</span><span class="pill">2024 · 4,62%</span></div>`);
@@ -217,7 +217,7 @@ const MODO_FILME=window.MODO_FILME||{};
 
 // ======================= 12 · números do Liberdade =======================
 (()=>{const f='16b_liberdade_numeros',sc=S[f],K=0.34;
-  H(sc,`<div class="foto fp" style="left:1080px;top:0;width:840px;height:1080px;background-image:url(fotos/liberdade_equipe.jpg);background-position:62% 45%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%);mask-image:linear-gradient(90deg,transparent 0,#000 30%)"></div>
+  H(sc,`<div class="foto fp" style="left:1080px;top:0;width:840px;height:1080px;background-image:url(fotos/liberdade_2024.jpg);background-position:50% 45%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%);mask-image:linear-gradient(90deg,transparent 0,#000 30%)"></div>
   <div class="abs" style="left:130px;top:150px"><div class="k">${mk('Liberdade Conectada · 2024')}</div></div>
   <div class="abs num big" style="left:110px;top:220px;font-size:280px;line-height:1;letter-spacing:-.03em;color:var(--ouro)">0</div>
   <div class="abs t lab" style="left:130px;top:520px;font-size:56px">${mk('atendimentos jurídicos')}</div>
@@ -300,36 +300,31 @@ const MODO_FILME=window.MODO_FILME||{};
 
 
 // ======================= v5: cenas novas =======================
-v5lista('05_caminhao',{foto:['receita_rf','50% 40%'],k:'Receita Cidadã · o caminhão-baú',t:['Receita','<em>por Elas</em>'],fs:96,
-  itens:[['Ação nacional da Receita Federal','','acao'],['Defensoria Especializada da Mulher','','mulher'],['Pertences de quem sai de casa','por causa da violência','pertences'],['Doações para os abrigos','','abrigos']]});
-v5cena('06_condege_convenio',{lay:'cards',fotos:[['condege_conv','50% 0%']],cw:560,chh:760,k:'Abril de 2024 · Condege',t:['Convênio com','o <em>Condege</em>'],tw:['convenio','condege'],w:820,
-  num:{v:50,pre:'R$ ',suf:' mil',l:'por ano para manter o conselho',w0:'cinquenta',w1:'ano',fs:130}});
-v5cena('08_mutirao',{fotos:[['mutirao_v5','45% 40%']],k:'Maio Verde · Inclusão',t:['1º Mutirão','da <em>Inclusão</em>'],tw:['mutirao','inclusao'],
+// 05_caminhao: saiu de 2024 em 18/12 (o caminhão chegou em 04/12/2025); a cena está no ep3 como 26b_caminhao
+v5cena('08_mutirao',{lay:'cards',fotos:[['mutirao_v5','45% 40%'],['mutirao_2024_c','50% 40%','cerca'],['mutirao_2024_d','62% 45%','atendimentos']],ps:[[990,90,-2.5,600,420],[1470,330,2,400,330],[1040,560,1.5,470,360]],k:'Maio Verde · Inclusão',t:['1º Mutirão','da <em>Inclusão</em>'],tw:['mutirao','inclusao'],
   num:{v:250,pre:'≈ ',l:'atendimentos em um só dia',w0:'duzentos',w1:'cinquenta',fs:140}});
-v5cena('10_condege_reuniao',{lay:'cards',fotos:[['condege_rr_a','50% 40%'],['condege_rr_b','50% 45%','defensores']],k:'Maio de 2024 · Boa Vista',t:['O Condege','em <em>Roraima</em>'],tw:['condege','roraima'],w:820,
-  d:'Defensoras e defensores públicos-gerais de todo o país',dw:'defensores'});
-v5cena('11_plano_nacional',{k:'Com o Ministério da Justiça',t:['Defensoria em','<em>Todos os Cantos</em>'],fs:84,tw:['defensoria','cantos'],w:700,
-  d:'Plano Nacional para levar a Defensoria a lugares sem atendimento',dw:'levar',clip:['c_plano',180,'plano',1],cx:860,cy:330,cwid:960,chei:421});
-v5cena('11b_rio_grande',{k:'2024 · enchentes',t:['Rio Grande','<em>do Sul</em>'],fs:96,tw:['rio','sul'],w:700,
-  d:'O Condege une as Defensorias do país numa ação nacional de apoio',dw:'uniu',clip:['c_rs',90,'enchentes',.8],cx:860,cy:330,cwid:960,chei:404});
-v5cena('12_solidaria',{lay:'cards',fotos:[['solidaria_2024','50% 30%'],['solidaria_2024_b','50% 50%','atendimentos']],cw:600,chh:600,k:'Maio Verde · Boa Vista',t:['Defensoria','<em>Solidária</em>'],tw:['defensoria','solidaria'],w:820,
+v5cena('12_solidaria',{lay:'cards',fotos:[['solidaria_2024','50% 30%'],['solidaria_2024_c','50% 45%','associacao'],['solidaria_2024_b','50% 50%','atendimentos'],['solidaria_2024_d','50% 40%','populacao']],ps:[[990,90,-2.5,470,430],[1430,140,2,440,400],[1010,540,1.5,450,400],[1440,560,-2,430,390]],k:'Maio Verde · Boa Vista',t:['Defensoria','<em>Solidária</em>'],tw:['defensoria','solidaria'],w:820,
   d:'A ação que fecha o mês da Defensoria: a equipe inteira, com a Associação dos Defensores, num dia de atendimentos',dw:'equipe'});
 v5cena('13_site',{lay:'cards',fotos:[['site_novo','50% 0%'],['site_notebook','50% 50%','moderno'],['site_apresentacao','50% 40%','libras']],k:'3 de julho de 2024',t:['Site','<em>novo</em>'],fs:120,tw:['site','novo'],w:800,
   chips:[['Moderno','moderno'],['Fácil de usar','facil'],['Acessibilidade em Libras','libras'],['Novos recursos','recursos'],['Programa Nacional de Transparência Pública','transparencia']]});
 v5dcl('14b_dcl');
 v5carreta('15_carreta');
+v5cena('16c_posse',{k:'Agosto de 2024',t:['Nova','<em>defensora pública</em>'],fs:110,tw:['nova','defensora'],w:1100,
+  num:{v:1,l:'nova defensora pública toma posse',w0:'uma',w1:'posse',fs:220}});
 v5cena('17_meu_pai',{fotos:[['meu_pai_2024','50% 30%']],k:'Agosto de 2024',t:['Meu Pai','<em>Tem Nome</em>'],fs:110,tw:['meu','nome'],
   d:'Reconhecimento de paternidade para quem nunca teve o nome do pai no registro',dw:'reconhecimento'});
-v5cena('18_reeleicao',{selo:[1150,-160,1050,.28],k:'Atuação nacional',t:['Reeleito','para a presidência do <em>Condege</em>'],fs:90,tw:['reeleito','presidencia'],w:1500,
-  num:{v:2,suf:'º mandato',l:'2024–2025',w0:'reeleito',w1:'condege',fs:170}});
 v5anoCasados('21_casados_ano',1,{w0:'trezentos',w1:'nove',fotos:[['casados_publico','50% 50%'],['amar_casal','50% 30%','toda'],['prisional_mesa','45% 50%','direito']],
   rows:[['Boa Vista','2ª edição',252,'boa'],['Caracaraí','',60,'caracarai'],['Toda Forma de Amar','1ª edição',3,'toda'],['Direito de Amar','Cadeia Pública 19 + PAMC 35',54,'direito']]});
 v5cena('23_selo',{lay:'cards',fotos:[['selo_2024_cert','50% 50%'],['selo_2024_equipe','50% 40%','reconhecida']],k:'Transparência · 2024',t:['Selo','<em>Diamante</em>'],fs:130,tw:['selo','diamante'],w:820,
-  d:'Programa Nacional de Transparência Pública',dw:'qualidade'});
+  d:'Certificação máxima do Programa Nacional de Transparência Pública · Atricon',dw:'certificacao'});
 v5cena('25_papai_noel',{fotos:[['papai_noel','60% 40%']],k:'Natal de 2024',t:['Papai Noel','<em>dos Correios</em>'],fs:104,tw:['papai','correios'],
   chips:[['Bicicletas','bicicletas'],['Uma beliche','beliche'],['Presentes das cartinhas','presentes']]});
 v5placar('26_placar','2024',[['2','leis','leis'],['2','prédios inaugurados','predios'],['1','Receita Cidadã','receita'],['1','site novo','site'],['1','Carreta dos Direitos','carreta'],['1º','Mutirão da Inclusão','mutirao'],['Selo','Diamante de Transparência','selo'],['4.736','atendimentos no sistema prisional',['mil',1]]]);
 v5atend('27_atendimentos',2024,{v:201,pre:'+ ',suf:' mil',w0:'duzentos',w1:'mil'});
+v5cena('23b_selo_nota',{selo:[1150,-160,1050,.28],k:'Transparência · 2024',t:['A maior nota','de <em>Roraima</em>'],fs:100,tw:['maior','roraima'],w:1100,
+  num:{v:98.49,dec:2,suf:'%',w0:'noventa',w1:'cento',l:'1º lugar entre 34 órgãos'},chips:[['Em 2023: 45,75%',['quarenta',1]]],pill:['Mais que dobrou em um ano','dobrou']});
+v5cena('23c_redacao',{lay:'cards',cw:820,chh:547,fotos:[['redacao_2024','50% 40%']],k:'Dezembro de 2024 · Educação em direitos',t:['Concurso','de <em>Redação</em>'],fs:110,tw:['concurso','redacao'],w:820,
+  d:'Tema: a Defensoria e os direitos da população em situação de rua',dw:'tema',pill:['4ª edição','quarto'],chips:[['Estudantes','estudantes'],['Professores','professores']]});
 // ======================= régua do tempo (sobre todas as cenas) =======================
 const RG=document.getElementById('regua');
 const X0=150,X1=1390,X2=1780,Y=1006,MW=(X1-X0)/12;
@@ -348,7 +343,7 @@ RG.innerHTML=`<g class="rg">
 const rg=RG.querySelector('.rg'),prog=RG.querySelector('.prog'),mkr=RG.querySelector('.mk2'),mt=RG.querySelector('.mt'),mtg=RG.querySelector('.mtg'),halo=RG.querySelector('.halo'),mls=[...RG.querySelectorAll('.ml')],yls=[...RG.querySelectorAll('.yl')];
 // chaves: [instante, x, rótulo]. Nas cenas de mês novo o marcador anda ANTES do corte e a cena nasce dele.
 const qq=(f,w,n)=>q(f,w,n||0),AN=1.0;
-const KR=[[qq('01_ano','estrutura'),mx(0),'JAN'],[qq('02_orcamento','comecou'),mx(0),'JAN'],[qq('02_orcamento','fechou'),mx(11),'DEZ'],[B['03_receita']-AN,mx(0),'JAN'],[B['04_receita_doacoes'],null,''],[B['06_condege_convenio']-AN,mx(3),'ABR'],[B['08_mutirao']-AN,mx(4),'MAI'],[B['12_solidaria'],null,''],[B['13_site']-AN,mx(6),'JUL'],[B['16_liberdade'],null,''],[B['17_meu_pai']-AN,mx(7),'AGO'],[B['18_reeleicao'],null,''],[B['19_predios']-AN,mx(8),'SET'],[qq('19_predios','outubro'),mx(9),'OUT'],[B['21_casados_ano'],null,''],[B['22_res102']-AN,mx(10),'NOV'],[B['24_escola']-AN,mx(11),'DEZ'],[qq('26_placar','resumo'),mx(11),'DEZ']];
+const KR=[[qq('01_ano','expansao'),mx(0),'JAN'],[qq('02_orcamento','comecou'),mx(0),'JAN'],[qq('02_orcamento','fechou'),mx(11),'DEZ'],[B['03_receita']-AN,mx(0),'JAN'],[B['04_receita_doacoes'],null,''],[B['07_revisao']-AN,mx(3),'ABR'],[B['08_mutirao']-AN,mx(4),'MAI'],[B['12_solidaria'],null,''],[B['13_site']-AN,mx(6),'JUL'],[B['16_liberdade'],null,''],[B['16c_posse']-AN,mx(7),'AGO'],[B['19_predios']-AN,mx(8),'SET'],[qq('19_predios','outubro'),mx(9),'OUT'],[B['21_casados_ano'],null,''],[B['22_res102']-AN,mx(10),'NOV'],[B['23c_redacao']-AN,mx(11),'DEZ'],[qq('26_placar','resumo'),mx(11),'DEZ']];
 function posAt(t){let i=-1;for(let j=0;j<KR.length;j++){if(t>=KR[j][0])i=j}
   let cx=mx(0),op=0,lab='',ta=-9;
   if(i>=0){const [tk,xk,lk]=KR[i];let px=mx(0);for(let j=i-1;j>=0;j--){if(KR[j][1]!=null){px=KR[j][1];break}}

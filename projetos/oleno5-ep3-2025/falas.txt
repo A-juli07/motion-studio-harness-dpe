@@ -1,6 +1,6 @@
 # Episódio 3 — 2025. v5 (18/12/2026). Uma fala por linha: <arquivo> | <texto>.
 01_ano | Dois mil e vinte e cinco. O ano do Jubileu de Prata da Defensoria.
-02_orcamento | O orçamento começou o ano em cento e dois vírgula cinco milhões de reais e fechou em cento e vinte e dois vírgula cinco milhões, quase todo executado.
+02_orcamento | O orçamento começou o ano em cento e doze vírgula cinco milhões de reais e fechou em cerca de cento e vinte e dois vírgula nove milhões.
 03_adm_superior | No dia dois de janeiro, tomou posse a nova Administração Superior, para o biênio dois mil e vinte e cinco, dois mil e vinte e sete.
 04_posse | Em fevereiro, três novos defensores públicos tomaram posse, para chefiar as Defensorias de São Luiz do Anauá, Pacaraima e Rorainópolis.
 05_carreta_ano | Ao longo do ano, a Carreta dos Direitos esteve em nove semanas de ação, em bairros como Nova Cidade, Pedra Pintada, Cruviana e Pintolândia, com cerca de mil e duzentos atendimentos.
@@ -8,27 +8,26 @@
 07_existir | Também em abril, nos dias catorze e quinze, o projeto Direito de Existir começou a garantir, de graça, documentos a quem nunca teve: registro tardio, certidões, identidade e CPF.
 08_existir_servicos | O projeto combate o sub-registro civil e a invisibilidade de quem não tem documento. Também corrige e restaura registros, resolve registros em duplicidade, altera nome e emite a Carteira de Identidade Nacional.
 09_mutirao_indigena | Ainda em abril, nos dias vinte e oito e vinte e nove, o primeiro Mutirão Interinstitucional para presos e presas indígenas atendeu pessoas de diferentes etnias na Penitenciária Agrícola de Monte Cristo.
-10_revisao | Em maio, a Lei dois mil e duzentos garantiu a revisão anual de quatro vírgula oitenta e três por cento.
+10_revisao | Em maio, a Lei dois mil e duzentos garantiu a revisão geral anual de quatro vírgula oitenta e três por cento na remuneração dos servidores.
 11_res109 | No mesmo mês, uma resolução criou a avaliação de desempenho para a progressão dos servidores efetivos.
 12_solidaria | No fim de maio, a Defensoria Solidária, a ação que fecha o Maio Verde, fez cerca de três mil duzentos e noventa atendimentos em um só dia, no Centro Universitário Estácio da Amazônia.
 13_mutirao | Em junho, o segundo Mutirão da Inclusão fez oitocentos e quarenta e sete atendimentos em dois dias, para quatrocentas e noventa pessoas.
 13b_mutirao_total | Somadas as duas edições, foram cerca de mil e noventa e sete atendimentos.
-14_condege_sede | Ainda em junho, o Condege inaugurou a sua sede definitiva, em Brasília.
-14b_oleno_sede | [trecho do vídeo do Condege, voz do Dr. Oleno, 305.4:316.55 s]
-15_cem_milhoes | E o Defensoria em Todos os Cantos anunciou mais de cem milhões de reais para ampliar o acesso à justiça.
 16_carreira_risco | No mesmo ano, uma conquista nacional: a Lei quinze mil cento e trinta e quatro garantiu que defensoras e defensores públicos passassem a ser carreira de risco.
 17_previdenciario | Em agosto, começou o Mutirão Previdenciário, com o INSS, levando aposentadorias, BPC e outros benefícios a São João da Baliza e a Caroebe.
 17b_prev_servicos | Quem mora longe da capital resolve ali mesmo: salário-maternidade, pensão por morte, benefício por incapacidade, extratos e desbloqueio de benefícios.
 18_meu_pai | No dia dezesseis de agosto, o Meu Pai Tem Nome fechou duzentos e trinta e sete acordos de reconhecimento de paternidade e maternidade, beneficiando cerca de novecentas e sessenta pessoas.
-19_doblo | Em setembro, o Doblô recebido da Receita foi doado ao COEDE.
+19_doblo | Em setembro, a Defensoria entregou ao COEDE o Doblô recebido da Receita Federal, reformado e regularizado, para fortalecer a fiscalização, a acessibilidade e a defesa dos direitos das pessoas com deficiência.
 20_existir_rorainopolis | Em outubro, o Direito de Existir chegou a Rorainópolis.
 21_liberdade | No sistema prisional, o Liberdade Conectada passou de cinco mil e quinhentos atendimentos jurídicos no ano.
 22_casados_ano | No Enfim, Casados!, foram cerca de quinhentos e quarenta casais, em sete cerimônias, de Boa Vista a Rorainópolis.
 23_corrida | Em novembro, a sexta Corrida da Defensoria Pública reuniu setecentos corredores no Canarinho, e a Corrida Kids, duzentas crianças.
-24_selo | E, pelo segundo ano seguido, a Defensoria recebeu o Selo Diamante, o nível mais alto do Programa Nacional de Transparência Pública.
+24_selo | E, pelo segundo ano seguido, a Defensoria conquistou o Selo Diamante, com noventa e sete vírgula oitenta e dois por cento e todos os critérios essenciais cumpridos: de novo, a maior nota de Roraima.
+24b_selo_pais | No país, foi uma das dezessete Defensorias estaduais com o Selo Diamante em dois mil e vinte e cinco.
+24c_redacao | Em novembro, o quinto Concurso de Redação, da Escola Superior da Defensoria, premiou estudantes e professores orientadores.
 25_premio | Em dezembro, o segundo Prêmio de Jornalismo celebrou o Jubileu de Prata da Defensoria e criou o Grande Prêmio Defensorial.
-26_escola | E o DPE a Caminho da Escola chegou à terceira edição, com trezentos kits.
+26_escola | E o dê-pê-é a Caminho da Escola chegou à terceira edição, com trezentos kits.
+26b_caminhao | Em dezembro, a Receita Federal entregou à Defensoria um caminhão-baú, pela ação nacional Receita por Elas. Ele apoia a Defensoria Especializada da Mulher: leva os pertences de quem precisa sair de casa por causa da violência e as doações para os abrigos.
 27_papai_noel | E o Papai Noel dos Correios, pelo terceiro ano: os presentes saíram da Defensoria em caminhonetes e foram entregues na agência dos Correios.
-28_condege_fim | No fim de dois mil e vinte e cinco, o Doutor Oleno encerrou os dois mandatos à frente do Condege.
 29_placar | Dois mil e vinte e cinco em resumo: três novos defensores, um novo prédio, o Direito de Existir, o Mutirão Previdenciário, mais de três mil atendimentos na Defensoria Solidária e a revisão de quatro vírgula oitenta e três por cento.
 30_atendimentos | Ao todo, duzentos e trinta e um mil, setecentos e quarenta e nove atendimentos: o maior volume da série.

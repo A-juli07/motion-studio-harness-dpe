@@ -26,7 +26,7 @@ body{font-family:var(--ui);color:var(--papel);-webkit-font-smoothing:antialiased
 </style><link rel="stylesheet" href="../oleno5-serie/v5.css">
 </head>
 <body><div id="stage"></div>
-<div style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0"><img src="fotos/casados_palco.jpg"><img src="fotos/casados_publico.jpg"><img src="fotos/condege_entrevista.jpg"><img src="fotos/entrevista.jpg"><img src="fotos/equipe.jpg"><img src="fotos/escola_2ed.jpg"><img src="fotos/fronteiras_aliancas.jpg"><img src="fotos/fronteiras_ginasio.jpg"><img src="fotos/grupo.jpg"><img src="fotos/grupo_blur.jpg"><img src="fotos/liberdade_equipe.jpg"><img src="fotos/liberdade_reuniao.jpg"><img src="fotos/maio_verde.jpg"><img src="fotos/mesa.jpg"><img src="fotos/mesa_blur.jpg"><img src="fotos/papai_noel.jpg"><img src="fotos/posse_agosto.jpg"><img src="fotos/posse_marco.jpg"><img src="fotos/premio_dupla.jpg"><img src="fotos/premio_vencedores.jpg"><img src="fotos/termo.jpg"></div>
+<div style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0"><img src="fotos/casados_palco.jpg"><img src="fotos/casados_publico.jpg"><img src="fotos/condege_entrevista.jpg"><img src="fotos/entrevista.jpg"><img src="fotos/equipe.jpg"><img src="fotos/escola_2ed.jpg"><img src="fotos/escola_kits.jpg"><img src="fotos/fronteiras_aliancas.jpg"><img src="fotos/fronteiras_ginasio.jpg"><img src="fotos/grupo.jpg"><img src="fotos/grupo_blur.jpg"><img src="fotos/liberdade_equipe.jpg"><img src="fotos/liberdade_reuniao.jpg"><img src="fotos/maio_verde.jpg"><img src="fotos/mesa.jpg"><img src="fotos/mesa_blur.jpg"><img src="fotos/papai_noel.jpg"><img src="fotos/posse_agosto.jpg"><img src="fotos/posse_marco.jpg"><img src="fotos/premio_1ed_grupo.jpg"><img src="fotos/premio_dupla.jpg"><img src="fotos/premio_vencedores.jpg"><img src="fotos/redacao_2023.jpg"><img src="fotos/termo.jpg"></div>
 <div style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0"><img src="fotos/termo.jpg"><img src="fotos/equipe.jpg"><img src="fotos/entrevista.jpg"><img src="fotos/grupo_blur.jpg"><img src="fotos/condege_entrevista.jpg"><img src="fotos/liberdade_equipe.jpg"><img src="fotos/premio_vencedores.jpg"><img src="fotos/premio_dupla.jpg"><img src="fotos/liberdade_reuniao.jpg"><img src="img/logo-liberdade-conectada.png"></div>
 <svg id="regua" viewBox="0 0 1920 1080"></svg>
 <script src="dados.js"></script>
@@ -88,19 +88,19 @@ const MODO_FILME=window.MODO_FILME||{};
 (()=>{const f='02_orcamento',sc=S[f],K=13.4,X0=160;
   const sl=selo(sc,1180,-160,1100,.32);H(sc,`<div class="abs" style="left:${X0}px;top:120px"><div class="k">${mk('Orçamento da Defensoria')}</div>
     <div class="t" style="font-size:84px;margin-top:14px">${mk('2023, do início')}<br>${mk('<em>ao fim do ano</em>')}</div></div>
-  ${[['Orçamento inicial',81.018],['Orçamento final',96.729]].map(([n,v],i)=>`
+  ${[['Orçamento inicial',91.729],['Orçamento final',98.198]].map(([n,v],i)=>`
    <div class="abs lin${i}" style="left:${X0}px;top:${500+i*190}px">
     <div class="d" style="font-size:26px;letter-spacing:.06em;text-transform:uppercase;color:rgba(242,239,230,.6)">${n}</div>
     <div class="abs barra" style="left:0;top:50px;height:64px;width:${v*K}px;border-radius:4px;background:${i?'var(--acento)':'rgba(242,239,230,.85)'};transform-origin:0 50%"></div>
     <div class="abs num val" style="left:${v*K+28}px;top:46px;font-size:60px;white-space:nowrap;color:var(--ouro)">R$ 0,0 mi</div></div>`).join('')}
-  <div class="abs pill exec" style="left:${X0+96.729*K-280}px;top:390px">99,99% executado</div>
-  <div class="abs cap" style="left:${X0}px;top:900px">Fonte: execução orçamentária da DPE-RR, exercício 2023</div>`);
+  <div class="abs pill exec" style="left:${X0+98.198*K-280}px;top:390px">+7,05% no ano</div>
+  <div class="abs cap" style="left:${X0}px;top:900px">Fonte: Relatório de Gestão e Prestação de Contas da DPE-RR 2023 · dotação sem o Fundo Especial</div>`);
   const kk=$(sc,'.k .mk'),tt=$$(sc,'.t .mk'),ls=[0,1].map(i=>({b:$(sc,`.lin${i} .barra`),v:$(sc,`.lin${i} .val`),l:$(sc,`.lin${i} .d`)})),exe=$(sc,'.exec'),cap=$(sc,'.cap');
-  const alvo=[81.018,96.729];
+  const alvo=[91.729,98.198];
   F[f]=lt=>{entrada(sc,lt,'dir');rev(kk,P(lt,-.45,.6),130);tt.forEach((e,i)=>rev(e,P(lt,-.35+i*.3,.7),130));
-    const ts=[qf(f,'oitenta'),qf(f,'noventa')];
+    const ts=[qf(f,'noventa'),qf(f,'terminou')];
     ls.forEach((o,i)=>{const p=E.o3(P(lt,ts[i]-.3,1.6));O(o.l,E.o3(P(lt,ts[i]-.6,.4)));T(o.b,`scaleX(${p})`);O(o.v,p>0?1:0);o.v.textContent='R$ '+fmt(alvo[i]*p,1)+' mi';T(o.v,`translateX(${(p-1)*alvo[i]*K}px)`)});
-    pop(exe,lt,qf(f,'executado'));O(cap,E.o3(P(lt,ts[0],.6))*.9)};})();
+    pop(exe,lt,qf(f,'dois'));O(cap,E.o3(P(lt,ts[0],.6))*.9)};})();
 
 // ======================= 03 · LC 329 =======================
 (()=>{const f='04_lc329',sc=S[f];
@@ -214,21 +214,21 @@ const MODO_FILME=window.MODO_FILME||{};
     <div class="d desc" style="margin-top:34px;width:760px">Arrecadação e distribuição de kits escolares para crianças e adolescentes em situação de vulnerabilidade</div>
     <div class="pill ed" style="margin-top:36px">1ª edição · dezembro de 2023</div>
     <div class="kt" style="margin-top:22px;display:flex;align-items:baseline;gap:20px"><span class="num" style="font-size:130px;line-height:1;color:var(--ouro)">200</span><span class="d" style="font-size:40px">kits escolares</span></div></div>
-  <svg class="abs ilu" viewBox="0 0 760 760" style="left:1080px;top:150px;width:720px;height:720px">
+  <div class="foto fp" style="left:1000px;top:0;width:920px;height:1080px;background-image:url(fotos/escola_kits.jpg);background-position:55% 50%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 22%)"></div><svg class="abs ilu" viewBox="0 0 760 760" style="display:none">
     <g class="mochila"><path ${st} d="M200 260 Q200 170 300 170 L420 170 Q520 170 520 260 L520 600 Q520 640 480 640 L240 640 Q200 640 200 600 Z"/>
       <path ${st} d="M290 170 Q290 110 360 110 Q430 110 430 170"/><path ${st} d="M250 420 L470 420 L470 560 L250 560 Z"/><path ${st} d="M250 470 L470 470"/></g>
     <g class="lapis"><path ${st} d="M560 620 L700 260 L740 276 L600 636 Z"/><path ${st} d="M560 620 L556 690 L600 636"/><path ${st} d="M690 286 L730 302"/></g>
     <g class="livro"><path ${st} d="M40 640 L40 420 Q100 390 170 420 L170 640 Q100 610 40 640 Z"/><path ${st} d="M70 470 L140 470 M70 510 L140 510"/></g></svg>`);
   const kk=$(sc,'.k .mk'),tt=$$(sc,'.t .mk'),desc=$(sc,'.desc'),ed=$(sc,'.ed'),kt=$(sc,'.kt');
   const grupos=['mochila','lapis','livro'].map(g=>$$(sc,`.${g} path`));grupos.flat().forEach(p=>{const l=p.getTotalLength();p.style.strokeDasharray=l;p.dataset.l=l});
-  F[f]=lt=>{entrada(sc,lt,'circ');rev(kk,P(lt,-.45,.6),130);tt.forEach((e,i)=>rev(e,P(lt,-.3+i*.4,.7),140));
+  F[f]=lt=>{entrada(sc,lt,'circ');T($(sc,'.fp'),`scale(${L(1.08,1.0,E.o3(C(lt/12)))})`);rev(kk,P(lt,-.45,.6),130);tt.forEach((e,i)=>rev(e,P(lt,-.3+i*.4,.7),140));
     pop(ed,lt,qf(f,'nasceu')+.1);sobe(kt,lt,qf(f,'duzentos')-.25);O(desc,E.o3(P(lt,qf(f,'arrecada')-.2,.6)));
     ['kits','escolares','criancas'].forEach((w,g)=>{const t0=qf(f,w)-.3;grupos[g].forEach((p,j)=>{p.style.strokeDashoffset=p.dataset.l*(1-E.ioe(P(lt,t0+j*.15,.9)))})})};})();
 
 // ======================= 10 · Prêmio de Jornalismo: para quê =======================
 (()=>{const f='03_jornalismo',sc=S[f];
   const TM=[['Direitos humanos','direitos'],['Cidadania','cidadania'],['Inclusão social','inclusao'],['Acesso à Justiça','acesso']];
-  selo(sc,-320,420,900,.24);H(sc,`<div class="foto fp10" style="left:1040px;top:0;width:880px;height:1080px;background-image:url(fotos/premio_dupla.jpg);background-position:50% 30%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 20%);mask-image:linear-gradient(90deg,transparent 0,#000 20%)"></div>
+  selo(sc,-320,420,900,.24);H(sc,`<div class="abs" style="left:1040px;top:0;width:880px;height:1080px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 20%);mask-image:linear-gradient(90deg,transparent 0,#000 20%)"><div class="foto" style="left:-60px;top:-60px;width:1000px;height:1200px;background-image:url(fotos/premio_1ed_grupo.jpg);background-position:50% 45%;filter:blur(22px) brightness(.55)"></div></div><div class="abs fp10" style="left:1065px;top:262px;width:830px;height:553px;transform-origin:50% 50%;border-radius:6px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45)"><div class="foto" style="left:0;top:0;width:100%;height:100%;background-image:url(fotos/premio_1ed_grupo.jpg);background-position:50% 50%"></div></div>
   <div class="abs" style="left:130px;top:130px;width:900px"><div class="k">${mk('Janeiro · Comunicação e cidadania')}</div>
     <div class="t" style="font-size:96px;margin-top:16px">${mk('Prêmio de')}<br>${mk('<em>Jornalismo</em>')}</div>
     <div class="d val" style="margin-top:26px;width:820px">para valorizar os profissionais da imprensa</div></div>
@@ -242,7 +242,7 @@ const MODO_FILME=window.MODO_FILME||{};
 // ======================= 10b · a primeira edição: tema e categorias =======================
 (()=>{const f='14_jornalismo_edicao',sc=S[f];
   const tema=[['Onde','onde'],['há','ha'],['<em>Defensoria,</em>','defensoria'],['há','ha',1],['<em>justiça</em>','justica'],['e','cidadania'],['<em>cidadania</em>','cidadania']];
-  const CT=[['Texto','texto'],['Áudio','audio'],['Vídeo','video'],['Fotojornalismo','fotojornalismo'],['Jornalismo universitário','jornalismo']];
+  const CT=[['Texto','texto'],['Áudio','audio'],['Vídeo','video'],['Fotojornalismo','fotojornalismo'],['Jornalismo universitário','universitario']];
   const sl=selo(sc,1260,-60,900,.3);H(sc,`<div class="foto fp10" style="left:1000px;top:0;width:920px;height:1080px;background-image:url(fotos/premio_vencedores.jpg);background-position:16% 35%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18%);mask-image:linear-gradient(90deg,transparent 0,#000 18%)"></div>
   <div class="abs" style="left:130px;top:130px"><div class="k">${mk('Prêmio de Jornalismo')}</div>
     <div class="t" style="font-size:80px;margin-top:16px">${mk('1ª edição')}</div>
@@ -261,20 +261,20 @@ const MODO_FILME=window.MODO_FILME||{};
 
 
 // ======================= v5: cenas novas =======================
-v5cena('05_posse_marco',{fotos:[['posse_marco','50% 35%']],k:'Março de 2023',t:['Novos','<em>defensores públicos</em>'],fs:92,tw:['novos','defensores'],d:'tomam posse',dw:'posse'});
+v5cena('05_posse_marco',{fotos:[['posse_marco','50% 35%']],k:'Março de 2023',t:['Nova','<em>defensora pública</em>'],fs:92,tw:['nova','defensora'],d:'toma posse para atuar em Pacaraima',dw:'pacaraima'});
 v5cena('07_maio_verde',{lay:'full',fotos:[['maio_verde','50% 40%']],k:'Maio · o mês da Defensoria',t:['Maio','<em>Verde</em>'],fs:150,tw:['maio','verde'],w:1000,
   d:'Aniversário da Defensoria e Dia Nacional da Defensora e do Defensor Público · 19 de maio',dw:'aniversario',
   chips:[['Cidadania','cidadania'],['Educação em direitos','educacao'],['Acesso à justiça','acesso']]});
 v5cena('08_casados_inicio',{fotos:[['casados_palco','50% 40%']],k:'Maio Verde · Rorainópolis',t:['Enfim,','<em>Casados!</em>'],fs:120,tw:['enfim','casados'],pill:['1ª edição da gestão · 12/05/2023','primeira']});
 v5casadosDireitos('09_casados_direitos');
-v5cena('10_condege_eleicao',{k:'Maio de 2023 · atuação nacional',t:['Presidente','do <em>Condege</em>'],fs:96,tw:['presidente','condege'],w:700,
-  d:'Conselho Nacional das Defensoras e Defensores Públicos-Gerais',dw:'conselho',clip:['c_posse',46,'eleito',.45],cx:860,cy:330,cwid:960,chei:421});
-v5cena('13_posse_agosto',{lay:'cards',fotos:[['posse_agosto','50% 35%']],k:'Agosto de 2023',t:['Mais','<em>defensores</em>'],tw:['mais','defensores'],d:'tomam posse',dw:'posse',cw:820,chh:560});
+v5cena('13_posse_agosto',{lay:'cards',fotos:[['posse_agosto','50% 35%']],k:'Agosto de 2023',t:['Mais uma','<em>defensora</em>'],tw:['mais','defensora'],d:'toma posse para atuar em Rorainópolis',dw:'rorainopolis',cw:820,chh:560});
 v5anoCasados('16_casados_ano',0,{w0:'quinhentos',w1:'dois',fotos:[['fronteiras_ginasio','40% 50%'],['fronteiras_aliancas','45% 35%','sem']],
   rows:[['Rorainópolis','maio',50,'rorainopolis'],['Boa Vista','junho',203,'boa'],['São João da Baliza','agosto',121,'sao'],['Sem Fronteiras','dezembro · casais migrantes',198,'sem']]});
 v5cena('17_papai_noel',{lay:'full',fotos:[['papai_noel','50% 35%']],k:'Natal de 2023',t:['Papai Noel','<em>dos Correios</em>'],fs:110,tw:['papai','correios'],d:'A Defensoria adota cartinhas de crianças',dw:'adotando'});
 v5placar('18_placar','2023',[['1','Lei Complementar','lei'],['5,79%','primeira revisão salarial','revisao'],['3','resoluções',['tres',1]],['572','casamentos','casamentos'],['1.654','atendimentos no sistema prisional',['mil',1]]]);
 v5atend('19_atendimentos',2023,{v:172525,w0:'cento',w1:'cinco',sub:'contra 123.164 em 2022',wsub:'contra'});
+v5cena('13b_redacao',{lay:'cards',cw:820,chh:547,fotos:[['redacao_2023','50% 45%']],k:'Outubro de 2023 · Educação em direitos',t:['Concurso','de <em>Redação</em>'],fs:110,tw:['concurso','redacao'],w:820,
+  d:'Tema: os direitos da pessoa com deficiência',dw:'direitos',pill:['3ª edição','terceiro']});
 // ======================= régua do tempo (sobre todas as cenas) =======================
 const RG=document.getElementById('regua');
 const X0=150,X1=1390,X2=1780,Y=1006,MW=(X1-X0)/12;
@@ -293,7 +293,7 @@ RG.innerHTML=`<g class="rg">
 const rg=RG.querySelector('.rg'),prog=RG.querySelector('.prog'),mkr=RG.querySelector('.mk2'),mt=RG.querySelector('.mt'),mtg=RG.querySelector('.mtg'),halo=RG.querySelector('.halo'),mls=[...RG.querySelectorAll('.ml')],yls=[...RG.querySelectorAll('.yl')];
 // chaves: [instante, x, rótulo]. Nas cenas de mês novo o marcador anda ANTES do corte e a cena nasce dele.
 const qq=(f,w,n)=>q(f,w,n||0),AN=1.0;
-const KR=[[qq('01_ano','gestao'),mx(0),'JAN'],[qq('02_orcamento','comecou'),mx(0),'JAN'],[qq('02_orcamento','terminou'),mx(11),'DEZ'],[B['03_jornalismo']-AN,mx(0),'JAN'],[B['04_lc329']-AN,mx(1),'FEV'],[B['05_posse_marco']-AN,mx(2),'MAR'],[B['06_revisao']-AN,mx(3),'ABR'],[B['07_maio_verde']-AN,mx(4),'MAI'],[B['11_resolucoes'],null,''],[B['12_liberdade']-AN,mx(7),'AGO'],[B['14_jornalismo_edicao']-AN,mx(10),'NOV'],[B['15_escola']-AN,mx(11),'DEZ'],[qq('18_placar','resumo'),mx(11),'DEZ']];
+const KR=[[qq('01_ano','gestao'),mx(0),'JAN'],[qq('02_orcamento','comecou'),mx(0),'JAN'],[qq('02_orcamento','terminou'),mx(11),'DEZ'],[B['03_jornalismo']-AN,mx(0),'JAN'],[B['04_lc329']-AN,mx(1),'FEV'],[B['05_posse_marco']-AN,mx(2),'MAR'],[B['06_revisao']-AN,mx(3),'ABR'],[B['07_maio_verde']-AN,mx(4),'MAI'],[B['11_resolucoes'],null,''],[B['12_liberdade']-AN,mx(7),'AGO'],[B['13b_redacao']-AN,mx(9),'OUT'],[B['14_jornalismo_edicao']-AN,mx(10),'NOV'],[B['15_escola']-AN,mx(11),'DEZ'],[qq('18_placar','resumo'),mx(11),'DEZ']];
 function posAt(t){let i=-1;for(let j=0;j<KR.length;j++){if(t>=KR[j][0])i=j}
   let cx=mx(0),op=0,lab='',ta=-9;
   if(i>=0){const [tk,xk,lk]=KR[i];let px=mx(0);for(let j=i-1;j>=0;j--){if(KR[j][1]!=null){px=KR[j][1];break}}

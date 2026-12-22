@@ -1,27 +1,29 @@
 # Episódio 4 — 2026. v5 (18/12/2026). Uma fala por linha: <arquivo> | <texto>.
-01_ano | Dois mil e vinte e seis. O ano das carreiras.
-02_orcamento | O orçamento de dois mil e vinte e seis chegou a cento e trinta e um vírgula seis milhões de reais. E, para dois mil e vinte e sete, a lei orçamentária prevê cento e sessenta e cinco vírgula seis milhões.
+01_ano | Dois mil e vinte e seis. O ano da reestruturação.
+02_orcamento | O orçamento de dois mil e vinte e seis começou em cento e vinte e nove vírgula seis milhões de reais e, até agora, chegou a cerca de cento e trinta e um vírgula oito milhões. E, para dois mil e vinte e sete, a proposta orçamentária prevê cento e sessenta e cinco vírgula seis milhões.
 03_lei2326 | Logo em janeiro, duas leis no mesmo dia. A Lei dois mil trezentos e vinte e seis reestruturou as carreiras dos servidores e criou gratificações e adicionais.
 04_lc370 | E a Lei Complementar trezentos e setenta ampliou o quadro de defensores públicos, de cinquenta e oito para sessenta e cinco cargos, e criou a Assessoria Militar como órgão permanente.
-05_estrutura | Em março, a nova estrutura organizacional ampliou a tecnologia da informação, as compras e licitações e o controle interno.
-05b_ti | A tecnologia, que tinha duas divisões, passou a ter cinco, uma delas só para desenvolver sistemas.
+05_estrutura | Em março, a nova estrutura organizacional ampliou a tecnologia da informação e o controle interno.
+05b_ti | A tecnologia, que tinha duas divisões e quatro seções, passou a ter cinco divisões e nove seções, uma delas só para desenvolver sistemas.
 05c_novas_caixas | A Defensoria Itinerante, a Proteção de Dados e a Assessoria Militar ganharam lugar próprio no organograma, e a Administração ganhou uma Divisão de Transportes.
+05d_controle | O controle interno, que tinha um único cargo específico, o de chefe, passou a prever nove cargos: coordenação, coordenação adjunta, auditoria, gestão de riscos, tecnologia, integridade e fiscalização.
+05e_militar | A Assessoria Militar, criada pela Lei Complementar trezentos e setenta, passou a ter quatro cargos: chefe, subchefe, apoio administrativo e grupo de segurança, para proteger quem trabalha e quem é atendido na Defensoria.
 06_itinerante | No mesmo mês, foi inaugurado o prédio da Defensoria Itinerante, que ganhou também um cargo de chefia próprio.
 06b_prev_pacaraima | No mesmo mês, o Mutirão Previdenciário chegou a Pacaraima.
-07_revisao | Em abril, a Lei dois mil trezentos e sessenta e cinco garantiu a revisão anual de cinco por cento.
+07_revisao | Em abril, a Lei dois mil trezentos e sessenta e cinco garantiu a revisão geral anual de cinco por cento na remuneração dos servidores.
 07b_existir | Também em abril, o Direito de Existir fez a terceira edição, em Boa Vista.
 08_nucleo | Em maio, nasceu o Núcleo de Planejamento Estratégico e Gestão de Dados.
 08b_solidaria | Em maio, a Defensoria Solidária fechou mais uma vez o Maio Verde.
 09_ti_equipe | Com a reestruturação, a tecnologia ganhou uma nova equipe, com quatorze novos cargos, e a Defensoria passou a desenvolver os seus próprios sistemas.
-10_atlas | O Atlas reúne a gestão administrativa: contratos, convênios, transparência e o Radar de Contratações, que traz o processo do SEI para dentro do sistema.
+10_atlas | O Atlas reúne a gestão administrativa: contratos, convênios, transparência e o Radar de Contratações, que traz o processo do sei para dentro do sistema.
 11_polaris | O Polaris é um sistema integrado de gestão de pessoas, responsável por gerenciar todo o ciclo da vida funcional e financeira dos servidores, abrangendo recursos humanos, férias, folha de pagamento e integração com o e-Social, e também o patrimônio.
 12_albatross | O Albatross organiza os eventos e mutirões, da inscrição pelo celular à triagem, à fila sem papel e ao painel com os atendimentos e a satisfação de quem foi atendido.
 13_voto | O Voto Eletrônico faz as eleições internas: a zerésima, o link de votação por e-mail, o voto pelo celular e o boletim de urna assinado pela comissão.
 14_ilovedpefe | O Ai lóv dê-pê-é-fe junta, divide e comprime PDFs, tarja sozinho os dados pessoais e converte para Word, sem o arquivo sair da Defensoria.
-15_dpeplay | O DPE Play ensina direitos com jogos: o quiz no totem, que se joga sem tocar na tela, o Balcão da Defensoria e o Termo, com um desafio por dia.
+15_dpeplay | O dê-pê-é Play ensina direitos com jogos: o quiz no totem, que se joga sem tocar na tela, o Balcão da Defensoria e o Termo, com um desafio por dia.
 16_tucuna | E o Tucuna faz a conscientização em segurança digital.
 17_app | E o aplicativo oficial: atendimentos, processos e serviços na palma da mão.
-18_posses | Em agosto e em setembro, mais defensores públicos tomaram posse.
+18_posses | Entre agosto e setembro, sete novos defensores públicos tomaram posse, e a Defensoria chegou a cinquenta e sete defensoras e defensores.
 18b_meu_pai | O Meu Pai Tem Nome voltou em dois mil e vinte e seis e foi além de Boa Vista: Rorainópolis, Alto Alegre, Pacaraima, Bonfim e a Penitenciária Agrícola de Monte Cristo.
 19_liberdade | Em agosto, o Liberdade Conectada fechou com dezesseis mil cento e cinquenta e oito atendimentos jurídicos. A meta era de cerca de seis mil e oitocentos.
 19b_liberdade_social | Foram também seis mil oitocentos e nove atendimentos do Serviço Social e o perfil de duas mil novecentas e quarenta e uma pessoas privadas de liberdade.
@@ -29,8 +31,9 @@
 21_rumo_certo | O programa Rumo Certo, com a Prefeitura de Boa Vista, foi prorrogado até dois mil e vinte e sete.
 22_pl173 | E o Projeto de Lei cento e setenta e três, que amplia os cargos em comissão, está em andamento.
 23_casados_ano | No Enfim, Casados!, foram cerca de quatrocentos casais, com a quarta edição de Boa Vista, a terceira Sem Fronteiras e mais dezessete casamentos no sistema prisional.
+23b_redacao | Em novembro, o sexto Concurso de Redação premiou estudantes e professores orientadores.
 24_premio | Em dezembro, o terceiro Prêmio de Jornalismo recebeu vinte e oito inscrições, com quarenta mil reais em premiação.
 24b_premio_total | Em três edições, foram oitenta e três mil e quinhentos reais em prêmios, e o valor da premiação quase triplicou da primeira para a terceira.
-25_escola | E o DPE a Caminho da Escola chegou à quarta edição, com trezentos e vinte kits para o ano letivo de dois mil e vinte e sete.
+25_escola | E o dê-pê-é a Caminho da Escola chegou à quarta edição, com trezentos e vinte kits para o ano letivo de dois mil e vinte e sete.
 26_papai_noel | E, mais uma vez, o Papai Noel dos Correios: os presentes saíram da Defensoria em caminhonetes e chegaram à agência dos Correios.
 27_placar | Dois mil e vinte e seis em resumo: três leis, sete novos cargos de defensor, um novo prédio, os sistemas próprios, o aplicativo oficial e mais de dezesseis mil atendimentos no Liberdade Conectada.

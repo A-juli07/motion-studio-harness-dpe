@@ -7,11 +7,18 @@
 05_casados | Desde a primeira edição da gestão, em maio de dois mil e vinte e três, em Rorainópolis, o Enfim, Casados! realizou mais de mil e oitocentos casamentos civis gratuitos.
 06_casados_edicoes | Na capital e no interior, para migrantes, no sistema prisional e para a população LGBTQIA+.
 07_social | Mais de dezesseis mil atendimentos no sistema prisional, cerca de mil e cem no Mutirão da Inclusão, três edições do Direito de Existir, duas do Mutirão Previdenciário e três prêmios de jornalismo.
-08_escola_kits | E o DPE a Caminho da Escola arrecadou mil e setenta kits escolares em quatro edições.
-09_condege | No cenário nacional, nos dois mandatos à frente do Condege, o conselho atualizou o estatuto, regularizou o CNPJ, abriu conta própria e passou a ter financiamento compartilhado entre as Defensorias.
+08_escola_kits | E o dê-pê-é a Caminho da Escola arrecadou mil e setenta kits escolares em quatro edições.
+08b_condege_eleicao | No cenário nacional, em maio de dois mil e vinte e três, o Doutor Oleno foi eleito presidente do Conselho Nacional das Defensoras e Defensores Públicos-Gerais, o Condege. Em dois mil e vinte e quatro, foi reeleito.
+08c_condege_convenio | A Defensoria firmou convênio com o Condege e passou a contribuir com cinquenta mil reais por ano para manter o conselho. E Roraima recebeu a reunião do Condege, com defensores públicos-gerais de todo o país.
+08d_todos_os_cantos | Com o Ministério da Justiça, o Condege lançou o Plano Nacional Defensoria em Todos os Cantos, que anunciou mais de cem milhões de reais para levar a Defensoria a lugares sem atendimento.
+08e_rio_grande | Quando o Rio Grande do Sul enfrentou as enchentes, o Condege uniu as Defensorias do país numa ação nacional de apoio.
+08f_condege_sede | Em junho de dois mil e vinte e cinco, o conselho inaugurou a sua sede definitiva, em Brasília.
+08g_oleno_sede | [trecho do vídeo do Condege, voz do Dr. Oleno, 305.4:316.55 s]
+09_condege | Nos dois mandatos, o Condege atualizou o estatuto, regularizou o CNPJ, abriu conta própria e passou a ter financiamento compartilhado entre as Defensorias.
 10_condege_relacoes | E estreitou as relações com a ANADEP, a DPU e a AIDEF, no Brasil e fora dele.
 11_meu_pai_nacional | E o Meu Pai Tem Nome virou projeto permanente em todas as Defensorias do país, com catorze mil atendimentos em dois mil e vinte e três e dois mil e vinte e quatro.
 12_politicas | E criou políticas nacionais de comunicação e de solução consensual de conflitos.
+12b_condege_fim | No fim de dois mil e vinte e cinco, o Doutor Oleno encerrou os dois mandatos à frente do Condege.
 13_oleno_honra | [trecho do vídeo do Condege, voz do Dr. Oleno, 316.6:324.7 s]
 14_tce | E as contas de gestão de dois mil e vinte e três, dois mil e vinte e quatro e dois mil e vinte e cinco foram processadas pelo Tribunal de Contas sem nenhuma ocorrência.
 15_encerramento | Uma Defensoria maior, mais estruturada e mais perto de quem precisa.

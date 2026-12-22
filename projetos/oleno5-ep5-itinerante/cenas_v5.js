@@ -1,3 +1,4 @@
+//@TROCA 08_escola_kits|qf(f,'dpe')|qf(f,'depee')
 //@APAGAR 04_carreta 05_direito_existir 05b_existir_servicos 06_previdenciario 06b_previdenciario_servicos 08b_casados_direitos
 //@TROCA 05_casados|oitocentos')+.6,1873)|oitocentos')+.6,1882)
 //@TROCA 06_casados_edicoes|'118'|'127'
@@ -11,6 +12,20 @@
 // Carreta, Direito de Existir, Previdenciário e Enfim, Casados! ano a ano foram para os anos (ep1–ep4).
 v5placar('07_social','Perto de quem precisa',[['16 mil+','atendimentos no sistema prisional','dezesseis'],['≈ 1.100','atendimentos no Mutirão da Inclusão','cerca'],
   ['3','edições do Direito de Existir','tres'],['2','edições do Mutirão Previdenciário','duas'],['3','prêmios de jornalismo',['tres',1]]],'Em quatro anos');
+// 08b–08g · Condege reunido na parte final (antes espalhado pelos anos)
+v5cena('08b_condege_eleicao',{selo:[1150,-160,1050,.28],k:'Maio de 2023 · atuação nacional',t:['Presidente','do <em>Condege</em>'],fs:96,tw:['presidente','condege'],w:700,
+  d:'Conselho Nacional das Defensoras e Defensores Públicos-Gerais',dw:'conselho',clip:['c_posse',46,'eleito',.45],cx:860,cy:330,cwid:960,chei:421,
+  chips:[['2023 · eleito','eleito'],['2024 · reeleito','reeleito']]});
+v5cena('08c_condege_convenio',{lay:'cards',fotos:[['condege_conv','50% 0%'],['condege_rr_a','50% 40%','roraima'],['condege_rr_b','50% 45%','defensores']],ps:[[990,90,-2.5,420,600],[1440,120,2,420,300],[1300,520,1.5,500,340]],k:'Condege · 2024',t:['Convênio','e <em>reunião em Roraima</em>'],fs:88,tw:['convenio','roraima'],w:820,
+  num:{v:50,pre:'R$ ',suf:' mil',l:'por ano para manter o conselho',w0:'cinquenta',w1:'ano',fs:96}});
+v5cena('08d_todos_os_cantos',{k:'Com o Ministério da Justiça',t:['Defensoria em','<em>Todos os Cantos</em>'],fs:84,tw:['defensoria','cantos'],w:700,
+  d:'Mais de R$ 100 milhões anunciados para levar a Defensoria a lugares sem atendimento',dw:'milhoes',clip:['c_plano',180,'plano',1],cx:860,cy:330,cwid:960,chei:421});
+v5cena('08e_rio_grande',{k:'2024 · enchentes',t:['Rio Grande','<em>do Sul</em>'],fs:96,tw:['rio','sul'],w:700,
+  d:'O Condege une as Defensorias do país numa ação nacional de apoio',dw:'uniu',clip:['c_rs',90,'enchentes',.8],cx:860,cy:330,cwid:960,chei:404});
+v5cena('08f_condege_sede',{k:'Junho de 2025 · Brasília',t:['Sede','<em>definitiva</em>'],fs:120,tw:['sede','definitiva'],w:700,d:'do Condege, o conselho nacional das Defensorias',dw:'brasilia',
+  clip:['c_predio',74,'conselho',.75],cx:760,cy:300,cwid:1060,chei:456});
+v5oleno('08g_oleno_sede',{clip:['c_sede',335],k:'Doutor Oleno · Condege',fs:40,dur:11,lt:[0,1.98,2.96,4.76,7.0,8.7,10.3],
+  frase:['“E agora, um marco','muito esperado:','a entrega da sede própria','do Condege em Brasília,','símbolo da força institucional','da Defensoria Pública','nacional.”']});
 // 09 · Condege: o que mudou no conselho (era 10c da parte comparativa)
 (()=>{const f='09_condege',sc=S[f];selo(sc,1150,-140,1000,.26);
   const tit=titulo(sc,130,130,1200,'Condege · dois mandatos',['O que mudou no <em>conselho</em>'],80);
@@ -31,7 +46,9 @@ v5cena('11_meu_pai_nacional',{fotos:[['meu_pai','50% 40%']],k:'Condege · Meu Pa
 v5cena('12_politicas',{k:'Condege · políticas nacionais',t:['Comunicação','e <em>consenso</em>'],fs:100,tw:['comunicacao','consensual'],w:700,
   chips:[['Política Nacional de Comunicação','comunicacao'],['Solução consensual de conflitos','consensual']],
   clip:['c_comunicacao',90,'politicas',.8],cx:860,cy:300,cwid:960,chei:421});
-v5oleno('13_oleno_honra',{clip:['c_honra',244],k:'Doutor Oleno · Condege',fs:36,dur:8.1,lt:[0,1.88,3.86,5.32,7.1],
+v5cena('12b_condege_fim',{lay:'cards',fotos:[['condege_fim','50% 40%']],k:'2023 a 2025 · atuação nacional',t:['Dois mandatos','à frente do <em>Condege</em>'],fs:90,tw:['dois','condege'],w:820,
+  d:'na presidência do Conselho Nacional das Defensoras e Defensores Públicos-Gerais',dw:'mandatos'});
+v5oleno('13_oleno_honra',{clip:['c_honra',234],k:'Doutor Oleno · Condege',fs:36,dur:7.8,lt:[0,1.88,3.86,5.32,7.1],
   frase:['“Foi uma honra presidir','o Condege ao lado de tantas','defensoras e defensores','públicos extremamente','dedicados.”']});
 v5cena('14_tce',{lay:'cards',fotos:[['selo_tce','50% 40%']],k:'Tribunal de Contas do Estado',t:['Contas','<em>sem ocorrências</em>'],fs:100,tw:['contas','ocorrencia'],w:820,
   d:'Contas de gestão processadas pelo TCE-RR',dw:'processadas',chips:[['2023','tres'],['2024','quatro'],['2025','cinco']]});

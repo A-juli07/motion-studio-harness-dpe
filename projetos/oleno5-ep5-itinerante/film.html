@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="../oleno5-serie/v5.css">
 </head>
 <body><div id="stage"></div>
-<div style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0"><img src="fotos/amar_bandeira.jpg"><img src="fotos/amar_casal.jpg"><img src="fotos/carreta.jpg"><img src="fotos/casados_amor.jpg"><img src="fotos/casados_noivos.jpg"><img src="fotos/casados_palco.jpg"><img src="fotos/casados_publico.jpg"><img src="fotos/condege_reuniao_br.jpg"><img src="fotos/escola_entrega.jpg"><img src="fotos/escola_kits.jpg"><img src="fotos/existir_dentro.jpg"><img src="fotos/existir_doc.jpg"><img src="fotos/existir_fila.jpg"><img src="fotos/fronteiras_2025.jpg"><img src="fotos/fronteiras_aliancas.jpg"><img src="fotos/fronteiras_ginasio.jpg"><img src="fotos/itin_atende.jpg"><img src="fotos/itin_van.jpg"><img src="fotos/meu_pai.jpg"><img src="fotos/oleno_2026_mesa.jpg"><img src="fotos/prev_dentro.jpg"><img src="fotos/prev_dupla.jpg"><img src="fotos/prev_tenda.jpg"><img src="fotos/prisional_fala.jpg"><img src="fotos/prisional_mesa.jpg"><img src="fotos/selo_tce.jpg"></div>
+<div style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0"><img src="fotos/amar_bandeira.jpg"><img src="fotos/amar_casal.jpg"><img src="fotos/carreta.jpg"><img src="fotos/casados_amor.jpg"><img src="fotos/casados_noivos.jpg"><img src="fotos/casados_palco.jpg"><img src="fotos/casados_publico.jpg"><img src="fotos/condege_conv.jpg"><img src="fotos/condege_fim.jpg"><img src="fotos/condege_reuniao_br.jpg"><img src="fotos/condege_rr_a.jpg"><img src="fotos/condege_rr_b.jpg"><img src="fotos/escola_entrega.jpg"><img src="fotos/escola_kits.jpg"><img src="fotos/existir_dentro.jpg"><img src="fotos/existir_doc.jpg"><img src="fotos/existir_fila.jpg"><img src="fotos/fronteiras_2025.jpg"><img src="fotos/fronteiras_aliancas.jpg"><img src="fotos/fronteiras_ginasio.jpg"><img src="fotos/itin_atende.jpg"><img src="fotos/itin_van.jpg"><img src="fotos/meu_pai.jpg"><img src="fotos/oleno_2026_mesa.jpg"><img src="fotos/prev_dentro.jpg"><img src="fotos/prev_dupla.jpg"><img src="fotos/prev_tenda.jpg"><img src="fotos/prisional_fala.jpg"><img src="fotos/prisional_mesa.jpg"><img src="fotos/selo_tce.jpg"></div>
 <div style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0">
 <img src="fotos/itin_van.jpg"><img src="fotos/itin_atende.jpg"><img src="fotos/carreta.jpg"><img src="fotos/existir_fila.jpg"><img src="fotos/existir_doc.jpg"><img src="fotos/existir_dentro.jpg">
 <img src="fotos/prev_tenda.jpg"><img src="fotos/prev_dentro.jpg"><img src="fotos/casados_amor.jpg"><img src="fotos/casados_publico.jpg"><img src="fotos/casados_noivos.jpg"><img src="fotos/casados_palco.jpg">
@@ -222,7 +222,7 @@ false&&anoCasados('12_casados_2026',3,{w0:'quatrocentos',w1:['quatrocentos'],fim
      <div class="abs num ev ev${i}" style="left:${130+i*200}px;width:160px;text-align:center;top:${BY-h-62}px;font-size:50px;line-height:1.1;color:var(--ouro)">${v}</div>
      <div class="abs el el${i}" style="left:${130+i*200}px;width:160px;text-align:center;top:${BY+12}px;font-size:30px;font-weight:600;color:rgba(242,239,230,.9)">${i+1}ª edição</div>`}).join('')}`);
   const big=$(sc,'.big'),kl=$(sc,'.kt .mk'),eb=ED.map((_,i)=>$(sc,'.e'+i)),ev=ED.map((_,i)=>$(sc,'.ev'+i)),el=ED.map((_,i)=>$(sc,'.el'+i)),bl=$(sc,'.bl');
-  F[f]=lt=>{entrada(sc,lt,'dir');T(fp,`scale(${L(1.12,1.02,E.o3(C(lt/7)))})`);rev(tit.k,P(lt,-.4,.6),130);tit.tt.forEach((e,i)=>rev(e,P(lt,qf(f,'dpe')-.3+i*.4,.7),140));
+  F[f]=lt=>{entrada(sc,lt,'dir');T(fp,`scale(${L(1.12,1.02,E.o3(C(lt/7)))})`);rev(tit.k,P(lt,-.4,.6),130);tit.tt.forEach((e,i)=>rev(e,P(lt,qf(f,'depee')-.3+i*.4,.7),140));
     cnt(big,lt,qf(f,'mil')-.15,qf(f,'setenta')+.5,1070);rev(kl,P(lt,qf(f,'kits')-.15,.5),130);
     O(bl,E.o3(P(lt,qf(f,'quatro')-.4,.4)));ED.forEach((_,i)=>{const t0=qf(f,'quatro')-.2+i*.16;T(eb[i],`scaleY(${E.o4(P(lt,t0,.7))})`);O(ev[i],E.o3(P(lt,t0+.35,.35)));O(el[i],E.o3(P(lt,t0,.35)))})};})();
 
@@ -232,6 +232,20 @@ false&&anoCasados('12_casados_2026',3,{w0:'quatrocentos',w1:['quatrocentos'],fim
 // Carreta, Direito de Existir, Previdenciário e Enfim, Casados! ano a ano foram para os anos (ep1–ep4).
 v5placar('07_social','Perto de quem precisa',[['16 mil+','atendimentos no sistema prisional','dezesseis'],['≈ 1.100','atendimentos no Mutirão da Inclusão','cerca'],
   ['3','edições do Direito de Existir','tres'],['2','edições do Mutirão Previdenciário','duas'],['3','prêmios de jornalismo',['tres',1]]],'Em quatro anos');
+// 08b–08g · Condege reunido na parte final (antes espalhado pelos anos)
+v5cena('08b_condege_eleicao',{selo:[1150,-160,1050,.28],k:'Maio de 2023 · atuação nacional',t:['Presidente','do <em>Condege</em>'],fs:96,tw:['presidente','condege'],w:700,
+  d:'Conselho Nacional das Defensoras e Defensores Públicos-Gerais',dw:'conselho',clip:['c_posse',46,'eleito',.45],cx:860,cy:330,cwid:960,chei:421,
+  chips:[['2023 · eleito','eleito'],['2024 · reeleito','reeleito']]});
+v5cena('08c_condege_convenio',{lay:'cards',fotos:[['condege_conv','50% 0%'],['condege_rr_a','50% 40%','roraima'],['condege_rr_b','50% 45%','defensores']],ps:[[990,90,-2.5,420,600],[1440,120,2,420,300],[1300,520,1.5,500,340]],k:'Condege · 2024',t:['Convênio','e <em>reunião em Roraima</em>'],fs:88,tw:['convenio','roraima'],w:820,
+  num:{v:50,pre:'R$ ',suf:' mil',l:'por ano para manter o conselho',w0:'cinquenta',w1:'ano',fs:96}});
+v5cena('08d_todos_os_cantos',{k:'Com o Ministério da Justiça',t:['Defensoria em','<em>Todos os Cantos</em>'],fs:84,tw:['defensoria','cantos'],w:700,
+  d:'Mais de R$ 100 milhões anunciados para levar a Defensoria a lugares sem atendimento',dw:'milhoes',clip:['c_plano',180,'plano',1],cx:860,cy:330,cwid:960,chei:421});
+v5cena('08e_rio_grande',{k:'2024 · enchentes',t:['Rio Grande','<em>do Sul</em>'],fs:96,tw:['rio','sul'],w:700,
+  d:'O Condege une as Defensorias do país numa ação nacional de apoio',dw:'uniu',clip:['c_rs',90,'enchentes',.8],cx:860,cy:330,cwid:960,chei:404});
+v5cena('08f_condege_sede',{k:'Junho de 2025 · Brasília',t:['Sede','<em>definitiva</em>'],fs:120,tw:['sede','definitiva'],w:700,d:'do Condege, o conselho nacional das Defensorias',dw:'brasilia',
+  clip:['c_predio',74,'conselho',.75],cx:760,cy:300,cwid:1060,chei:456});
+v5oleno('08g_oleno_sede',{clip:['c_sede',335],k:'Doutor Oleno · Condege',fs:40,dur:11,lt:[0,1.98,2.96,4.76,7.0,8.7,10.3],
+  frase:['“E agora, um marco','muito esperado:','a entrega da sede própria','do Condege em Brasília,','símbolo da força institucional','da Defensoria Pública','nacional.”']});
 // 09 · Condege: o que mudou no conselho (era 10c da parte comparativa)
 (()=>{const f='09_condege',sc=S[f];selo(sc,1150,-140,1000,.26);
   const tit=titulo(sc,130,130,1200,'Condege · dois mandatos',['O que mudou no <em>conselho</em>'],80);
@@ -252,7 +266,9 @@ v5cena('11_meu_pai_nacional',{fotos:[['meu_pai','50% 40%']],k:'Condege · Meu Pa
 v5cena('12_politicas',{k:'Condege · políticas nacionais',t:['Comunicação','e <em>consenso</em>'],fs:100,tw:['comunicacao','consensual'],w:700,
   chips:[['Política Nacional de Comunicação','comunicacao'],['Solução consensual de conflitos','consensual']],
   clip:['c_comunicacao',90,'politicas',.8],cx:860,cy:300,cwid:960,chei:421});
-v5oleno('13_oleno_honra',{clip:['c_honra',244],k:'Doutor Oleno · Condege',fs:36,dur:8.1,lt:[0,1.88,3.86,5.32,7.1],
+v5cena('12b_condege_fim',{lay:'cards',fotos:[['condege_fim','50% 40%']],k:'2023 a 2025 · atuação nacional',t:['Dois mandatos','à frente do <em>Condege</em>'],fs:90,tw:['dois','condege'],w:820,
+  d:'na presidência do Conselho Nacional das Defensoras e Defensores Públicos-Gerais',dw:'mandatos'});
+v5oleno('13_oleno_honra',{clip:['c_honra',234],k:'Doutor Oleno · Condege',fs:36,dur:7.8,lt:[0,1.88,3.86,5.32,7.1],
   frase:['“Foi uma honra presidir','o Condege ao lado de tantas','defensoras e defensores','públicos extremamente','dedicados.”']});
 v5cena('14_tce',{lay:'cards',fotos:[['selo_tce','50% 40%']],k:'Tribunal de Contas do Estado',t:['Contas','<em>sem ocorrências</em>'],fs:100,tw:['contas','ocorrencia'],w:820,
   d:'Contas de gestão processadas pelo TCE-RR',dw:'processadas',chips:[['2023','tres'],['2024','quatro'],['2025','cinco']]});

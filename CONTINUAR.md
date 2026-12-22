@@ -151,6 +151,25 @@ A lista de ajustes veio de uma revisão feita sobre a **versão 1** (o "minuto 9
 - Datas a conferir: as fotos do Mutirão na pasta `6 INCLUSÃO` têm EXIF de 26/04/2024 e 26/04/2025. O vídeo diz 04/05/2024 e "28 e 29 de junho" de 2025.
 - Esperando aprovação: a fala nova do Doblô (doado ao COEDE) e o vídeo do CONDEGE (ainda não chegou).
 
+## Versão 5, ajustes de 18/12/2026 à noite (textos e fotos da Jainny): pastas `projetos/oleno5-*`
+- Proposta e texto de cada fala: `projetos/oleno5-serie/roteiro_v5_acrescimos_jainny_18-12.md`. O estado anterior está no git
+  (commit e5ee228); os wav antigos não vão no git.
+- Falas gravadas (voz Lucas, tom medido com `ferramentas/f0.py`): 2023 `13b_redacao`; 2024 `01_ano` ("O ano da expansão"),
+  `23_selo`, `23b_selo_nota`, `23c_redacao`; 2025 `19_doblo`, `24_selo`, `24b_selo_pais`, `24c_redacao`, `26b_caminhao`;
+  2026 `01_ano` ("O ano da reestruturação"). Saiu `05_caminhao` do ep. 2 (o caminhão chegou em 04/12/2025 e foi para o ep. 3).
+- Fotos novas: 1º Prêmio de Jornalismo (grupo, 06/11/2023), Caminho da Escola 2023 (kits), posse da Administração Superior
+  (02/01/2025, pasta do Drive "posse adm superior 2025"), concursos de redação 2023/2024/2025, vídeo do caminhão (`img/caminhao/`).
+- Para a Jainny: banner da JOP19678 (17/11/2023) diz "2ª edição" do Caminho da Escola, o vídeo diz 1ª em dez/2023; tema do
+  5º Concurso de Redação; fotos de 2025 e 2026 do Caminho da Escola; pasta "18 Papai Noel/2025" tem EXIF de 09/12/2024.
+
+### Esta máquina (Windows, 18/12/2026)
+- ffmpeg instalado pelo winget e fora do PATH do Git Bash: antes dos comandos,
+  `export PATH="/c/Users/Softex/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-9.1-full_build/bin:$PATH"`.
+- `dados.js` não vai no git: rodar `python motor/dados.py projetos/<ep>` em todas as partes antes do `filme.mjs`.
+- Regravar uma fala: `node motor/voz_elevenlabs.mjs projetos/<ep> <fala>`, depois `node motor/tempo.mjs projetos/<ep> --respiro 1.0 --cauda 3.5`,
+  `python projetos/oleno5-serie/vinheta.py projetos/<ep>`, `python motor/dados.py projetos/<ep>` e
+  `python projetos/oleno5-serie/aplicar_v5.py projetos/<ep> projetos/<ep>/cenas_v5.js`.
+
 ## Pendências
 - Ep. 5: feito em 15/12/2026 (voz, film.html com as fotos da pasta, trilha). Dúvidas de data das fotos no fim do `roteiro.md` do episódio.
 - No Windows, o `.env` tem de ser `ELEVENLABS_API_KEY=...` (com `=`; com `:` o script não acha a chave).

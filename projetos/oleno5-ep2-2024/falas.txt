@@ -1,17 +1,12 @@
 # Episódio 2 — 2024. v5 (18/12/2026). Uma fala por linha: <arquivo> | <texto>.
-01_ano | Dois mil e vinte e quatro. O ano da estrutura.
-02_orcamento | O orçamento começou o ano em noventa e cinco vírgula três milhões de reais e fechou em cento e onze vírgula três milhões, quase todo executado.
+01_ano | Dois mil e vinte e quatro. O ano da expansão.
+02_orcamento | O orçamento começou o ano em noventa e oito vírgula três milhões de reais e fechou em cento e treze vírgula nove milhões.
 03_receita | Em janeiro, no dia dezessete, um acordo com a Receita Federal criou o projeto Receita Cidadã: bens apreendidos são descaracterizados e destinados a ações sociais da Defensoria.
 04_receita_doacoes | Ao longo da gestão, a parceria trouxe três veículos, bicicletas elétricas, mais de duas toneladas de roupas e calçados, e também ferramentas, tapetes e materiais do dia a dia.
 04b_receita_frota | Dos veículos, a Saveiro e o caminhão-baú reforçaram a frota, e o Doblô foi doado ao Conselho Estadual dos Direitos da Pessoa com Deficiência, o COEDE. E as roupas e os calçados seguem para quem está em situação de vulnerabilidade.
-05_caminhao | O caminhão-baú veio pela ação nacional Receita por Elas e apoia a Defensoria Especializada da Mulher: leva os pertences de quem precisa sair de casa por causa da violência e as doações para os abrigos.
-06_condege_convenio | Em abril, a Defensoria firmou convênio com o Condege e passou a contribuir com cinquenta mil reais por ano para manter o conselho.
-07_revisao | Em abril, a Lei mil novecentos e setenta e nove garantiu a revisão anual de quatro vírgula sessenta e dois por cento.
+07_revisao | Em abril, a Lei mil novecentos e setenta e nove garantiu a revisão geral anual de quatro vírgula sessenta e dois por cento na remuneração dos servidores da Defensoria.
 08_mutirao | No Maio Verde, o primeiro Mutirão da Inclusão: cerca de duzentos e cinquenta atendimentos em um dia.
 09_mutirao_servicos | Para pessoas com deficiência, com autismo, com síndromes e doenças raras, e para as suas famílias: assistência jurídica, Cadastro Único, orientação do INSS sobre o BPC, a carteira de identificação da pessoa com autismo e atendimento imediato da DPU para quem teve o benefício negado.
-10_condege_reuniao | Também em maio, Roraima recebeu a reunião do Condege, com defensores públicos-gerais de todo o país.
-11_plano_nacional | E, com o Ministério da Justiça, o Condege lançou o Plano Nacional Defensoria em Todos os Cantos, para levar a Defensoria a lugares sem atendimento.
-11b_rio_grande | E, quando o Rio Grande do Sul enfrentou as enchentes, o Condege uniu as Defensorias do país numa ação nacional de apoio.
 12_solidaria | A Defensoria Solidária, a ação que fecha o Maio Verde, o mês da Defensoria, reuniu a equipe inteira, com a Associação dos Defensores, para um dia de atendimentos à população de Boa Vista.
 13_site | No dia três de julho, a Defensoria lançou o seu novo site: moderno, fácil de usar, com acessibilidade em Libras, novos recursos e de acordo com o Programa Nacional de Transparência Pública.
 14_lei2008 | No dia seguinte, a Lei dois mil e oito criou a Diretoria de Compras e Licitações, a Diretoria-Geral Adjunta e a Assessoria de Relações Institucionais, com onze cargos em comissão, nove deles na área de compras e licitações.
@@ -19,14 +14,16 @@
 15_carreta | Também em julho, chegou a Carreta dos Direitos, com a primeira ação no Arraial do Anauá.
 16_liberdade | No sistema prisional, o Liberdade Conectada recebeu os equipamentos: uma van, computadores, notebooks e tablets. Mais de quinhentos e setenta mil reais em bens.
 16b_liberdade_numeros | E os atendimentos jurídicos passaram de quatro mil e setecentos no ano.
-17_meu_pai | Em agosto, o Meu Pai Tem Nome reuniu a Defensoria para garantir o reconhecimento de paternidade a quem nunca teve o nome do pai no registro.
-18_reeleicao | E o Doutor Oleno foi reeleito para a presidência do Condege.
+16c_posse | Em agosto, uma nova defensora pública tomou posse.
+17_meu_pai | Também em agosto, o Meu Pai Tem Nome reuniu a Defensoria para garantir o reconhecimento de paternidade a quem nunca teve o nome do pai no registro.
 19_predios | No segundo semestre, vieram os novos prédios: a Sede Administrativa, em setembro, e a Câmara de Conciliação, em outubro.
 20_rumo_certo | Também em outubro, o programa Rumo Certo, com a Prefeitura de Boa Vista, abriu até trinta vagas de aprendizagem para adolescentes, com bolsa de quinhentos reais por mês e investimento inicial previsto de cento e oitenta mil reais.
 21_casados_ano | No Enfim, Casados!, foram trezentos e sessenta e nove casais: Boa Vista, Caracaraí, a primeira edição Toda Forma de Amar e o Direito de Amar, dentro do sistema prisional.
 22_res102 | Em novembro, uma resolução garantiu condições especiais de trabalho a quem tem deficiência, doença grave ou é responsável por um dependente nessas situações.
-23_selo | E a transparência, que já tinha ganhado um site novo, foi reconhecida: a Defensoria recebeu o Selo Diamante de Qualidade em Transparência Pública.
-24_escola | E o DPE a Caminho da Escola chegou à segunda edição, com duzentos e cinquenta kits.
+23_selo | E a transparência, que já tinha ganhado um site novo, foi reconhecida: a Defensoria conquistou o Selo Diamante de Transparência Pública, a certificação máxima do Programa Nacional de Transparência Pública, promovido pela Atricon.
+23b_selo_nota | Com noventa e oito vírgula quarenta e nove por cento, a maior nota de Roraima: primeiro lugar entre trinta e quatro órgãos estaduais e municipais. Em dois mil e vinte e três, o índice era de quarenta e cinco vírgula setenta e cinco por cento: mais que dobrou em um ano.
+23c_redacao | Em dezembro, o quarto Concurso de Redação premiou estudantes e professores, com o tema: a Defensoria e os direitos da população em situação de rua.
+24_escola | E o dê-pê-é a Caminho da Escola chegou à segunda edição, com duzentos e cinquenta kits.
 25_papai_noel | E, no Natal, mais uma edição do Papai Noel dos Correios, com bicicletas, uma beliche e presentes para as crianças das cartinhas.
 26_placar | Dois mil e vinte e quatro em resumo: duas leis, dois prédios inaugurados, a Receita Cidadã, o novo site, a Carreta dos Direitos, o primeiro Mutirão da Inclusão, o Selo Diamante e mais de quatro mil e setecentos atendimentos no sistema prisional.
 27_atendimentos | Ao todo, mais de duzentos e um mil atendimentos.

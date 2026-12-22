@@ -1,13 +1,14 @@
 # Episódio 6 — 2023 × 2026. v5 (18/12/2026). Uma fala por linha: <arquivo> | <texto>.
 01_abertura | Dois mil e vinte e três e dois mil e vinte e seis, lado a lado.
-02_orcamento | O orçamento inicial passou de oitenta e um milhões para cento e dezessete vírgula seis milhões de reais. Quarenta e cinco por cento a mais.
-03_loa | E a lei orçamentária de dois mil e vinte e sete prevê cento e sessenta e cinco vírgula seis milhões. Mais que o dobro de dois mil e vinte e três.
+02_orcamento | O orçamento inicial passou de noventa e um vírgula sete milhões para cento e vinte e nove vírgula seis milhões de reais. Quarenta e um por cento a mais.
+03_loa | E a proposta orçamentária de dois mil e vinte e sete prevê cento e sessenta e cinco vírgula seis milhões. Oitenta por cento a mais que em dois mil e vinte e três.
+03b_fatia | Entre Defensoria, Ministério Público e Tribunal de Justiça, a fatia da Defensoria no orçamento cresceu ano a ano: dezesseis vírgula um por cento em dois mil e vinte e três, dezesseis vírgula três em dois mil e vinte e quatro e em dois mil e vinte e cinco, e dezesseis vírgula sete em dois mil e vinte e seis. No período, o orçamento da Defensoria cresceu quarenta e um por cento, mais que o do Ministério Público, trinta e seis vírgula seis, e o do Tribunal de Justiça, trinta e cinco vírgula sete.
 04_efetivos | O vencimento inicial dos servidores efetivos subiu trinta e oito vírgula dois por cento. No nível superior, de seis mil e doze para oito mil trezentos e oito reais.
 05_comissionados | Nos cargos em comissão, a remuneração cresceu vinte vírgula nove por cento, e o número de cargos passou de duzentos e oitenta e quatro para trezentos e trinta e sete.
 06_membros | O subsídio dos membros subiu onze vírgula três por cento, em todas as categorias.
 07_defensores | Os defensores em atividade passaram de quarenta e sete para cinquenta e sete. Dez a mais.
 08_beneficios | O auxílio-alimentação cresceu cinquenta e sete por cento, a assistência à saúde quase dobrou e o investimento em estágio dobrou.
-08b_leis | Nas leis, foram quatro revisões gerais, uma a cada ano, duas leis que reestruturaram cargos e carreiras e uma lei complementar que ampliou o quadro de defensores.
-09_obras | Em quatro anos: sete leis sancionadas e quatro prédios inaugurados.
+08b_leis | Nas leis, foram quatro revisões gerais anuais na remuneração dos servidores, uma a cada ano; duas leis que reestruturaram cargos e carreiras, a dois mil e oito, de dois mil e vinte e quatro, e a dois mil trezentos e vinte e seis, de dois mil e vinte e seis; e duas leis complementares para os defensores: a trezentos e vinte e nove, que atualizou a carreira, e a trezentos e setenta, que ampliou o quadro.
+09_obras | Em quatro anos: oito leis sancionadas e quatro prédios inaugurados.
 10_atend_cresce | Os atendimentos cresceram oitenta e oito por cento: de cento e vinte e três mil em dois mil e vinte e dois para duzentos e trinta e um mil em dois mil e vinte e cinco.
 11_atend_total | De dois mil e vinte e dois a dois mil e vinte e cinco, foram mais de setecentos e vinte e oito mil atendimentos.

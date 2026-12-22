@@ -28,7 +28,7 @@ function v5cena(f,o){const sc=S[f],lay=o.lay||'dir',X=o.x||130,fts=[],cds=[];
   (o.fotos||[]).forEach(([img,pos],i)=>{
     if(lay==='dir')fts.push(v5foto(sc,img,o.fx||960,0,1920-(o.fx||960),1080,pos,'fade-l'));
     else if(lay==='full')fts.push(v5foto(sc,img,-40,-40,2000,1160,pos));
-    else{const PS=[[1010,110,-2.5],[1080,450,2],[960,300,-1]][i];H(sc,`<div class="v5card" style="left:${PS[0]}px;top:${PS[1]}px;width:${o.cw||780}px;height:${o.chh||480}px" data-r="${PS[2]}"><div class="foto" style="inset:0;background-image:url(fotos/${img}.jpg);background-position:${pos}"></div></div>`);const r=$$(sc,'.v5card');cds.push(r[r.length-1])}});
+    else{const PS=(o.ps||[[1010,110,-2.5],[1080,450,2],[960,300,-1]])[i];H(sc,`<div class="v5card" style="left:${PS[0]}px;top:${PS[1]}px;width:${PS[3]||o.cw||780}px;height:${PS[4]||o.chh||480}px" data-r="${PS[2]}"><div class="foto" style="inset:0;background-image:url(fotos/${img}.jpg);background-position:${pos}"></div></div>`);const r=$$(sc,'.v5card');cds.push(r[r.length-1])}});
   if(lay==='full')H(sc,`<div class="abs" style="inset:0;background:linear-gradient(90deg,rgba(11,77,53,.96) 0%,rgba(11,77,53,.78) 30%,rgba(11,77,53,.2) 58%,rgba(11,77,53,0) 100%)"></div>`);
   let cv=null;if(o.clip){const [dir,n,,,fps]=o.clip;cv=v5clipe(sc,dir,n,o.cx||860,o.cy||300,o.cwid||960,o.chei||420,'border-radius:14px;box-shadow:0 30px 90px rgba(0,0,0,.5);border:4px solid rgba(242,239,230,.85);transform-origin:50% 100%',fps||15)}
   const nm=o.num;
@@ -156,11 +156,12 @@ function v5ti(f){const sc=S[f];selo(sc,1250,-200,1000,.2);
    ${A.map((a,i)=>`<div class="v5box a${i}" style="left:${400+i*330}px;top:380px;width:300px;height:120px;font-size:27px">${a}</div>`).join('')}
    <div class="abs t" style="left:130px;top:610px;font-size:56px;color:var(--ouro)">2026</div><div class="abs num n5" style="left:130px;top:680px;font-size:120px;line-height:1;color:var(--ouro)">5</div>
    ${B5.map((a,i)=>`<div class="v5box c${i}" style="left:${400+i*284}px;top:630px;width:264px;height:150px;font-size:25px">${a}</div>`).join('')}
-   <div class="abs pill dv" style="left:${400+3*284}px;top:810px;font-size:28px">só para desenvolver sistemas</div>`);
-  const as=A.map((_,i)=>$(sc,'.a'+i)),cs=B5.map((_,i)=>$(sc,'.c'+i)),dv=$(sc,'.dv'),n2=$(sc,'.n2'),n5=$(sc,'.n5');
+   <div class="abs pill dv" style="left:${400+3*284}px;top:810px;font-size:28px">só para desenvolver sistemas</div>
+   <div class="abs d s4" style="left:130px;top:556px;font-size:30px;color:rgba(242,239,230,.8)">divisões · 4 seções</div><div class="abs d s9" style="left:130px;top:806px;font-size:30px;color:var(--ouro)">divisões · 9 seções</div>`);
+  const as=A.map((_,i)=>$(sc,'.a'+i)),cs=B5.map((_,i)=>$(sc,'.c'+i)),dv=$(sc,'.dv'),n2=$(sc,'.n2'),n5=$(sc,'.n5'),s4=$(sc,'.s4'),s9=$(sc,'.s9');
   F[f]=lt=>{entrada(sc,lt,'cima');v5titUpd(tit,lt,-.3);const t2=v5t(f,'duas',1),t5=v5t(f,'cinco',2),td=v5t(f,'desenvolver',3);
     pop(n2,lt,t2-.2);as.forEach((e,i)=>v5mola(e,lt,t2-.1+i*.15,120));pop(n5,lt,t5-.2);
-    cs.forEach((e,i)=>{v5mola(e,lt,t5-.1+i*.14,160);e.classList.toggle('on',i==3&&lt>=td-.1)});pop(dv,lt,td)};}
+    cs.forEach((e,i)=>{v5mola(e,lt,t5-.1+i*.14,160);e.classList.toggle('on',i==3&&lt>=td-.1)});pop(dv,lt,td);pop(s4,lt,v5t(f,'quatro',1.5)-.1);pop(s9,lt,v5t(f,'nove',3)-.1)};}
 
 // ---------- 2026: caixas novas no organograma ----------
 function v5caixas(f){const sc=S[f];selo(sc,-300,-200,820,.2);
